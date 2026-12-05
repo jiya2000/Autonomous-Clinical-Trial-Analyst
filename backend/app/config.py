@@ -9,6 +9,11 @@ class Settings(BaseSettings):
     vllm_url: str = "http://localhost:11434/v1"
     llm_model: str = "tinyllama"
     llm_timeout: float = Field(default=120, gt=0)
+    evidence_verification: bool = False
+    evidence_max_tokens: int = Field(default=1536, ge=256, le=4096)
+    workflow_db_path: Path = Path(__file__).resolve().parents[2] / "data" / "workflow-runs-v5.sqlite3"
+    workflow_max_runs: int = Field(default=256, ge=1, le=10000)
+    workflow_lease_seconds: int = Field(default=30, ge=10, le=300)
     llm_structured_analysis: bool = False
     llm_max_tokens: int = Field(default=512, ge=64, le=4096)
     llama_cloud_api_key: SecretStr | None = None

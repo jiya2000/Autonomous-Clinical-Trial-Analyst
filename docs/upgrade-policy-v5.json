@@ -1,0 +1,60 @@
+{
+  "planning": "deep",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "evidence-level-validation",
+    "persistent-workflows",
+    "restart-and-reconnect",
+    "shared-api-ui"
+  ],
+  "allowed_write_scope": [
+    "backend/app",
+    "backend/tests",
+    "backend/evaluation/validate_v5.py",
+    "backend/requirements.txt",
+    "backend/requirements.lock.txt",
+    "backend/.env.example",
+    "frontend/src",
+    "docs/*v5*",
+    "data/*v5*",
+    ".handoff/source-before-v5.tar.gz",
+    "PROJECT_HANDOFF.md",
+    "README.md",
+    "backend/scripts/run_v5.sh",
+    "frontend/webpack.config.js",
+    "IMPLEMENTATION.md"
+  ],
+  "constraints": {
+    "agents": 3,
+    "cloud_upload_budget": 0,
+    "preserve_all_previous_indexes_reports_datasets": true,
+    "no_automatic_push": false,
+    "push_requires_explicit_request": "Satisfied by current user request"
+  },
+  "acceptance": [
+    "bounded structured facts with exact source quote/page validation",
+    "numeric value/operator/unit mismatches fail closed; conflict review flags",
+    "persistent local LangGraph checkpoints resume after restart without repeating completed nodes",
+    "completed request replay and duplicate-run protection",
+    "API and UI reconnect/resume with run-specific access tokens",
+    "tests for interrupted stages malformed evidence and concurrent resumes",
+    "report limitations and preserve historical measurements"
+  ],
+  "publication_update": {
+    "planning": "compact",
+    "context_depth": "dependency",
+    "verification_depth": "impact",
+    "delegation": "none",
+    "reason_codes": [
+      "user-requested-push",
+      "consolidated-implementation-record"
+    ],
+    "authorization": "User explicitly requested push everything and maintain an implementation file.",
+    "excluded": [
+      "secrets and ignored local runtime data",
+      "unrelated output/ and tmp/ interview artifacts"
+    ]
+  }
+}

@@ -224,3 +224,9 @@ body {
 .sources { margin-top: 12px; font-size: .8rem; line-height: 1.6; color: #94a3b8; }
 .sources a { color: #93c5fd; }
 button:disabled { opacity: .5; cursor: not-allowed; }
+.evidence-card { margin-top: 12px; padding: 12px; border: 1px solid #475569; border-radius: 8px; }
+.evidence-card blockquote { margin: 8px 0; padding-left: 12px; border-left: 3px solid #60a5fa; }
+.message button { margin: 8px 8px 0 0; padding: 7px 10px; background: #334155; color: #f8fafc; border: 1px solid #64748b; border-radius: 8px; cursor: pointer; }
+.message strong { color: #bfdbfe; }
+[role="alert"] { color: #fca5a5; }
+@media (max-width: 850px) { body { overflow: auto; } .app { flex-direction: column; height: auto; padding: 12px; } .chat-panel { min-height: 80vh; } .trace-panel { min-height: 40vh; } .chat-window { max-height: 60vh; } .trace-window { max-height: 30vh; } .input-row input { min-width: 0; } }

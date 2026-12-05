@@ -1,0 +1,74 @@
+{
+  "preservation": {
+    "files_checked": 112,
+    "unchanged": true,
+    "reserved_cloud_pages": 20,
+    "historical_cloud_documents": 4,
+    "cloud_upload_budget": 0
+  },
+  "checks": {
+    "backend_tests": {
+      "passed": true,
+      "output": "........................................................................ [ 63%]\n.........................................                                [100%]\n113 passed in 2.71s\n"
+    },
+    "dependencies": {
+      "passed": true,
+      "output": "No broken requirements found.\nWARNING: The directory '/Users/aditisharma/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\n"
+    },
+    "compile": {
+      "passed": true,
+      "output": ""
+    },
+    "frontend_build": {
+      "passed": true,
+      "output": "\n> clinical-trial-analyst-frontend@0.1.0 build\n> webpack --mode production\n\nassets by status 154 KiB [cached] 1 asset\nasset index.html 272 bytes [compared for emit] [minimized]\norphan modules 150 KiB [orphan] 16 modules\nruntime modules 1.43 KiB 5 modules\ncacheable modules 169 KiB\n  modules by path ./src/ 167 KiB\n    ./src/index.tsx + 16 modules 161 KiB [built] [code generated]\n    ./node_modules/css-loader/dist/cjs.js!./src/styles.css 5.82 KiB [built] [code generated]\n  modules by path ./node_modules/ 2.31 KiB\n    ./node_modules/css-loader/dist/runtime/noSourceMaps.js 64 bytes [built] [code generated]\n    ./node_modules/css-loader/dist/runtime/api.js 2.25 KiB [built] [code generated]\nwebpack 5.113.0 compiled successfully in 925 ms\n"
+    },
+    "diff_whitespace": {
+      "passed": true,
+      "output": ""
+    }
+  },
+  "verified_sources": {
+    "backend/app/citations.py": "2ff7211ecf2ab5fff3cc422a185fb4cab4b8e3a530fdf7efa75e11aedb387ac9",
+    "backend/app/config.py": "e33a5c719e86f6a256ae8b1727dc67455110e3d96a4d377cce52249edc75e658",
+    "backend/app/hybrid.py": "54f4045b2a53ebbbdccd6837329a1d06ecc9991d41f2c30b4e76aa317aa27f7d",
+    "backend/app/agents.py": "8fbe45d46a39f2b9beb7fe9d1ae77dd1f64c04c79a81d615a27d30d226249433",
+    "backend/app/retrieval.py": "13f7dde2ead40b0aadfaec6604cc84df3d1c3676045a825767fe128da45ae82c",
+    "backend/app/persistent.py": "a2d48f4aecf5b9ad73ffb667f4b012469ae63f6aa0df22c2ab9743f9f9efc730",
+    "backend/app/workflows.py": "39edf4151e5130b797c8278d63aa0be4709f90c312da436a16d499d7b28c03e8",
+    "backend/app/main.py": "28abe2a241ab35875be2b39817a27d74dccefc143c7eb987fa85e0892c069522",
+    "backend/app/runs.py": "cb289e39b29ce7493d01fbb9a581252fc6f216fa84055303744e19da4c9cb849",
+    "backend/app/evidence.py": "087e4ea47a67b1069299d6401291c9576ab694421ab927663158c8b2db657ef2",
+    "backend/app/ingestion/sections.py": "f63aa544176288c241f94902109668141ecda965a69bf373719af9d217984c1b",
+    "backend/app/ingestion/cloud_budget.py": "a8cf0de0d46631b7eecbdc9a6ee8257240bac8ee35f18299a3a702b5b9622af8",
+    "backend/app/ingestion/ingest_diabetes_trials.py": "bc48db678bfb0d57c4e60803f147e4a05303ac575cf519b8c6f81e9437b3ef1b",
+    "backend/app/ingestion/clinical_ingest.py": "e8f1194e90aa0ae555dfebee69181e0d27cf7f43ff20ddbd1261ddd62d942f70",
+    "backend/app/ingestion/corpus.py": "c3401e19d1123bc7292069eca45e75daf17bbb4d866a1e74ab9889f48f2967c4",
+    "backend/app/data_get/protocols.py": "18bd8cd0e93a17ffc09d8d1dba37e63e0368272e9ad0386ee706be022ac77465",
+    "backend/app/data_get/dataget.py": "c5719fb3968e1f405ab009aa9d402014d49d233f62b1d4c5f12d3980698fac22",
+    "backend/tests/test_workflows.py": "cfb26de847d85f22aabced40db0163f14601e6a892cc98cbddd5e93d15efd2fb",
+    "backend/tests/conftest.py": "42f49bfcf17519da01fa5454c06bd1bf15ea67362c12a62b1611820618d650e0",
+    "backend/tests/test_persistence.py": "5d4e1aed7fad3891d437cfc1c9a50b5a7f3e9add0150451d7a4c796a5085ca5f",
+    "backend/tests/test_sections.py": "cba23685ff5b229362c5bec7b3bf119aafd1a3c7ecd2d5c9605c7b496faad60a",
+    "backend/tests/test_evaluation.py": "d603756b1ae4302b72f9c189aef837fd5df14d6560c2b1877ef71084fbe940b6",
+    "backend/tests/test_ingestion.py": "69036da4d99c55b96acdfe34f35675912277a677d618302557fc4128472d411a",
+    "backend/tests/test_evidence.py": "318742022ae985e32c6cfd4fef8dbd8674dbca59879662dcf19bbb902f89d984",
+    "backend/tests/test_downloads.py": "088d0e97ba94b74617409797da879bdec5fed361f3d09b494d95fd104d804649",
+    "backend/tests/test_hybrid.py": "b8c16130317b9a4c87af88b45558e63d14c86c3b46567f649387c1a730d162ba",
+    "backend/tests/test_cloud_budget.py": "60c505889369514593b459fdc32885ed0f0fe6914a6550372437cf5683a31066",
+    "frontend/src/index.tsx": "bdd12c478ade3b6f59b2e90d88380de663021c558f60752a540bb32f0a9b3e04",
+    "frontend/src/index.html": "cb8f584fdbba1a9eba94e9b284bd7f57a2d9038d226a689bc40db015ba9b05db",
+    "frontend/src/styles.css": "e0872e36cbe8c0b5288511b09341f50da86e8b5c075a0d129aa156b79df3c069",
+    "backend/evaluation/validate_v5.py": "58b9ae3ed77544e39d58cdda5200b498ef9813a471102bf9c3868125836a2167",
+    "backend/requirements.txt": "1b4c690ba0f8ea29f6ac3753c1e1f9f17211371b9f75f14839fe4e6fd81ff0fb",
+    "backend/requirements.lock.txt": "0c4e9182ed8320c2bdf417edf244915aa31946df39e6637714891a1f0a476823",
+    "backend/scripts/run_v5.sh": "8d4599afa8ec9a2234c324d94231f6ff38e2b10984729ce008c258bc749c30df",
+    "frontend/webpack.config.js": "61300c9847579960df726a97491b07a19516e5a6a93fbe61ef53135251d9851e"
+  },
+  "status": "PASS",
+  "timestamp_utc": "2026-12-05T19:29:36Z",
+  "limitations": [
+    "Clinical semantic correctness remains LLM-assessed; literal checks are bounded.",
+    "Historical v3 accuracy/speed measurements are unchanged and are not v5 benchmarks."
+  ]
+}

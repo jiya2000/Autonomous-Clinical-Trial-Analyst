@@ -8,11 +8,16 @@ from uuid import uuid4
 
 
 class WorkflowRunner:
-    def __init__(self, graph, concurrency: int):
+    def __init__(self, graph, concurrency: int, store=None):
         self.graph = graph
         self.slots = asyncio.Semaphore(concurrency)
+        from .persistent import PersistentExecution
+        self.persistent = PersistentExecution(graph,self.slots,store) if store else None
 
-    async def stream(self, query: str, request_id: str | None = None) -> AsyncIterator[dict]:
+    async def stream(self, query: str | None, request_id: str | None = None, *, run_token=None, after_event_id=0) -> AsyncIterator[dict]:
+        if self.persistent:
+            async for event in self.persistent.stream(query,request_id,run_token,after_event_id):yield event
+            return
         request_id = request_id or str(uuid4())
         yield {"type": "status", "status": "queued", "request_id": request_id}
         async with self.slots:
@@ -32,12 +37,20 @@ class WorkflowRunner:
 
     async def run(self, query: str) -> dict:
         answer = None
+        handle = {}
         async for event in self.stream(query):
+            if event["type"] == "run":
+                handle = {"request_id": event["request_id"], "run_token": event["run_token"]}
+            if event["type"] == "error":
+                answer = event
             if event["type"] == "answer":
                 answer = event
         if answer is None:
             raise RuntimeError("Workflow completed without an answer")
-        return answer
+        return {**answer, **handle}
+
+    async def close(self):
+        if self.persistent:await self.persistent.close()
 
     async def batch(self, queries: list[str], *, concurrent: bool = True) -> list[dict]:
         async def one(query):

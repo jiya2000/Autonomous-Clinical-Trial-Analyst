@@ -4,6 +4,14 @@ A three-agent clinical-document RAG application built with LangGraph, FastAPI,
 Qdrant, SentenceTransformers and optional LlamaParse PDF ingestion. React displays
 live workflow and agent lifecycle events over WebSockets.
 
+For the complete architecture, upgrade history, setup, evidence and remaining work, see the maintained [implementation record](IMPLEMENTATION.md).
+
+## New opt-in v5 capabilities
+
+Evidence mode checks typed claims against original PDF quotes/pages and numeric values/operators/units, abstaining on mismatches or potential conflicts. Durable LangGraph SQLite checkpoints support stage resumption, token-protected replay, browser reconnect/history and non-overriding review. The same three agents and v3 retrieval corpus remain in use; cloud uploads stay disabled.
+
+Start with `sh backend/scripts/run_v5.sh serve` alongside the existing local Ollama and frontend commands. See [v5 setup, API and limitations](docs/engineering-results-v5.md) and [verification evidence](docs/verification-v5.json). These additions have not been benchmarked for improved accuracy or speed; the measurements below remain historical v3 results.
+
 ## Measured implementation state (v3)
 
 | Claim | Observed result |

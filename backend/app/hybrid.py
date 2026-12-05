@@ -64,7 +64,7 @@ class Index:
                 denom = count + 1.2 * (.25 + .75 * self.lengths[i] / self.average)
                 scores[i] += idf * count * 2.2 / denom
         order = sorted(scores, key=lambda i: (-scores[i], self.docs[i]['id']))[:limit]
-        return [{**deepcopy(self.docs[i]), 'score': scores[i]} for i in order]
+        return [{**deepcopy(self.docs[i]), 'score': float(scores[i])} for i in order]
 
 
 def clear():

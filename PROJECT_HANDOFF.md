@@ -2,6 +2,10 @@
 
 Saved 5 December 2026. Read this file before resuming work after clearing the chat. Repository: `/Users/aditisharma/Downloads/autoclinical/Autonomous-Clinical-Trial-Analyst`.
 
+## Current continuation entry point
+
+The complete maintained implementation overview is [IMPLEMENTATION.md](IMPLEMENTATION.md), covering through v5. Read it and the latest section below before using older stopping-point instructions. The user explicitly authorized publishing all clinical-project changes and maintaining this record on 6 December 2026. Update it after future implementation changes; preserve historical reports and the zero cloud-upload budget.
+
 ## Resume instruction
 
 Read PROJECT_HANDOFF.md and the referenced reports. Continue the approved source quality repair and development split retrieval experiments. Preserve the baseline and spending cap. Verify the working tree before editing; do not assume pending upgrades are already implemented.
@@ -336,3 +340,24 @@ reports; `data/pre-v4-preservation.json` / `pre-v4b-preservation.json` record ha
 The real .env was not copied or changed. The original ledger remains unchanged;
 no cloud upload, paid activation, model download, LLM call, commit or push occurred.
 80 backend tests, compileall and diff whitespace checks passed. No jobs remain.
+
+
+## V5 stopping point — source fidelity and resumable local workflows (2026-12-06)
+
+The user approved the next improvements after the earlier commit/push. Implemented the first two recommended priorities: structured source fidelity checks and durable/resumable runs. The three-agent graph is unchanged. Evidence mode defaults OFF to preserve baseline behavior; `backend/scripts/run_v5.sh` explicitly enables it using the v3 retrieval index and local isolated Llama3 endpoint. Main API now uses native SQLite checkpoints by default. No automatic commit/push of v5 was performed.
+
+Read `docs/engineering-results-v5.md` for setup, capabilities, API and limitations; `docs/verification-v5.json` for executable proof; `docs/runtime-evidence-v5.json` for the real local-model/proxy check. Tests: 113 passing; frontend build, pip check, compile and whitespace checks pass. Native restart tests interrupt analysis/verification and prove completed nodes are reused. Competing-runner and expired-live-lease tests enforce execution locking. Token, quota, deletion/reuse, batch capability and review tests pass. Review annotations cannot approve an unsupported answer.
+
+The real local model abstained on the known development age question because its numeric claim declarations failed the deterministic checks. Do not describe this as improved accuracy. Evidence mode needs a frozen coverage evaluation and independent clinical assessment. Browser rendering/interaction was not automated. Numeric grammar is bounded, and semantic verification is still the same LLM. In-flight stages can repeat after a crash; SQLite/OS locks are single-host, not distributed HA.
+
+Preserved `.handoff/source-before-v5.tar.gz` and `data/pre-v5-preservation.json`. The validator confirms 112 prior artifacts unchanged, including all prior indexes, evaluation datasets/reports, ingestion code and the cloud ledger. Budget stays zero; lifetime ledger stays 20 reserved pages / four historical documents. Never modify the real `.env`, delete/reset the ledger, or stop the user's original Ollama server on 11434.
+
+New runtime state is separate: `data/workflow-runs-v5.sqlite3` and `data/run-locks-v5/`. Default maximum history 256; owned inactive runs can be deleted via API/UI. Keep the database/sidecars for restart. A lost run capability cannot be recovered by listing history. Batch clients receive handles too. Existing `output/` and `tmp/` remain unrelated/untracked.
+
+The broader regression evaluation/observability/native Qdrant hybrid/protocol comparison/MCP recommendations were not implemented in this scoped v5 turn. Preserve existing honest metric claims: 95% precision is unestablished; the v3 speed/latency results are historical and are not automatically v5 benchmarks.
+
+Final v5 cleanup: the temporary local Ollama 11435 server and integration API/frontend processes were stopped. The original server on 11434 was untouched. No long-running jobs from this turn remain.
+
+## Publication update — 6 December 2026
+
+Added `IMPLEMENTATION.md` as the maintained whole-project record: architecture, component map, v1–v5 decisions, API, startup, verification, honest metrics, preservation/spending rules and remaining work. README links it. The user explicitly authorized committing/pushing all clinical-project changes. Unrelated interview-guide artifacts in `output/` and `tmp/`, ignored datasets/databases/caches, archives and secrets stay local. Git history records the publication commit.
