@@ -1,0 +1,26 @@
+{
+  "planning": "compact",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "source-repair",
+    "baseline-preservation",
+    "development-only-tuning"
+  ],
+  "allowed_write_scope": [
+    "backend/app/retrieval.py",
+    "backend/app/config.py",
+    "backend/evaluation",
+    "backend/tests",
+    "docs/*v2*",
+    "data/qdrant-repaired-v2",
+    "data/*v2*",
+    "PROJECT_HANDOFF.md"
+  ],
+  "decision": {
+    "action": "repair isolated corpus and collect four development configurations",
+    "reason": "original PDF contradicts cloud extraction; evaluate rankings without changing production defaults",
+    "risk": "isolated experimental index only"
+  }
+}

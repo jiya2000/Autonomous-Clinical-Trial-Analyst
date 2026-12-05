@@ -1,0 +1,4625 @@
+{
+  "sources": [
+    {
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "nct_id": "NCT02001051",
+      "chunks": 252,
+      "point_ids": [
+        "d34fb020-9918-54f8-b410-8ceef838eae4",
+        "240bf998-c674-5974-b4dd-203be45068d9",
+        "20dd7355-e433-5b9e-975b-c91dde496362",
+        "7d1f0e3a-a36b-57bf-a81d-7822980d7f0c",
+        "e4b6b879-af23-5b5a-a108-ec07792f910f",
+        "97a8b555-c86b-5f7f-b59c-ceea174a6426",
+        "1a546e37-e21c-55a4-9a83-8ffab00e8113",
+        "3d9d25a1-3310-5871-b522-1a9786bb4a78",
+        "8dc57eb3-6d9f-5cdf-ac83-fae8c09a8b62",
+        "0d47ce6a-2559-5be8-a803-1d33c44d5152",
+        "2c2ca30e-fb56-531c-baff-54f5261f379d",
+        "decacd24-6b68-5dbe-9fe1-7407a1cf699c",
+        "e34dbc15-e554-5a7a-a318-9f9caf7b661d",
+        "fed7f745-00d4-5f7f-a7ba-21e8f7915077",
+        "1c98be0d-3d72-5837-a003-b781bd4f873a",
+        "0127b67d-d343-5703-986b-16d0a92904d8",
+        "c85ca5a2-6b7d-5721-bd90-68922fc7a4d2",
+        "e968094e-2041-539d-9c59-ad13d75149ce",
+        "9d8f409b-a178-53e3-97a0-386479d54218",
+        "c7de61e8-b7ae-5847-a4db-8e947f14f3cb",
+        "3bbd03cf-1ec6-5a4d-b86b-7547cf074fa0",
+        "90927763-fc97-55c0-bd1d-db894f6017ed",
+        "4528266f-123f-5502-af00-8cfc30079c18",
+        "ffc7ce41-309e-5c8e-ad84-c1ec1b43f84b",
+        "4dd810cc-67d2-57ba-a45e-02eaf5bbd745",
+        "16ea2391-8918-5045-9a9e-74a13a0699d0",
+        "1058d2b6-226e-536d-8ec7-66fdd3f886bd",
+        "d2fe878f-fd23-5b17-b888-bac4364e1297",
+        "1494b254-83d8-51c9-b857-5bc175f0c78a",
+        "6c3dd7b3-ab9d-5a16-9ba8-029d7fce4855",
+        "5f07aea6-b0d4-5775-b883-bbee16c8bd9d",
+        "95f36169-2a58-5fdd-a668-f441385e7012",
+        "2f49388a-905a-50a6-8191-e86cfe0a4204",
+        "5db97081-51d9-5519-8ff1-b5575f431479",
+        "59fb6863-4478-5c44-95d4-594519666c09",
+        "79553430-e715-517c-b5f0-772ac39fda2d",
+        "a2c2036a-32d7-5cf9-8054-967015036cf8",
+        "1a6ae062-17d6-534b-895c-a9ea3d9e2487",
+        "822743cd-e9a4-5775-a29b-65225b3e6105",
+        "cd7d8376-6eef-5526-bb84-4ae282e6c6ba",
+        "1b74c23f-61c8-5c16-a38f-232828bebfe0",
+        "c055f3f3-0701-5e8a-84cd-48f27958aa5d",
+        "335fc516-ce29-5f55-a6f3-0e417e54ad1c",
+        "66ac5431-5a07-5f27-9daa-c00f5861024b",
+        "c80d4ed7-3ddd-567a-99e0-cce1d2c278d0",
+        "2c403d2f-c919-582b-bc4e-d59ef44ad85d",
+        "c6127e29-6e2a-5d6c-b730-892f3282a27f",
+        "c3317493-b1e4-5375-9bd6-db336033441b",
+        "6fa96037-0a6e-5310-a298-c541b1d7169e",
+        "353f0436-8e51-5b17-b4f1-8101dde0a97d",
+        "c1e9df1e-543d-554b-8582-0634cfdeeb7a",
+        "d4eeab0e-4731-59cc-acc5-09442a232fe7",
+        "1c7e5de1-0598-54b5-8c03-020b182e7e04",
+        "b4e8f01f-055b-581a-99bb-e4e107806a80",
+        "ae8504da-2784-5b87-8106-d4fd77747c5e",
+        "6b827a50-3ff7-5459-9021-5c5558e95210",
+        "c7a29ebb-429b-5691-af40-53ec13daadbb",
+        "8c312406-1fe3-592b-bc35-1b23b86963b5",
+        "39791e44-426b-5652-9a5c-0ca49374d596",
+        "c6cc81b5-6245-54f2-8151-debec4689ad9",
+        "1d090f6d-81aa-50a5-9403-2cc7df11c7ed",
+        "c0605a84-a15c-53e8-8586-6a856c1c0a2f",
+        "10bd97ad-bfa5-5a61-b577-34e44f465d85",
+        "f333dd6e-9a5f-58e0-8137-41077efd72e0",
+        "80013fd0-4845-5c5e-b336-68560f5941d8",
+        "2ed0c046-ff28-53f9-ac33-c87f93196658",
+        "22609230-d35e-5ab0-9d46-a6f039a961f7",
+        "b51afd9f-238d-57ed-9ca6-f2a7b8d410fb",
+        "7da7b6f0-4dfc-5f92-8192-41d345d45aae",
+        "aecdb240-ca5f-508a-bf1d-ec51ce3ccd64",
+        "135b4879-932f-52c0-a75e-956c82fd18ae",
+        "83ad7cdf-723e-5232-8631-7f32c9eb20e3",
+        "37151102-13bf-5507-be94-554f5046985c",
+        "5bc07af0-919a-5256-abf4-815514e5f2a5",
+        "06a1530d-6030-5b1e-b865-eb92e09cc941",
+        "a2d742cb-3abb-549c-8310-cbc30d583130",
+        "c28d141d-f5b2-54a4-bd9a-5808a257768e",
+        "e4ee852a-926c-535b-ad9c-aa4a3e54d20c",
+        "cac9290e-b4c2-543d-9db9-17d762779048",
+        "78dda414-b2fb-5e18-be0a-4b5e8ef0e12f",
+        "a41b8532-157e-593e-9612-fe889a909a0c",
+        "f35687f6-5809-572e-b1ec-e173f9613bfa",
+        "e8f30829-36b0-5928-891b-b1eeff503d57",
+        "ba79dc6f-4c69-5553-904f-655990dcb22f",
+        "27461ad7-b30e-5729-a104-92b249a0df34",
+        "28eea7a0-adbc-54d3-abb6-ffa87f76aa90",
+        "af557adf-164f-5c2e-8503-514c577d34b0",
+        "fc6beb46-fb83-5c5c-be2c-eb38e86cb978",
+        "bc7222b6-7e0b-5d02-8a3d-9a6db65c76c3",
+        "3318ae9a-abc4-56f7-9a53-b3875b3d2b24",
+        "34db41f3-0c90-5ad2-a2b3-d80cf7f48eea",
+        "86db6a5e-3471-58cc-a211-d3401527d84b",
+        "bc3940c9-0450-591a-b974-615061978674",
+        "55a52df7-38d5-5bf3-9f53-f562a704b8d7",
+        "272ac34c-a30f-51f8-ad6f-abfbe359cd80",
+        "a4e98dc1-3404-5354-b02b-88348f558c7c",
+        "a9f5953c-1ab9-5018-8cb7-663cded755c2",
+        "01b84023-55aa-5fb4-b2af-89c4a3d4fc91",
+        "c9111953-b0c9-5961-b92b-ca42ecc58fd7",
+        "45139b2e-49dd-51f5-a5f0-23d83e6bd76b",
+        "413af5a6-f11d-5e8c-9754-970eaf83524a",
+        "3e571ca1-051d-577a-a2d0-21f7e88976be",
+        "ab711f99-7ecf-5dd7-9a2b-3ec8cea32a6a",
+        "a34bf531-beca-5edd-8b43-cdf7d445c08d",
+        "94518a52-2846-55c6-a7ff-113add3ee5a3",
+        "8547acde-41de-528c-a0c5-bf27cb280394",
+        "f53c9857-bd58-55b8-bbfc-0001ef87e612",
+        "a0e10f39-fb7d-5163-850a-8da97102c71f",
+        "03220459-efbe-54b5-957f-eb9c266765b4",
+        "f2c4b1ae-4964-5c93-bdef-c4fc9dfe2a3f",
+        "13b6348d-715a-52d6-ba52-cb5d09e96263",
+        "d142bba5-7cbb-50a4-98bf-4f2747744fa6",
+        "f1e195db-b391-54e7-8749-98e1952669da",
+        "a4082a5e-3b36-5a42-bfee-3bf0ebabf1b9",
+        "8a0b13cf-5d0a-5574-aab0-fc517220946b",
+        "3fae0014-21e7-520e-ae49-9a744f9ba77d",
+        "662f58d6-5b42-5ab3-b1d5-53271d29b1b8",
+        "a5cf48bd-f134-5232-a59e-227ac4fbf268",
+        "bfc5efc1-639e-5823-b586-820b43942bef",
+        "f903d01f-e4f9-55ba-aa07-13aea5df8edc",
+        "8155730d-22d9-5f9e-a4c1-890b3b2f2637",
+        "1f9273d0-db35-53b0-98e2-1ef42cdba378",
+        "77bd7439-a169-5c9f-8d56-989b1da6ce17",
+        "f412afd3-d047-566a-9a23-60118b359965",
+        "8adae2ad-92d2-5211-83c1-78021e461bd3",
+        "7bd363b0-b2b3-5bee-9bdb-f078b6e70c0b",
+        "5bf212c7-afc6-534e-b25a-867a997ef72f",
+        "cd750916-d8a6-5ebb-9ec1-c207a42a589c",
+        "ddaecc82-ec37-5ce9-8d39-c90dbba5ceeb",
+        "cd9e8a66-769b-5481-b162-04de9dbee571",
+        "92c003db-c285-5f63-89e4-6c15cbe68007",
+        "92281b7b-9836-5212-abed-df3050dd0281",
+        "9424ce6f-f828-57f7-8c75-76fc31658ccb",
+        "ddfcfae2-da57-50ae-90c8-c06493bfb37e",
+        "c2633d02-7606-5d48-b6e3-6af89a17e353",
+        "3e7ca34b-c7a6-5103-a478-ccd736780af2",
+        "3ce31b19-e85d-50fc-871b-0e5e9e40c583",
+        "631aabb3-0df8-55c5-a49b-3c51ccb9796e",
+        "dfbe4bef-8f9b-51e6-9d7e-788e360cb2a2",
+        "bce8216a-d599-5dd7-bbf3-313e0965749a",
+        "16ad1b09-b17d-59ca-b364-8942f4d442c6",
+        "4d8837ee-3067-5507-957b-5e1dc4dc5fb2",
+        "fd899658-414e-5403-ba7e-ddcf83dcbdb2",
+        "5f81ab88-f118-5012-94d3-e9155dbee6d3",
+        "5ff665b5-58bd-57ea-8625-d5d2f03a07aa",
+        "1271c137-628f-5902-9c3c-be5bd6511e48",
+        "6f5b31c9-8ed3-5052-a84b-2e6b06037c15",
+        "ac39cc0f-87ec-5e99-9d21-447f0bb41309",
+        "c472362a-f2a1-5334-acc7-774ddba94fa7",
+        "fd31358a-1163-5ae2-9bc2-2a47a987ded4",
+        "ee41dfc5-81cd-5f9d-9fe9-f88de3d9fde4",
+        "657744d9-d68f-5caf-95e9-faa1bc054cad",
+        "ddab1e33-e6db-5a61-8c9f-6c676e098e69",
+        "3a34c197-523a-5a28-9059-8027db266e37",
+        "0ab1afbc-5633-5a2f-a44f-7d565d749dfb",
+        "f804b45f-004f-59cf-910b-00a8e153af45",
+        "31de1d02-281e-5ee5-bb90-c2d9b75730b2",
+        "9ca65b19-a9c0-57d6-815b-a2ef7a440f44",
+        "e075c66a-bb12-59e9-8ee9-0b18e030aed7",
+        "5fe3e64b-8c68-54aa-9059-cd55ed444251",
+        "dac030dc-0c65-5461-bb91-983ca7c05508",
+        "9f929e1c-8ac5-5aa1-996a-9f93a2fea8c6",
+        "aed2f166-7ca0-52c3-a470-b48eaf56299e",
+        "f3f425d0-c577-5e4b-8cfb-3f80e4d49253",
+        "77efaa07-1742-5361-97e8-706f9f01b3b7",
+        "4fddf199-be2a-54c5-bec0-75d43c069fc0",
+        "50bb72cf-4f9e-587d-8566-854d38f648f2",
+        "66c78cfb-0cd8-582e-933f-d689d044a59e",
+        "d1961af0-6483-5423-a0ee-2a2b2dbbc024",
+        "00086c90-c63f-5a81-abe6-cfa358ea9653",
+        "a334c551-cb2c-53df-97ab-67e6c5a74696",
+        "6ac986e9-9aeb-5ec1-946c-04035c181d85",
+        "6081dab1-dd48-560d-86cc-1f4fe35bdf38",
+        "0c39322c-ed3e-5c06-9865-d62f464cf2a4",
+        "d5bd9744-c9dc-5f86-9d73-9343f627f8d4",
+        "66275ddf-b31d-5ec2-9df4-2ba1063d5586",
+        "37f4dc3f-d049-5878-b17c-21abcf499024",
+        "89282cb5-ab8a-57d0-baad-1600feb2e2b1",
+        "89d32c52-7f56-539e-bd39-43ee57e5438b",
+        "8ab55a2c-f04d-5341-9f48-759d5c534015",
+        "4ef655ca-4dc5-5bfd-a6bc-9ac78f2c50a8",
+        "5d305e41-f9cb-521c-9ed5-7a9e8826d778",
+        "bd0e3ae1-d90b-5e4a-9e9c-44718b22d0a5",
+        "18a8f339-7531-5367-a3a2-8c20d0a714af",
+        "d2010636-c293-5b58-8b37-134456e43e21",
+        "dceb900d-e02a-5a6e-8d47-0ae1df2e7d4a",
+        "e728bfaf-e71f-5f64-bc68-8ee7ac9c5499",
+        "34d1f175-6d5c-537a-8cb1-8a68fa6e2333",
+        "c7bc2de8-c9ca-5d56-bf91-79e254def2a0",
+        "2a15ccec-2937-5345-adc1-59ae49072685",
+        "0b515f22-eb3a-5d38-ad4d-8fa52879fcb3",
+        "1739b1d1-8f9c-5502-84ca-f6680a08c26f",
+        "4e2f8cce-9815-5346-aa2f-71f92ea18643",
+        "e23cc27f-02b1-5357-b834-24df85340670",
+        "524f5ea6-690a-5264-8200-4682f6c8efb3",
+        "545b0de2-b2a6-514c-ad8a-32ad00df4a76",
+        "8e3d18ce-612c-5dd1-841c-2c4af024b772",
+        "be19b81e-74cf-5750-baec-fbb112db0cd5",
+        "5606832b-fd7c-5fc8-afcc-22761958457c",
+        "d6961f98-c0ac-501c-8ae9-5778b53040ed",
+        "58905acf-7732-5212-a013-96934dc2cd2e",
+        "6d3e8575-19b5-5044-8c4f-13d0ad77819e",
+        "d31371f0-8119-5938-afae-f1d79981e3e5",
+        "1058799a-c9df-54bd-a95d-abeb722653bb",
+        "1d53f540-e4b2-551f-b47f-fd8f24ae810c",
+        "70b73387-8ecc-5109-bfa8-d2876d1637e4",
+        "bec6fe59-10a3-549b-9a15-87c62e052739",
+        "d7ef8a51-2bfd-57a0-9dec-236e8c235452",
+        "e67d657f-61af-59ab-9686-51210d3480ae",
+        "be7fa19c-6f71-54b2-b761-472218bf97bf",
+        "9b06fd18-d651-530e-8172-8f0f8f12e63c",
+        "9b04c5a2-80d8-5131-ba8d-6fca438e892a",
+        "66c8369e-e8db-5de0-a9ef-d98ee3c66ab0",
+        "9366ee96-ba77-5da3-9701-df69e5fcc58f",
+        "8e9eb778-2c5e-506b-af13-4df41d448075",
+        "d2ab543c-c117-51c4-8a92-2f903992dcd0",
+        "6db32813-d6e2-527b-b0f0-7afa22098d2e",
+        "c7047cb5-8394-581c-a3f0-3d1926af836d",
+        "48000e8b-9367-5b36-87ee-27857aea2113",
+        "6de5c4d5-65ab-5f11-9779-bb939a52436b",
+        "d1942d5a-647b-5ddb-bafe-f263b1777b27",
+        "b91d8cc1-66d5-5e1f-ae9c-33256dcde384",
+        "0ea164a5-d368-52e5-bc3a-ae202328d1fb",
+        "4c0471e2-6163-5cf6-9281-b1cfe3c712c2",
+        "0d6f9880-2d38-57ff-9e5d-5acaf56bb2d1",
+        "dc226281-a345-5c24-abbf-e6d1cf7729e4",
+        "64bd6bf2-e785-5033-9d12-9df6445cb896",
+        "7ae03ce3-f7ec-564b-aad4-4c51086bc9cd",
+        "5c70ba0d-1783-54f3-b28b-7a273c990451",
+        "545d6b9f-9845-5c13-b842-16b16591133e",
+        "c5e8b040-d16b-515a-8ea6-171493264f0f",
+        "4f3f11f6-e55c-52c8-897d-cf4cb3747eff",
+        "ae8063b3-32bf-5d6d-9678-d4f4eeb01e9f",
+        "d3ea4309-942b-55b0-b05d-33dc9f416f39",
+        "f6aeba80-a4f9-5798-b2bf-9acc0bdac786",
+        "4f47878d-559f-53f4-b9a5-1254234cad17",
+        "30c43f00-16c7-50d7-9c20-03ce4d33ba83",
+        "4e9a32ec-6501-552a-b0e2-3b262e4fcc6e",
+        "45aefe3e-7d5c-5ae6-96b8-b590e2adc324",
+        "5b542c59-fa33-52ef-ba0b-cceea83cf690",
+        "18b4d4d8-40f6-541a-b06b-0cec31b20192",
+        "d71a838e-d7a1-5776-b9c3-f1988c1cb3b4",
+        "7f79552f-e15a-54d8-9ba7-5fcb1106620e",
+        "844aaddd-8f2b-598d-95b7-509c095ad893",
+        "81080355-834d-5899-a6fa-a4cbe6b9049b",
+        "74ef22fc-b7c2-5396-a9cd-c4bddde0fa4a",
+        "ff84a5b1-ccee-53e1-ba99-44341013f928",
+        "dbf3c233-b667-58ea-950e-891110882895",
+        "3006a516-7ae9-5dea-a447-d9f1761568fb",
+        "c25c2b87-4d25-5d81-a5d7-60fb5d690ed7",
+        "8737c8e1-2d87-5c9a-a790-c8cb30e75548",
+        "166f9300-66a2-572c-8534-9a65736981d1"
+      ],
+      "chunking_strategy": "sections-v4",
+      "removed_layout_lines": [
+        {
+          "physical_page": 2,
+          "line": "1",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 2,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 2,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 2,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 2,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 3,
+          "line": "2",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 3,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 3,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 3,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 4,
+          "line": "3",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 4,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 4,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 4,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 5,
+          "line": "4",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 5,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 5,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 5,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 6,
+          "line": "5",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 6,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 6,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 6,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 6,
+          "line": "Pr\u00e9cis .............................................................................................................................................. 3",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "Table of Contents ............................................................................................................................ 5",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "1. INTRODUCTION .................................................................................................................. 8",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "1.1 Study Objectives .............................................................................................................. 8",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "1.1.1 Primary Objective ..................................................................................................... 8",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "1.1.2 Secondary Objectives: .............................................................................................. 8",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "1.2 Background and Rationale ............................................................................................... 8",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2 ELIGIBILITY ASSESSMENT AND ENROLLMENT ....................................................... 15",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.1 Eligibility Criteria .......................................................................................................... 15",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.1.1 Inclusion Criteria .................................................................................................... 15",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.1.2 Exclusion Criteria ................................................................................................... 16",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.1.3 Recruitment Strategies ............................................................................................ 16",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.2 Screening Evaluation...................................................................................................... 16",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.2.1 Detailed History and Physical Examination ........................................................... 16",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.2.2 Radiology and Nuclear Medicine Tests .................................................................. 16",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.2.3 Laboratory evaluation ............................................................................................. 16",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.2.4 Biochemical testing ................................................................................................. 17",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.3 Registration Procedures.................................................................................................. 17",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.4 Randomization (or Stratification) Procedures ................................................................ 17",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.5 Baseline Evaluation ........................................................................................................ 18",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.5.1 Detailed History and Physical Examination ........................................................... 18",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.5.2 Quality of Life Questionnaire (see Appendix A) ................................................... 18",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.5.3 Radiology and Nuclear Medicine Tests .................................................................. 18",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.5.5 Laboratory evaluation ............................................................................................. 18",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.5.6 Biochemical testing ................................................................................................. 19",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "2.5.7 Other Laboratory Evaluations ................................................................................. 19",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "3 STUDY IMPLEMENTATION ............................................................................................ 20",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "3.1 Study Design .................................................................................................................. 20",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "3.2 Questionnaires ................................................................................................................ 21",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 6,
+          "line": "3.3 Study Calendar ............................................................................................................... 22",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 7,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 7,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 7,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 7,
+          "line": "3.3.1 Operative Arm ........................................................................................................ 22",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "3.3.2 Non-Operative Arm ................................................................................................ 23",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "3.4 Surgical Guidelines ........................................................................................................ 25",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "3.5 Criteria for Removal from Protocol Therapy and Off Study Criteria ............................ 25",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "3.5.1 Criteria for removal from protocol therapy ............................................................ 25",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "3.5.2 Off-Study Criteria ................................................................................................... 25",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "3.5.3 Off-Study Procedure ............................................................................................... 25",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "4 BIOSPECIMEN COLLECTION .......................................................................................... 26",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "4.1 Correlative Studies for Research .................................................................................... 26",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "4.2 Sample Storage, Tracking and Disposition .................................................................... 26",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "5 DATA COLLECTION AND EVALUATION ..................................................................... 26",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "5.1 Data Collection ............................................................................................................... 26",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "5.2 ROUTINE DATA COLLECTION ................................................................................ 27",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "5.3 HUMAN DATA SHARING PLANS ............................................................................ 27",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "5.3.1 Human Data Sharing Plan ....................................................................................... 27",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "5.4 Response Criteria ........................................................................................................... 27",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "5.4.1 Definitions............................................................................................................... 27",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "5.5 Toxicity Criteria ............................................................................................................. 28",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.1 Definitions ...................................................................................................................... 28",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.1.1 Adverse Event ......................................................................................................... 28",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.1.2 Unexpected adverse reaction .................................................................................. 29",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.1.3 Serious..................................................................................................................... 29",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.1.4 Serious Adverse Event ............................................................................................ 29",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.1.5 Disability ................................................................................................................. 29",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.1.6 Protocol Deviation (NIH Definition) ...................................................................... 29",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.1.7 Non-compliance (NIH Definition) .......................................................................... 29",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.1.8 Unanticipated Problem............................................................................................ 30",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.2 NCI-IRB and NCI Clinical Director Reporting ............................................................. 30",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 7,
+          "line": "6.2.2 NCI-IRB Requirements for PI Reporting at Continuing Review ........................... 30",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "7",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 8,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 8,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 8,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 8,
+          "line": "6.3 Data and Safety Monitoring Plan ................................................................................... 31",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "6.3.1 Principal Investigator/Research Team .................................................................... 31",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "7 STATISTICAL CONSIDERATIONS.................................................................................. 31",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "8 HUMAN SUBJECTS PROTECTIONS ............................................................................... 32",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "8.1 Rationale For Subject Selection ..................................................................................... 32",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "8.2 Participation of Children ................................................................................................ 32",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "8.3 Participation of Subjects unable to give consent ............................................................ 32",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "8.4 Evaluation of Benefits and Risks/Discomforts .............................................................. 32",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "8.5 Risks/Benefits Analysis.................................................................................................. 32",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "8.5.1 Risk of Radiation .................................................................................................... 33",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "8.6 Consent and Assent Process and Documentation .......................................................... 33",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "8.6.1 Telephone consent .................................................................................................. 33",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "8.6.2 Informed consent of non-English speaking subjects .............................................. 33",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "9 REFERENCES ..................................................................................................................... 35",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "10 APPENDICES ...................................................................................................................... 38",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "10.1 Appendix A \u2013 Cushing\u2019s Quality of Life Questionnaire ........................................... 38",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "10.2 Appendix B \u2013 FDG PET/CT ...................................................................................... 40",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "10.3 Appendix C Generic SF-36 Quality of Life Questionnaire ........................................ 41",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "10.4 Appendix D - Monitoring Effectiveness of Treatment of Osteoporosis .................... 43",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 8,
+          "line": "10.5 Appendix E - ATP III Guidelines ............................................................................... 44",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 9,
+          "line": "8",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 9,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 9,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 9,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 10,
+          "line": "9",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 10,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 10,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 10,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 11,
+          "line": "10",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 11,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 11,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 11,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 12,
+          "line": "11",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 12,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 12,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 12,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 13,
+          "line": "12",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 13,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 13,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 13,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 14,
+          "line": "13",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 14,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 14,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 14,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 15,
+          "line": "14",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 15,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 15,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 15,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 16,
+          "line": "15",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 16,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 16,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 16,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 17,
+          "line": "16",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 17,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 17,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 17,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 18,
+          "line": "17",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 18,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 18,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 18,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 19,
+          "line": "18",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 19,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 19,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 19,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 20,
+          "line": "19",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 20,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 20,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 20,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 21,
+          "line": "20",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 21,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 21,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 21,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 22,
+          "line": "21",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 22,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 22,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 22,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 23,
+          "line": "22",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 23,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 23,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 23,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 24,
+          "line": "23",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 24,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 24,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 24,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 25,
+          "line": "24",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 25,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 25,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 25,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 26,
+          "line": "25",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 26,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 26,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 26,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 27,
+          "line": "26",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 27,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 27,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 27,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 28,
+          "line": "27",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 28,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 28,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 28,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 29,
+          "line": "28",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 29,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 29,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 29,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 30,
+          "line": "29",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 30,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 30,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 30,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 31,
+          "line": "30",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 31,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 31,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 31,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 32,
+          "line": "31",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 32,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 32,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 32,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 33,
+          "line": "32",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 33,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 33,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 33,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 34,
+          "line": "33",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 34,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 34,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 34,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 35,
+          "line": "34",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 35,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 35,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 35,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 36,
+          "line": "35",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 36,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 36,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 36,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 37,
+          "line": "36",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 37,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 37,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 37,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 38,
+          "line": "37",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 38,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 38,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 38,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 39,
+          "line": "38",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 39,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 39,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 39,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 40,
+          "line": "39",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 40,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 40,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 40,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 41,
+          "line": "40",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 41,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 41,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 41,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 42,
+          "line": "41",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 42,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 42,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 42,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 43,
+          "line": "42",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 43,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 43,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 43,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 44,
+          "line": "43",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 44,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 44,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 44,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 45,
+          "line": "44",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 45,
+          "line": "Abbreviated Title: Subclinical Hypercortisolism",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 45,
+          "line": "Version Date: 12/19/2016",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 45,
+          "line": "Confidential",
+          "reason": "repeated-margin-banner"
+        }
+      ],
+      "original_chunks": 203,
+      "physical_pages": 69,
+      "path": "data/protocols/NCT02001051/Prot_SAP_ICF_000.pdf"
+    },
+    {
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "nct_id": "NCT01729156",
+      "chunks": 27,
+      "point_ids": [
+        "169e877c-5cf2-5ac7-b7ba-3ae3e833bf1a",
+        "d8f00cb5-24dc-5a3e-9c71-0ad179f2392b",
+        "f4958e1f-740c-5194-8878-1154eabb32a0",
+        "25edab42-8ae4-50fd-b0a0-c63d36960c18",
+        "53dc8b85-0840-55f6-bf36-d50eb63c3982",
+        "d2c79ec0-f304-52a4-81d7-70f7c41b51c1",
+        "640914a0-2f58-5dd1-98f8-8e0773d0d4eb",
+        "e760505e-3429-5b27-b933-9c0ba55d1fd0",
+        "e7050d56-cfb5-547f-8171-25d170102cf6",
+        "40d0444c-f74c-5a9d-85e2-4ef200c044f0",
+        "b5366a5f-e8d5-5029-9344-e79be7b4130a",
+        "97f7a82f-8bc5-563f-84e6-cb7b4eb9d771",
+        "2732a4ae-7431-52c8-bf40-6673d65e754b",
+        "1e639ab8-7220-5d73-8b21-4202c59feb35",
+        "8f6687b2-7394-52ec-baba-d0aad1c43953",
+        "bf02ab8f-59bb-5850-887b-8642df4c6619",
+        "d395a07f-91b1-54e5-b6bf-841783960130",
+        "0c104406-4b06-51af-b137-ad83ad3e5224",
+        "b163cffe-6233-5d6b-ba4e-c42fbd4145d7",
+        "266084f4-a669-53b3-9905-b2f4a04283ca",
+        "1264135e-b08e-584a-9f6b-5039eb562d34",
+        "473443c8-fd92-53b4-b5a2-7fb59d74aa8d",
+        "214931af-6c04-54f0-b937-e9abe968e654",
+        "2835d44a-398a-5642-9366-80b1d6b7a2fa",
+        "7524a550-555b-5fd5-8f8e-a0b6ea3dbd6c",
+        "ccfc1e4a-588b-552a-90c5-07f905af7291",
+        "36191acf-9bad-5977-aea4-e0c19d149653"
+      ],
+      "chunking_strategy": "sections-v4",
+      "removed_layout_lines": [],
+      "original_chunks": 29,
+      "physical_pages": 10,
+      "path": "data/protocols/NCT01729156/Prot_000.pdf"
+    },
+    {
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "nct_id": "NCT03624023",
+      "chunks": 160,
+      "point_ids": [
+        "d696cdb9-d4f9-5280-8a8b-8824e66344a4",
+        "23d598a4-bbb7-53b9-a273-d61bb41ac898",
+        "54418462-4f62-5517-9652-2c2758420ce4",
+        "6e3a2cce-d6c0-57af-90ef-c2999def5e10",
+        "1a8a8ad7-765d-5021-80ce-0dafc374df63",
+        "e29cae3f-e92f-5181-a460-ec821b4a9ce4",
+        "d67299e4-bd0e-558f-97ef-6f1debb810aa",
+        "a08b6fc8-1b9f-59ca-8839-2f1e1170c839",
+        "0bfdf77b-82b1-5904-b982-de918ed536d3",
+        "b8e6f4d0-fa18-5153-98e8-e8f509f7b80f",
+        "a5300784-addd-586f-9246-be15f34382c0",
+        "77d4e383-72c9-58c3-a76c-67783ed8ac0f",
+        "489c2f73-f13d-534a-a7c1-2f644a16a345",
+        "f89bc0a8-3ed5-5397-9f7a-550e3dc6dbcb",
+        "48b55549-08b1-5f85-8dad-d1c75ba8d559",
+        "9a99d1ef-9720-5082-bb51-ee016f4b88bf",
+        "98c36830-a2c8-59ba-87ec-76c0b0f7d271",
+        "487962f8-6f36-58d2-b436-a614335f7db5",
+        "f4772e66-3025-5d4c-ba11-245cebef7f6d",
+        "beb5a26d-5ac1-5df0-a706-75ef9a76dd1d",
+        "d15cf160-e8a2-5f4a-a316-832550a4f7a0",
+        "3a7f0866-003e-5118-81a8-9ce3bf1d0258",
+        "22a42cee-d8b6-581d-8c30-0f7e9449950d",
+        "fd350eaf-5242-5cc2-858e-c65bdb35cb2a",
+        "9588cc58-1ef7-5f8d-b576-cfc63b31f3ec",
+        "b9bdbb8a-05c3-5153-af8d-ee7f3542d2f4",
+        "da0c3a7c-afe1-5e80-8f4b-9704360ed4f6",
+        "d09c2f18-b724-5e36-a261-29887671e0d6",
+        "cb991b33-00a1-5e80-8b8f-8e5af5806eb7",
+        "9d09309e-7535-5ea2-a882-781b6efeeb92",
+        "828f8664-fa9d-5859-84c5-b11c359a0aa5",
+        "2ef88fc1-3790-53ee-a5bf-f5ed9f653dc2",
+        "d2619bb4-532e-5992-bad0-788006d9d627",
+        "7b18818f-c466-59ef-92a5-e631a4f1803c",
+        "4280b070-6259-5e66-81c2-27f031efa39a",
+        "582584dc-5f96-59bb-a4b8-2d2b0adb589e",
+        "2043d460-21e5-59d2-a504-82dfa498c660",
+        "c308b839-1ebc-5986-bcf9-0fe886861d8b",
+        "d64ae8b2-e262-53cd-80a9-85ad7e14522c",
+        "6691bbf3-8dba-58c6-88f5-cd25b3de5d78",
+        "f44dd367-3183-58a7-bfbb-658b09fddf8e",
+        "d2dcd743-b53e-52ca-95b4-3f23546ef45a",
+        "57270921-9583-51b3-81b7-3d8d68da0c5d",
+        "6286a4c2-46b4-57e7-a0a0-583bc9bdb199",
+        "68cbfc98-3440-59b7-b0bd-35044a00064b",
+        "babb0add-bd71-5be5-9f5a-126bececd90b",
+        "c36d4c01-0857-5690-9f3a-888741b39505",
+        "6621573e-3f63-524b-a947-b06c5baf7b32",
+        "dfd74fdb-c081-5646-933c-db3db69165c8",
+        "d6a1dc1b-5fdc-556b-848c-7f04aa550a0f",
+        "b3ca787d-4157-59f5-971d-73463fe01f6b",
+        "f9939e0c-2930-55c8-90ca-8f4ccb2a3689",
+        "d5f3be36-0ec5-59cc-8b94-7d0d06311b3c",
+        "9e1e9d57-ed37-5edb-8194-08cf43068bfe",
+        "5736d311-241b-5f44-a8fb-f31d04521ea9",
+        "c4fb12eb-c495-5cd6-a038-02f5b8b58a71",
+        "82c314d1-07c5-5829-9b5b-01bcd9034e4e",
+        "2b22ed21-a988-5306-9500-25524756ea04",
+        "a6cde3df-b3b8-5ec8-9640-f2cdc3d5c118",
+        "9540c9af-0e9d-573a-a89c-e5ae801101a8",
+        "bd3f4a80-67dd-53be-93c7-1f165d563998",
+        "2871d83b-0cb1-5896-8b28-bebe1152a1d9",
+        "42c81086-625d-5b7a-aba1-9af8556b5a8e",
+        "2201ce94-b42f-58d5-b814-1ad953f481da",
+        "a1668983-9d96-5a96-9b78-98e7ae2a7fbc",
+        "e6a0073a-cc41-5f1f-8615-50c41a48c89c",
+        "77a9162d-4776-53e9-998e-56c494d8fd6c",
+        "8e4ba4d9-fb3b-566d-aaee-fae7bc7c881d",
+        "4e42ea33-7867-51c2-a773-133dc9b19e86",
+        "bc3b8ba4-05a4-5ab6-afae-f73b38d60b82",
+        "3c7ca62d-46b2-55dc-a92e-bb748ca787b4",
+        "35dc88f2-de00-5e8d-a731-ed1518d295cc",
+        "62224f98-5347-5533-8e26-e78ab65d5c5e",
+        "548bd95b-7207-503d-8546-5152d7d00480",
+        "8ee92369-dd12-5877-97c0-33ccdd46ed6d",
+        "4918ad0a-8afb-5ad1-8f08-b8499e3f10a0",
+        "89a91e7b-8bde-5292-b201-09dd6d291add",
+        "0315e439-1dcc-5220-8fbc-329e232d1715",
+        "9f59e12b-bae0-5f94-b767-f2304afc9f1f",
+        "a7a4acba-c68d-59dc-82dd-87e1c9388017",
+        "3a3904d3-ef43-5c68-9493-5bafbe0f3991",
+        "2973350b-f768-5823-b1c5-d734822993b0",
+        "77eb8979-eeac-5e5d-a4e1-0ecb69845010",
+        "6a1e5f80-7407-5435-96cd-8d4f57629e3f",
+        "d4caeb74-4823-564e-a6ff-4d995f11c618",
+        "bd8efea7-f218-5f48-8998-5269fec34715",
+        "a0eef81c-1ff6-57d8-9354-9f87e9c07542",
+        "86b0d211-19bc-59cd-be6d-a46458afd7e7",
+        "59fbd746-02ca-53bf-afb3-e3b96401118f",
+        "0e0ad5ec-41ee-5841-9e87-575829974024",
+        "008ed295-b1fc-5f60-89c0-138b154c0f50",
+        "24e25e48-6423-5a05-8e37-52d9617498b6",
+        "24aff783-841a-5856-b07b-cae87a3af84a",
+        "d6b06a00-4663-5ce6-97c2-ec5a930ed203",
+        "a9a03584-8e6b-5e9c-82de-3727cf458038",
+        "8105bd2b-7c56-5476-bda7-2f6900426406",
+        "440c8be7-76db-5423-978f-46d21055b987",
+        "c7ee3ea4-50e9-54c4-937a-14a0b6c2ed80",
+        "c9364136-fa42-5466-a83e-cb986e296670",
+        "f1c7468f-0cf5-5491-927d-72fd7e204e73",
+        "2c94f0f3-b744-5ba1-81fd-254e0be28371",
+        "868759e4-d93e-5d07-a7b1-b56f349f313e",
+        "c6e29699-f175-51b3-b928-b5ab84647ad4",
+        "f08baa95-0f8e-5532-9d5a-046716d1c2d1",
+        "5a58db01-192c-5436-bd45-22d5e26a116c",
+        "42dcd535-6572-51f3-8b3d-fe383891f52c",
+        "069c13e3-c24e-50d9-b2a9-26f57af616b7",
+        "332188ba-57fd-5b7b-b59d-dc8e011a10c4",
+        "d44441d3-8048-5b1c-99f7-d13dfd8979b6",
+        "254bc77a-de72-5911-91da-bd5e26206b68",
+        "e4d2eced-a123-561a-bb6f-a12c8ff77ef5",
+        "b1b5118f-c3f1-5335-b45f-eae6aa36a028",
+        "2329faf0-d720-5970-a9b1-559fde0ffeaf",
+        "e40d6b07-492d-52f0-a0f1-0b3dd82d3ce0",
+        "14866df9-e81a-558c-80dc-8552d6a6f209",
+        "12361b31-4352-5000-8498-24537c3713b7",
+        "795f0481-b752-5c7b-9c92-e27caf90e6e7",
+        "83f24109-ab40-5eb5-be69-a039e0c4dc53",
+        "0dfde2ad-ba8c-5f23-a6e3-d718a8ca3665",
+        "e76e48af-5f2f-5332-8052-2c722ff571e2",
+        "bc2547cc-f524-5034-b0f1-db9c24e7157e",
+        "db8f3931-a71b-52a5-9d0c-11796db4c218",
+        "434d445a-65ec-5886-8fc8-48f95164cf25",
+        "8a8038ce-23bd-5c24-bc1f-6702d43681e3",
+        "cfeb9a3b-bdda-5bb3-a980-ddbf6f5622b2",
+        "399e7aa3-3154-5125-957f-b9a347ca8a7a",
+        "aa146f04-cd76-536e-abd0-7a9d8cac3c8e",
+        "463430e2-da76-5c73-bd1c-cd110c2ba495",
+        "5ce323e9-e287-5b3f-b13f-d9749a8a86bb",
+        "22954138-596a-5905-bec1-8838e79e4c07",
+        "52bb756e-eedb-58a9-ba2c-711b9cdfaa4f",
+        "d78669cb-a810-57b4-9706-dabc1cf4dae6",
+        "3447a68f-fb24-5639-927f-e5dc9508764a",
+        "990cee6f-d03a-5299-a971-c4f57fbc98d0",
+        "035c6fba-2f2c-5cb1-8c2d-9d61413cf8b7",
+        "7575af4a-a81e-546b-9b3f-0da0f0841c82",
+        "7aab7713-1b69-5f4b-b591-b531b72d5703",
+        "17c33319-4d9f-5bbe-9bb6-9201dfb85a11",
+        "c807c632-3dbf-54ff-849a-c4c23bc7d150",
+        "3bd08680-6f12-5b03-82df-b84df2bf3a6d",
+        "5353b949-66a4-52d6-9e2a-e5c48a22a990",
+        "cff235f0-5ce9-507a-bff0-63333e29f903",
+        "a0007806-6c70-57c3-af70-5c59c09fa4dc",
+        "b4fcaa29-dfb5-530b-9a7f-9ff733cd702c",
+        "f5b2eed4-ccf7-512a-b41e-7c3c0fb28458",
+        "1ad8104a-a91f-556f-80c2-4488a9846e31",
+        "cf9b3ed9-443c-58ac-a05c-454c63786388",
+        "452a0014-e43c-53a9-8b31-4e4e10afdbee",
+        "051b5dee-28e1-54c8-a99c-89b3b17749b9",
+        "a4149805-9aad-5ad6-9bde-7128af28466c",
+        "e8928312-4bc8-5fc6-9656-bb66b02a6a16",
+        "f89dd630-143b-50e2-b431-aa5c9ec0f2b9",
+        "ca9fce5a-77e6-502c-9943-19f3b9456988",
+        "c4d16406-639a-5b18-8641-f65ebedd6c8e",
+        "26dab59c-39c8-5883-b38f-f6f7d80ee728",
+        "bce2ad5e-4932-5a92-a3c6-57f636b4a1fe",
+        "f479e857-cd76-5575-ad4a-5ab0ff2d7337",
+        "e805f111-e2b5-5f0e-a718-95e4cfaa324c",
+        "3e4750c0-7ffd-504d-8040-5d1ed05ea81e",
+        "3d330176-6ff9-59d1-88e4-c8cf92ed826d"
+      ],
+      "chunking_strategy": "sections-v4",
+      "removed_layout_lines": [
+        {
+          "physical_page": 1,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 1,
+          "line": "CONFIDENTIAL 18-FDF-C002 25Mar2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 1,
+          "line": "1 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 2,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 2,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 2,
+          "line": "2 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 2,
+          "line": "TABLE OF CONTENTS ....................................................................................................................................... 2",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "PROTOCOL APPROVAL PAGE .............................................................................................................................. 5",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "STATEMENT OF COMPLIANCE ............................................................................................................................. 6",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "1 PROTOCOL SUMMARY ................................................................................................................................... 7",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "1.1 Synopsis ...................................................................................................................................................... 7",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "1.2 Schema ..................................................................................................................................................... 11",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "1.3 Schedule of Activities (SoA) ................................................................................................................... 12",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "2 INTRODUCTION .............................................................................................................................................. 14",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "2.1 Study Rationale ........................................................................................................................................ 14",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "2.2 Background ............................................................................................................................................... 15",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "2.3 Risk/Benefit Assessment ........................................................................................................................ 18",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "2.3.1 Known Potential Risks .................................................................................................................... 18",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "2.3.2 Known Potential Benefits ............................................................................................................... 19",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "2.3.3 Assessment of Potential Risks and Benefits ............................................................................... 19",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "3 OBJECTIVES AND ENDPOINTS .................................................................................................................. 20",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "4 STUDY DESIGN ............................................................................................................................................... 21",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "4.1 Overall Design .......................................................................................................................................... 21",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "4.2 Scientific Rationale for Study Design .................................................................................................... 22",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "4.3 Justification for Dose ............................................................................................................................... 22",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "4.4 End of Study Definition ............................................................................................................................ 22",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "5 STUDY POPULATION .................................................................................................................................... 23",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "5.1 Inclusion Criteria ...................................................................................................................................... 23",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "5.2 Exclusion Criteria ..................................................................................................................................... 24",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "5.3 Screen Failures ........................................................................................................................................ 24",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6 STUDY INTERVENTION ................................................................................................................................ 26",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.1 Study Intervention(s) Administration ..................................................................................................... 26",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.1.1 Study Intervention Description ....................................................................................................... 26",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.1.2 Dosing and Administration ............................................................................................................. 26",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.2 Preparation/Handling/Storage/Accountability ...................................................................................... 28",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.2.1 Acquisition and accountability ........................................................................................................ 28",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.2.2 Formulation, Appearance, Packaging, and Labeling ................................................................. 28",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.2.3 Product Storage and Stability ........................................................................................................ 29",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.2.4 Preperation .................................................................................................................................. 30",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.3 Measures to Minimize Bias: Randomization and Blinding ................................................................. 30",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.4 Study Intervention Compliance .............................................................................................................. 30",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.5 Concomitant Therapy/Medication .......................................................................................................... 30",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.6 Prohibited Therapy/Medication .............................................................................................................. 31",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "6.7 Standard of care for diabetic lower limb ulcers .................................................................................... 31",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "7 STUDY INTERVENTION DISCONTINUATION and SUBJECT WITHDRAWAL ................................... 33",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "7.1 STUDY INTERVENTION DISCONTINUATION .................................................................................. 33",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "7.2 Subject Withdrawal from the Study ....................................................................................................... 33",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "7.3 Lost to Follow-Up ..................................................................................................................................... 34",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "8 STUDY ASSESSMENTS AND PROCEDURES.......................................................................................... 35",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "8.1 Efficacy Assessments ............................................................................................................................. 35",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "8.1.1 Ulcer evaluation-wound size .......................................................................................................... 35",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "8.1.2 Ulcer evaluation-wound Grading ................................................................................................... 35",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 3,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 3,
+          "line": "3 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.1.3 Ulcer evaluation-wound volume (Optional) .................................................................................. 36",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.1.4 Ulcer evaluation-Granulation rate and quality of granulation tissue ........................................ 36",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2 Safety and Other Assessments ............................................................................................................. 36",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2.1 Inform Consent ................................................................................................................................ 36",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2.2 Screening, Eligibility, and Enrollment ........................................................................................... 36",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2.3 Demographics .................................................................................................................................. 37",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2.4 Medical History ................................................................................................................................ 37",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2.5 Laboratory, Pregnancy and Panel reactive antibody Tests ....................................................... 37",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2.6 Physical Examination, Height, and Weight .................................................................................. 38",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2.7 Vital Signs .................................................................................................................................. 38",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2.8 Ankle Brachial Index ....................................................................................................................... 38",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2.9 Standard of Care ............................................................................................................................. 38",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.2.10 Assessment of Adverse Event ....................................................................................................... 38",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.3 Study Schedule ........................................................................................................................................ 38",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.3.1 Screening Visit (Visit 1) ................................................................................................................... 39",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.3.2 Treatment DAy 1 Visit (Visit 2) ...................................................................................................... 39",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.3.3 Treatment Visits (Visit 3~13) .......................................................................................................... 40",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.3.4 Week 12/End of treatment Visit (Visit 14) .................................................................................... 40",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.3.5 Follow-up Visits (Visit 15-21) ......................................................................................................... 41",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.3.6 Unscheduled Visit ............................................................................................................................ 41",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.4 Adverse Events and Serious Adverse Events ..................................................................................... 41",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.4.1 Definition of Adverse Events (AE) ................................................................................................. 41",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.4.2 Definition of Serious Adverse Events (SAE)................................................................................ 42",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.4.3 Classification of an Adverse Event ............................................................................................... 42",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.4.4 Adverse Event Reporting ............................................................................................................... 44",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.4.5 Serious Adverse Event Reporting ................................................................................................. 44",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "8.4.6 Pregnancy Reporting ...................................................................................................................... 45",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9 STATISTICAL CONSIDERATIONS............................................................................................................... 46",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9.1 Statistical Hypotheses ............................................................................................................................. 46",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9.2 Sample Size Determination .................................................................................................................... 46",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9.3 Populations for Analyses ........................................................................................................................ 46",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9.4 Statistical Analyses .................................................................................................................................. 46",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9.4.1 General Approach ........................................................................................................................... 46",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9.4.2 Analysis of the Primary Endpoint .................................................................................................. 47",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9.4.3 Analysis of the Secondary Endpoints ........................................................................................... 47",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9.4.4 Safety Analyses ............................................................................................................................... 47",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9.4.5 Baseline Descriptive Statistics ....................................................................................................... 48",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "9.4.6 Planned Interim Analyses ............................................................................................................... 48",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "10 SUPPORTING DOCUMENTATION AND OPERATIONAL CONSIDERATIONS .................................. 49",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "10.1 Regulatory, Ethical, and Study Oversight Considerations ................................................................. 49",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "10.1.1 Informed Consent Process ............................................................................................................. 49",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "10.1.2 Study Discontinuation and Closure ............................................................................................... 50",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "10.1.3 Confidentiality and Privacy ............................................................................................................. 50",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "10.1.4 Future Use of Stored Specimens and Data ................................................................................. 51",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "10.1.5 Key Roles and Study Governance ................................................................................................ 51",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "10.1.6 Safety Oversight .............................................................................................................................. 51",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 4,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 4,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 4,
+          "line": "4 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 4,
+          "line": "10.1.7 Clinical Monitoring ........................................................................................................................... 51",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 4,
+          "line": "10.1.8 Quality Assurance and Quality Control ........................................................................................ 52",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 4,
+          "line": "10.1.9 Data Handling and Record Keeping ............................................................................................. 52",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 4,
+          "line": "10.1.10 Protocol Deviations ......................................................................................................................... 53",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 4,
+          "line": "10.1.11 Publication and Data Sharing Policy............................................................................................. 53",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 4,
+          "line": "10.1.12 Conflict of Interest Policy ................................................................................................................ 54",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 4,
+          "line": "11 ABBREVIATIONS ............................................................................................................................................ 55",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 4,
+          "line": "12 REFERENCES ................................................................................................................................................. 57",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 4,
+          "line": "13 PROTOCOL AMENDMENT HISTORY ......................................................................................................... 58",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 5,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 5,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 5,
+          "line": "5 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 6,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 6,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 6,
+          "line": "6 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 7,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 7,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 7,
+          "line": "7 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 8,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 8,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 8,
+          "line": "8 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 9,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 9,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 9,
+          "line": "9 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 10,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 10,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 10,
+          "line": "10 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 11,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 11,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 11,
+          "line": "11 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 12,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 12,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 12,
+          "line": "12 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 13,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 13,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 13,
+          "line": "13 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 14,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 14,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 14,
+          "line": "14 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 15,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 15,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 15,
+          "line": "15 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 16,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 16,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 16,
+          "line": "16 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 17,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 17,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 17,
+          "line": "17 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 18,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 18,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 18,
+          "line": "18 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 19,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 19,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 19,
+          "line": "19 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 20,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 20,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 20,
+          "line": "20 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 21,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 21,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 21,
+          "line": "21 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 22,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 22,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 22,
+          "line": "22 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 23,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 23,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 23,
+          "line": "23 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 24,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 24,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 24,
+          "line": "24 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 25,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 25,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 25,
+          "line": "25 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 26,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 26,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 26,
+          "line": "26 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 27,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 27,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 27,
+          "line": "27 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 28,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 28,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 28,
+          "line": "28 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 29,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 29,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 29,
+          "line": "29 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 30,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 30,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 30,
+          "line": "30 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 31,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 31,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 31,
+          "line": "31 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 32,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 32,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 32,
+          "line": "32 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 33,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 33,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 33,
+          "line": "33 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 34,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 34,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 34,
+          "line": "34 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 35,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 35,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 35,
+          "line": "35 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 36,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 36,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 36,
+          "line": "36 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 37,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 37,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 37,
+          "line": "37 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 38,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 38,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 38,
+          "line": "38 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 39,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 39,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 39,
+          "line": "39 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 40,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 40,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 40,
+          "line": "40 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 41,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 41,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 41,
+          "line": "41 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 42,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 42,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 42,
+          "line": "42 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 43,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 43,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 43,
+          "line": "43 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 44,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 44,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 44,
+          "line": "44 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 45,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 45,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 45,
+          "line": "45 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 46,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 46,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 46,
+          "line": "46 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 47,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 47,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 47,
+          "line": "47 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 48,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 48,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 48,
+          "line": "48 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 49,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 49,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 49,
+          "line": "49 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 50,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 50,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 50,
+          "line": "50 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 51,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 51,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 51,
+          "line": "51 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 52,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 52,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 52,
+          "line": "52 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 53,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 53,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 53,
+          "line": "53 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 54,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 54,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 54,
+          "line": "54 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 55,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 55,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 55,
+          "line": "55 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 56,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 56,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 56,
+          "line": "56 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 57,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 57,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 57,
+          "line": "57 of 58",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 58,
+          "line": "Transwell Biotech Co., Ltd Protocol Version 3.0",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 58,
+          "line": "CONFIDENTIAL 18-FDF-C002 25MAR2019",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 58,
+          "line": "58 of 58",
+          "reason": "printed-page-counter"
+        }
+      ],
+      "original_chunks": 152,
+      "physical_pages": 58,
+      "path": "data/protocols/NCT03624023/Prot_SAP_000.pdf"
+    },
+    {
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "nct_id": "NCT03161327",
+      "chunks": 197,
+      "point_ids": [
+        "d6cb3e68-3b6a-5ade-be1d-508c253729a3",
+        "c71a00b1-4f8b-5983-bb38-cb070b9d0e9e",
+        "878feffa-8026-5e12-929e-7940fd333dc9",
+        "e5d0df3d-9967-5752-9f1b-01e9dab6de1b",
+        "99c75654-3d22-508f-8b10-ac76d60fd265",
+        "988fe74b-7553-5900-a63f-b6bf444383b8",
+        "20d8c1ca-9aea-5a57-b2bf-8cb42dc25768",
+        "b3cafe5a-59c5-53b6-9b3b-0002de6c6390",
+        "5c3cd5e8-ed2d-542b-be03-ecbaa2532ebf",
+        "018f0117-da4f-5098-9e87-987152ab688b",
+        "9bd5983e-a683-5ba4-9b3e-7188ad1f3d3b",
+        "5a1d166d-66c4-5569-bca6-3f9532d1569c",
+        "cc9adebd-fa97-5675-8d37-509cd7694c36",
+        "f13f003c-7136-565d-ac7d-f00996bc696a",
+        "2b311848-0cc5-5238-8562-79677eb560df",
+        "137c67ad-6295-5eb2-935a-4d6719eefdfb",
+        "e20e206b-485b-5230-859b-245dbf646b16",
+        "aee7c9d4-5624-540d-8549-23965ab7215d",
+        "23c7e790-02b4-510b-937a-d803b8d824c6",
+        "e4171b94-2123-5c18-9baf-66892a1145a3",
+        "e79ffa80-b7ed-5f22-8aac-9d5aeea49c5d",
+        "db632ef6-5645-50fe-85b6-7c9ce33ae08c",
+        "890b9545-723c-550f-8618-6c8ce363a14c",
+        "e1fd9452-c83d-5fb9-8008-1f42473c4444",
+        "1eb1e0ed-33a8-54ca-82be-a39bdedeb72d",
+        "e9681df2-3456-5d18-bc78-3b8b341fd52a",
+        "4c53e18f-96b0-51b4-9ff2-073d8dce65e1",
+        "d5ecde04-911c-586e-a202-b9fbdcb7bd64",
+        "30e4be8e-0f9d-5e04-ba85-a936c83f34c5",
+        "bcace1dc-e3ae-55b4-baef-000c52ccd1bd",
+        "c2a8a5ce-6124-5b86-9e0f-741739809485",
+        "dd5670ca-7ff9-56dc-af8c-288af5151005",
+        "eef1db8b-d359-589d-b4f6-2e64be0bae75",
+        "7a8cbb1f-b34c-5952-b159-da0643d00aef",
+        "f54b269c-947b-535c-8cc3-9c347409690b",
+        "cdddad41-4816-521e-bc6d-fadfd505a629",
+        "f4a629da-f61b-5af1-9544-0b19b8122c26",
+        "bb3ba2ce-be2e-57ca-ac74-47424bdd0e11",
+        "5761d784-62fb-59b1-b530-302617f4a527",
+        "cb35c484-3dd6-5f85-9385-d64229c348de",
+        "06882747-4e75-5146-9c06-b2d48ffbdaa9",
+        "1e78813c-e3bd-5ba2-a703-0b15ee35fb5b",
+        "0e0618d3-d15d-5605-a8bc-162cb6cc90a3",
+        "2be8586b-b840-5bec-b365-85bd99f9e4fc",
+        "a98a422b-9398-5058-8779-6ab254e6209a",
+        "f208347f-1b33-5c0b-8060-8350de19eda5",
+        "5dd3b3e9-ede3-5e7a-8754-b148c9cf0f57",
+        "6bf89e7a-c940-5739-aa56-d7f22d9bcbc7",
+        "567fd323-e002-5e74-abc6-6490b6ad62f4",
+        "098cc203-1092-5193-86b8-79f72d30a8bc",
+        "c468c12f-5582-5b1e-b3d4-210b8b9dc29f",
+        "e3a54bcc-b40b-5e6c-9dea-ee110dbe5da2",
+        "a86d7df7-04df-5e1b-89f9-9321546053c7",
+        "04f004a1-dc28-54f0-b02a-c3d69ff52669",
+        "881d5533-7107-5869-b875-136683c15af3",
+        "e5b4423d-ee53-5588-9575-c8647594a3f1",
+        "b3e294cb-9927-5a2b-98a0-bd394566bdcf",
+        "d709fe3a-13fe-5f87-a62f-7ec03429bd7c",
+        "4295d17c-b227-5fd4-88d4-1b0ade10c57d",
+        "b838fe76-f22f-5688-bc11-944ed362a59a",
+        "678d104d-da9e-5a24-b7fa-aa480cd28f3d",
+        "4907a6c4-51ea-537d-8ebf-4d32e1c59c7b",
+        "a1b82789-245e-5e3e-a557-a8cb9956d449",
+        "95e3b32a-baf4-573c-833f-a975f9b595dc",
+        "fed003d1-b3c8-5c80-b705-87347909af15",
+        "e167e159-df89-5239-a6e4-e8dde18bc13a",
+        "16a99184-f4dd-531f-8224-d70d7ae6b5c0",
+        "b9d2f56c-70f2-56bb-8ab4-02e30d263d34",
+        "5bcaba2b-3631-5014-910d-dd1563716bb5",
+        "7d5f79d3-1ee1-5039-8284-fb9dba5d3e09",
+        "1b0d749a-6e4c-56fc-a626-7f63a4912fa0",
+        "cd0dd575-b264-57e0-bac2-9ea0f17458eb",
+        "1131d13f-a666-575f-8f24-1fbc5fd738c1",
+        "865c22e4-a7d3-5a39-87ca-3acae515c9eb",
+        "17085a56-9138-5b14-ac09-9526ca29334a",
+        "090f6051-13a7-58eb-9247-2a5116605828",
+        "7c0ae568-b9b7-5038-af6c-8215d5c868a8",
+        "21ab6afa-49b2-5ceb-9358-1eba0b0d9da6",
+        "41547fd2-b18a-5403-bc47-879722ae7f62",
+        "f62a8fdc-0576-5b62-8df0-459a5149e459",
+        "85ffe436-09a1-57a5-8c40-3bea37ff2ba0",
+        "3aae5648-f466-55e3-ba6b-9085fe50543f",
+        "28448189-0bbb-5cad-98f8-a1178189ffde",
+        "39f60607-24c0-5955-9403-e25818043c6c",
+        "722b2833-a54a-5b12-b5ec-1771b5932134",
+        "09bdbf55-9628-5cc5-960a-31761f50dccb",
+        "279ba797-9c22-56f8-9b20-bf02d70998e2",
+        "36c79d0a-b1ef-5a99-a213-139f43f02ed7",
+        "ac4149ba-f3e9-5ed7-872c-8891dc84c529",
+        "b7b4e026-47c7-5b14-bf57-51dac5028ff7",
+        "19c55cf9-9fea-5bd0-bcb6-a60526ee5bf3",
+        "64e6279b-4f57-54da-aea3-61b188c311bc",
+        "2eb2a9a5-74e4-5aea-b2a7-4e87a188820d",
+        "080c686c-ecf0-586d-9dad-b49058043d43",
+        "8076891b-2eb5-52db-8fca-3f18053d99dd",
+        "d322a748-30f6-545e-b8ab-c6cd7cea8d5c",
+        "76affb58-165b-525b-9ca7-46637edb1459",
+        "08f2cb35-3551-57bb-b0f3-9e3fea290294",
+        "88990d9a-5bc6-5473-9f40-d20660f8555c",
+        "bfa4c94a-115a-594d-a088-39986b954d56",
+        "99f56fac-02be-5864-b17c-7225d7cf45f5",
+        "c70a91f1-3d31-54c8-acbb-f88f8577b5f4",
+        "2793b7ec-9097-5255-81b0-c88f36f0a7cb",
+        "ebd2bb90-809a-5fee-83f0-0237b3b07184",
+        "d3e282f5-27e7-5a05-998f-2f67a440e458",
+        "8d27b972-2de0-5acb-91bb-c0b5f83ab2d1",
+        "103271af-9452-583b-a071-ce6970c3d730",
+        "d3e3f568-e669-5d11-a212-2a5d42d2c810",
+        "00ae294f-896c-5f9d-b5fe-7fe7ae76a14d",
+        "38ed5846-39ee-5d30-b64d-7f636ccff813",
+        "1e8655fe-02a1-5656-a963-f5d757d5da0b",
+        "4f5e5780-7dfa-5c1c-9aa0-52cf3ba6808f",
+        "7c48661a-b895-59f4-ad31-e26c7da4774d",
+        "a48d8a62-862a-53d1-8ae3-72c57bde3c62",
+        "10022001-76ba-5e07-b046-f5d9e9769e04",
+        "461ccadf-4ae9-5c40-bb33-83e9f783b113",
+        "02897925-5154-5bb1-a34a-961adfbd6f00",
+        "a63791d1-9976-5830-a2db-1ac73092ed44",
+        "ff959436-59ef-56c2-bbcc-1c3c9fb47166",
+        "2769ade1-051e-571d-a460-e1778fbe1381",
+        "30823cd3-e0cc-5b4a-bd29-70418f87efac",
+        "8df08875-5b22-5d6f-9709-6ef9f53338d2",
+        "bdd7283c-b4c3-558d-a7a0-98565f324aa0",
+        "151e0ebb-3a83-5504-ab5c-2c4c92d79ace",
+        "cf162839-8fa7-56e8-80e3-63f346346ce2",
+        "fa3ac97f-7b6e-5bf4-9e1c-6262b95a83ff",
+        "2437a7bb-c216-5575-8fa6-89401a2b51da",
+        "5c514a91-5c7e-5df0-b114-b72c5865b3b3",
+        "638e1dee-9aa9-5059-ac4f-4c253602bf13",
+        "1b6be5c2-cc08-56a3-87a6-cf47fd155a82",
+        "5cd9ec46-6aa2-5232-bf9c-8a4296773f67",
+        "42a4738e-497a-5558-bdc1-3616eda41350",
+        "ba0c5e4d-0a09-5f17-872f-0bfd27f2e9c0",
+        "9695cb83-c5f4-5f54-8b7b-b93ae1fb3e27",
+        "af2f9f23-7936-57cd-bfcf-683ec37606aa",
+        "2bb452f7-7b45-56cb-95d4-3068526dba37",
+        "06430e7e-625b-55f6-8560-09b71a398860",
+        "3c11f445-1ce0-59d1-8a3d-7b1f9b5b1d12",
+        "382c7936-2cae-5ffe-9d12-262760c95a71",
+        "aed5e751-3c39-5da2-83fa-5c51c3a85f87",
+        "84e2cb3f-eadf-590d-8a0f-b658b3066ae7",
+        "45b75dca-d7a1-54c8-826f-74645dd26e27",
+        "957c280f-3b50-52d9-b846-b6c3448605ab",
+        "609e68cc-c358-5348-9f09-e82ef9de7f0b",
+        "76db9848-a104-5e68-bda7-57b7afb6ff88",
+        "0238b74d-f319-5c23-b0a2-3a48595b63d3",
+        "4b5c677e-af88-5964-918a-fef47c59a6a1",
+        "00e8bd66-f7e9-5967-b90d-dcc5e197d4f1",
+        "468faca4-2c28-5b23-9794-71f4dfe9765c",
+        "5fe8c716-9704-5b68-a2f1-b02eb7b02782",
+        "fb8b3ebc-21c2-5fbe-a025-65c3cc4dec79",
+        "a70d1b1a-7ab0-5393-b638-ddf2e6317ebb",
+        "98a33f36-9f77-5775-bba5-ff3cf5504bb2",
+        "35f07fbd-fb29-58f5-8ed7-a55c791ccc2d",
+        "616ac5dd-0b08-53e1-a706-cc6b030bb5e8",
+        "28e504d6-8d19-5cf6-9ea6-5c955cb7de87",
+        "a627ff59-5192-5a93-97af-13e30625902c",
+        "25e7ad66-0167-55de-b316-c330a0f6b5de",
+        "2335d2ac-c0f4-5001-993b-1b693f1b86c1",
+        "e397540b-f3ae-527f-aacd-05e17b5820dd",
+        "2e50621c-3904-5809-8f45-81f111947835",
+        "66b68ccb-d261-59c2-8465-71302831221c",
+        "1c110e1c-6436-585b-87ca-c30a5f011dac",
+        "47053e43-f968-5505-bf6d-b8b44789c99f",
+        "c20abd9e-f2f0-5091-8596-939f5dbaeb19",
+        "4ee856ca-d323-51c1-819c-41548e7d1ae1",
+        "def504b4-d038-5036-ab85-1de5c2579ac2",
+        "3283aa0a-6b6d-55fa-af89-53f0337018be",
+        "06e30b98-92e1-5f4c-a888-ecb64bbbd16c",
+        "820334d8-262a-5eb0-ba5b-5e199f46ddf1",
+        "442f6ec1-431a-512a-b6aa-43be13bef084",
+        "9ffad797-7125-5be3-aaf7-e740f89a0398",
+        "939c7478-a643-583d-8fb3-be947889e19a",
+        "370acca2-748b-5763-bb96-dc8d7c3d3dc4",
+        "3f3a3c7d-5dcb-596f-8418-a2c48bfaabf6",
+        "d33b9811-6a70-5688-bcd5-3f504ae1b85f",
+        "acc8cde9-da4b-51f8-ad1a-1e431d32fff8",
+        "16c5c0aa-3fc4-59ac-970a-920c594d795d",
+        "54564940-4042-52f8-bb73-b0624b132958",
+        "8fe20c8d-99e2-517d-9781-c3cb236230b7",
+        "2305b2e6-6e8a-546d-904f-a381724f9136",
+        "ef10bf63-1e52-5e0a-8149-7334478e245b",
+        "3e80af3e-6c46-544c-b7a8-4bca0cc519ac",
+        "c7ceea1c-6816-5b0c-bf2f-ecc4c5f33a35",
+        "9432e443-14c9-53d8-bc39-82102943c10b",
+        "c48c232d-4815-560d-88c2-de7d71571a9f",
+        "9066214c-96e4-5aea-bf5b-c3cbaca0a734",
+        "c77a6efa-7af3-5d7d-a598-a4278e613cbd",
+        "5ea6c6e1-6d8d-50ae-a52c-d761be82b240",
+        "338c81d6-ce43-5f86-b30f-1096d42a24ea",
+        "204ac672-eef6-5d29-a58a-c0220201d57d",
+        "704e31ae-5c09-5e0d-8286-dfcdc6e143b7",
+        "2417bbfa-3366-55d6-ae99-a6749e872305",
+        "4441bca9-2592-5a39-8858-076b8f9f0ee9",
+        "b4c3a9ff-979b-5b11-b620-9221a61b22bf",
+        "692d5c83-b264-591d-bed2-f29bf903e7ac",
+        "7120650e-4114-5c96-9ced-f70ac920887a"
+      ],
+      "chunking_strategy": "sections-v4",
+      "removed_layout_lines": [
+        {
+          "physical_page": 1,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 1,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 1,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 1,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 2,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 2,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 2,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 2,
+          "line": "Attachments......................................................................................41",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "PI Obligations....................................................................................42",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 2,
+          "line": "Event History .....................................................................................43",
+          "reason": "table-of-contents-dot-leader"
+        },
+        {
+          "physical_page": 3,
+          "line": "1",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 3,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 3,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 3,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 3,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 3,
+          "line": "Page 1 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 4,
+          "line": "2",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 4,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 4,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 4,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 4,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 4,
+          "line": "Page 2 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 5,
+          "line": "3",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 5,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 5,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 5,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 5,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 5,
+          "line": "Page 3 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 6,
+          "line": "4",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 6,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 6,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 6,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 6,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 6,
+          "line": "Page 4 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 7,
+          "line": "5",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 7,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 7,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 7,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 7,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 7,
+          "line": "Page 5 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 8,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 8,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 8,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 8,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 8,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 9,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 9,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 9,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 9,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 9,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 10,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 10,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 10,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 10,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 10,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 11,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 11,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 11,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 11,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 11,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 12,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 12,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 12,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 12,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 12,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 13,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 13,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 13,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 13,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 13,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 14,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 14,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 14,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 14,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 14,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 15,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 15,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 15,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 15,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 15,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 16,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 16,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 16,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 16,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 16,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 17,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 17,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 17,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 17,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 17,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 18,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 18,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 18,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 18,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 18,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 19,
+          "line": "17",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 19,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 19,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 19,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 19,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 19,
+          "line": "Page 17 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 20,
+          "line": "18",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 20,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 20,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 20,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 20,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 20,
+          "line": "Page 18 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 21,
+          "line": "19",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 21,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 21,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 21,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 21,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 21,
+          "line": "Page 19 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 22,
+          "line": "20",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 22,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 22,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 22,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 22,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 22,
+          "line": "Page 20 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 23,
+          "line": "21",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 23,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 23,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 23,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 23,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 23,
+          "line": "Page 21 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 24,
+          "line": "22",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 24,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 24,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 24,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 24,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 24,
+          "line": "Page 22 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 25,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 25,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 25,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 25,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 25,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 26,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 26,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 26,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 26,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 26,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 27,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 27,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 27,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 27,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 27,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 28,
+          "line": "26",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 28,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 28,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 28,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 28,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 28,
+          "line": "Page 26 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 29,
+          "line": "27",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 29,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 29,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 29,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 29,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 29,
+          "line": "Page 27 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 30,
+          "line": "28",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 30,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 30,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 30,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 30,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 30,
+          "line": "Page 28 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 31,
+          "line": "29",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 31,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 31,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 31,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 31,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 31,
+          "line": "Page 29 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 32,
+          "line": "30",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 32,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 32,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 32,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 32,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 32,
+          "line": "Page 30 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 33,
+          "line": "31",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 33,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 33,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 33,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 33,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 33,
+          "line": "Page 31 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 34,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 34,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 34,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 34,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 34,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 35,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 35,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 35,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 35,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 35,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 36,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 36,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 36,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 36,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 36,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 37,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 37,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 37,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 37,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 37,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 38,
+          "line": "36",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 38,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 38,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 38,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 38,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 38,
+          "line": "Page 36 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 39,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 39,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 39,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 39,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 39,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 40,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 40,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 40,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 40,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 40,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 41,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 41,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 41,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 41,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 41,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 42,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 42,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 42,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 42,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 42,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 43,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 43,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 43,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 43,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 43,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 44,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 44,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 44,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 44,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 44,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 45,
+          "line": "PROTOCOL Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 45,
+          "line": "Pereira Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 45,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 45,
+          "line": "Protocol Title: Sensitivity and specificity of digital ankle brachial index (ABI) as a screening tool in",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 45,
+          "line": "detecting peripheral arterial disease: A single center, prospective clinical trial",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 46,
+          "line": "44",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 46,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 46,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 46,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 46,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 46,
+          "line": "Page 44 of 45",
+          "reason": "printed-page-counter"
+        },
+        {
+          "physical_page": 47,
+          "line": "45",
+          "reason": "repeated-page-number-offset"
+        },
+        {
+          "physical_page": 47,
+          "line": "PROTOCOL",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 47,
+          "line": "Biomedical Research",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 47,
+          "line": "Saint Louis University",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 47,
+          "line": "Protocol # 28225",
+          "reason": "repeated-margin-banner"
+        },
+        {
+          "physical_page": 47,
+          "line": "Page 45 of 45",
+          "reason": "printed-page-counter"
+        }
+      ],
+      "original_chunks": 135,
+      "physical_pages": 47,
+      "path": "data/protocols/NCT03161327/Prot_SAP_000.pdf"
+    }
+  ],
+  "points": 46042,
+  "scope": "Copied v3 index; only the four development PDFs re-chunked. Remaining documents unchanged.",
+  "cloud_uploads": 0,
+  "policy": "docs/upgrade-policy-v4.json"
+}

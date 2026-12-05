@@ -1,0 +1,93 @@
+{
+  "timestamp_utc": "2026-12-05T12:15:36.596660+00:00",
+  "checks": [
+    {
+      "command": [
+        "backend/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "backend/tests"
+      ],
+      "exit_code": 0,
+      "output": "........................................                                 [100%]\n40 passed in 0.91s\n"
+    },
+    {
+      "command": [
+        "backend/.venv/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "output": "No broken requirements found.\nWARNING: The directory '/Users/aditisharma/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\n"
+    },
+    {
+      "command": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "build"
+      ],
+      "exit_code": 0,
+      "output": "\n> clinical-trial-analyst-frontend@0.1.0 build\n> webpack --mode production\n\nassets by status 149 KiB [cached] 1 asset\nasset index.html 272 bytes [compared for emit] [minimized]\norphan modules 150 KiB [orphan] 16 modules\nruntime modules 1.43 KiB 5 modules\ncacheable modules 162 KiB\n  modules by path ./src/ 160 KiB\n    ./src/index.tsx + 16 modules 154 KiB [built] [code generated]\n    ./node_modules/css-loader/dist/cjs.js!./src/styles.css 5.11 KiB [built] [code generated]\n  modules by path ./node_modules/ 2.31 KiB\n    ./node_modules/css-loader/dist/runtime/noSourceMaps.js 64 bytes [built] [code generated]\n    ./node_modules/css-loader/dist/runtime/api.js 2.25 KiB [built] [code generated]\nwebpack 5.113.0 compiled successfully in 4666 ms\n"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "config",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "sh",
+        "-n",
+        "backend/scripts/serve_parallel_ollama.sh"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "backend/.venv/bin/python",
+        "-m",
+        "compileall",
+        "-q",
+        "backend/app",
+        "backend/evaluation"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  ],
+  "verdict": "PASS",
+  "limitations": [
+    "Docker daemon was unavailable; Compose deployment not runtime-verified.",
+    "Live LlamaParse integration verified on 4 PDFs / 20 pages. Account billing was not queried."
+  ],
+  "clinical_dataset": {
+    "status": "PASS",
+    "validation_report": "docs/clinical-dataset-validation.json",
+    "benchmark_report": "docs/clinical-retrieval-benchmark.json",
+    "questions": 28,
+    "reference_spans_verified": 40,
+    "judgments": 141,
+    "label_reviewer": "AI",
+    "clinician_validated": false,
+    "cloud_requests_made": 0
+  }
+}

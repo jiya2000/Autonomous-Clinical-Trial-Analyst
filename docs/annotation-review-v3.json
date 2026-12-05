@@ -1,0 +1,24 @@
+{
+  "new_reviews": [
+    {
+      "question_id": "clinical-013",
+      "point_id": "6256996f-2117-5e08-8b51-75f0a0475192",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "41052ea30dde192829486e85c32b5476b7438ee28859b5a77e26b46416740be1",
+      "grade": 0,
+      "rationale": "Background cohort age range, not study inclusion minimum age.",
+      "reviewed_physical_page": 15
+    },
+    {
+      "question_id": "clinical-021",
+      "point_id": "4ccf598f-8370-5c4e-b127-e4df34e14728",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "abe6fb801466eda9b5f1f7517d4256b70464959d06747f720eb5aac2558e002a",
+      "grade": 0,
+      "rationale": "Administrative event history; does not state requested sample-size change.",
+      "reviewed_physical_page": 46
+    }
+  ],
+  "procedure": "Rank/score/config hidden; original PDF content checked",
+  "clinician_validated": false
+}

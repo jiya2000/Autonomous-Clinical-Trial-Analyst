@@ -1,0 +1,59 @@
+{
+  "claims": {
+    "three_agents": {
+      "status": "implemented",
+      "agents": [
+        "RetrievalAgent",
+        "AnalysisAgent",
+        "VerificationAgent"
+      ]
+    },
+    "150_documents_500_pages": {
+      "verified": true,
+      "documents": 150,
+      "pages": 10775
+    },
+    "llamaparse_integration": {
+      "verified": true,
+      "documents": 4,
+      "pages": 20,
+      "scope": "Selected subset; remaining PDFs use local parsing"
+    },
+    "llamaparse_corpus": {
+      "verified": false,
+      "documents": 4,
+      "required": false,
+      "scope": "Full cloud coverage is not required for the agreed hybrid mode"
+    },
+    "95_percent_retrieval_precision": {
+      "verified": false,
+      "measured_precision": 0.4,
+      "evaluation_kind": "clinical-question-relevance",
+      "dataset_id": "clinical-trial-passages-v1",
+      "k": 5,
+      "label_reviewer": "AI"
+    },
+    "40_percent_latency_reduction": {
+      "verified": true,
+      "measured_percent": 99.98975563182071,
+      "scope": "repeated queries within cache TTL only"
+    },
+    "2x_processing": {
+      "verified": false,
+      "measured_speedup": 1.675149403648646,
+      "scope": "concurrent independent workflow batch vs sequential same batch"
+    },
+    "live_monitoring": {
+      "status": "implemented; covered by streaming and WebSocket integration tests"
+    }
+  },
+  "live_points": 45968,
+  "benchmark_corpus_matches": {
+    "retrieval": true,
+    "latency": true,
+    "workflows": false
+  },
+  "all_numerical_targets_verified": false,
+  "all_required_claims_verified": false,
+  "warning": "Implementation today does not establish historical resume measurements. Re-run benchmarks after corpus or model changes."
+}

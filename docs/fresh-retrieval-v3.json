@@ -1,0 +1,837 @@
+{
+  "provenance": {
+    "timestamp_utc": "2026-12-05T16:30:45.160934+00:00",
+    "python": "3.11.16",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "collection": "clinical_protocols_v2",
+    "points": 45925,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "retrieval_candidates": 60,
+    "retrieval_strip_nct": true,
+    "llm_model": "tinyllama",
+    "llm_endpoint": "http://localhost:11434/v1",
+    "versions": {
+      "langgraph": "1.2.25",
+      "qdrant-client": "1.20.0",
+      "sentence-transformers": "6.3.0"
+    }
+  },
+  "evaluation_kind": "clinical-question-relevance",
+  "dataset_id": "clinical-trial-passages-v3-fresh",
+  "annotation": {
+    "reviewer_type": "AI",
+    "clinician_validated": false,
+    "procedure": "Shuffled rank/score/config-hidden review against original PDFs after question freeze and retrieval setting freeze."
+  },
+  "metrics": {
+    "questions": 12,
+    "answerable_questions": 12,
+    "negative_controls": 0,
+    "mean_precision_at_k": 0.5666666666666667,
+    "hit_rate_at_1": 1,
+    "hit_rate_at_k": 1,
+    "mean_reciprocal_rank_at_k": 1.0,
+    "missing_trial_no_evidence_rate": null,
+    "mean_strict_precision_at_k": 0.48333333333333334
+  },
+  "by_split": {
+    "fresh-heldout": {
+      "questions": 12,
+      "answerable_questions": 12,
+      "negative_controls": 0,
+      "mean_precision_at_k": 0.5666666666666667,
+      "hit_rate_at_1": 1,
+      "hit_rate_at_k": 1,
+      "mean_reciprocal_rank_at_k": 1.0,
+      "missing_trial_no_evidence_rate": null,
+      "mean_strict_precision_at_k": 0.48333333333333334
+    }
+  },
+  "labels_reviewed": true,
+  "dataset_sha256": "3335fe6b1450441c341d2d8af6d005ffa9c34d5b55348c6d00b242e707e62ffd",
+  "queries": 12,
+  "rounds": 3,
+  "k": 5,
+  "relevance_unit": "chunk",
+  "mean_precision_at_k": 0.5666666666666667,
+  "latency_ms": {
+    "uncached_p50": 231.35002050548792,
+    "uncached_p95": 300.51949992775917,
+    "cold_cache_p50": 396.25349995912984,
+    "warm_cache_p50": 0.026750494726002216,
+    "warm_cache_p95": 0.031249946914613247
+  },
+  "warm_cache_latency_reduction_percent": 99.9884372196434,
+  "targets": {
+    "95_percent_clinical_precision": false,
+    "40_percent_warm_cache_latency_reduction": true
+  },
+  "limitations": [
+    "Precision applies only to this labeled set and k; no clinical safety claim.",
+    "AI-reviewed labels are not independently human- or clinician-validated.",
+    "Trial-scoped queries do not measure corpus-wide discovery; missing-trial controls are easy explicit-filter tests.",
+    "Pooled judgments are incomplete outside reviewed candidates. New unjudged or changed results are rejected.",
+    "Warm-cache gains apply only to repeated queries within TTL."
+  ],
+  "samples": {
+    "uncached_ms": [
+      200.4315840313211,
+      199.24808398354799,
+      198.79679090809077,
+      207.5457499595359,
+      207.22016599029303,
+      207.78604201041162,
+      208.3743339171633,
+      208.53533397894353,
+      208.98266695439816,
+      227.87112498190254,
+      227.562207961455,
+      227.8928749728948,
+      227.24695899523795,
+      226.27954196650535,
+      225.71016696747392,
+      234.1332919895649,
+      233.45479101408273,
+      233.68674993980676,
+      229.2452499968931,
+      228.05795900058,
+      227.57108299992979,
+      237.6177499536425,
+      237.70779103506356,
+      237.78624995611608,
+      238.60079096630216,
+      239.18287502601743,
+      238.15966700203717,
+      250.89629204012454,
+      250.6874999962747,
+      251.78962503559887,
+      301.50158307515085,
+      300.51949992775917,
+      300.37524993531406,
+      299.41395903006196,
+      300.2238749759272,
+      302.0123749738559
+    ],
+    "warm_cache_ms": [
+      0.029083923436701298,
+      0.019583036191761494,
+      0.027791946195065975,
+      0.02683396451175213,
+      0.01908303238451481,
+      0.027458067052066326,
+      0.02604199107736349,
+      0.018625054508447647,
+      0.031249946914613247,
+      0.02662499900907278,
+      0.0190419377759099,
+      0.02691708505153656,
+      0.027916976250708103,
+      0.0190419377759099,
+      0.025792047381401062,
+      0.027250032871961594,
+      0.018832972273230553,
+      0.02579099964350462,
+      0.02762500662356615,
+      0.019625062122941017,
+      0.026291003450751305,
+      0.028540962375700474,
+      0.02045894507318735,
+      0.026667024940252304,
+      0.0350000336766243,
+      0.019332976080477238,
+      0.03241701051592827,
+      0.02716702874749899,
+      0.01866708043962717,
+      0.02737506292760372,
+      0.02837507054209709,
+      0.01954101026058197,
+      0.02829195000231266,
+      0.02737506292760372,
+      0.020542065612971783,
+      0.02816703636199236
+    ],
+    "cold_cache_ms": [
+      394.9889170471579,
+      377.27900000754744,
+      374.3135411059484,
+      395.896999980323,
+      393.6472919303924,
+      396.60999993793666,
+      391.3429999956861,
+      401.0704170214012,
+      401.14241698756814,
+      416.3368340814486,
+      467.04833407420665,
+      466.93045797292143
+    ]
+  },
+  "per_query": [
+    {
+      "id": "fresh-v3-001",
+      "query": "What minimum participant age is required in NCT03387735?",
+      "precision_at_k": 0.8,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.6,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "dd838adc-f3b0-5ccc-95e0-855e69028051",
+        "77452840-f452-5d05-8754-23c77c872566",
+        "9b265f35-082e-5de6-80a6-963a1640be5e",
+        "f3026938-1258-5475-8d6b-6216e6fe79f9"
+      ],
+      "returned": [
+        {
+          "id": "dd838adc-f3b0-5ccc-95e0-855e69028051",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": -3.88330078125,
+          "section": "Page 9",
+          "relevance_grade": 2
+        },
+        {
+          "id": "77452840-f452-5d05-8754-23c77c872566",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": -4.27009391784668,
+          "section": "Page 5",
+          "relevance_grade": 2
+        },
+        {
+          "id": "f3026938-1258-5475-8d6b-6216e6fe79f9",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": -6.766669273376465,
+          "section": "Page 10",
+          "relevance_grade": 2
+        },
+        {
+          "id": "137726e3-00ed-5a3e-b0d5-377bf4d3f2ca",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": -7.138625144958496,
+          "section": "Page 14",
+          "relevance_grade": 0
+        },
+        {
+          "id": "9b265f35-082e-5de6-80a6-963a1640be5e",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": -7.191538333892822,
+          "section": "Page 20",
+          "relevance_grade": 1
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-002",
+      "query": "How many patients does NCT03387735 plan to recruit?",
+      "precision_at_k": 0.8,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.8,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "dd838adc-f3b0-5ccc-95e0-855e69028051",
+        "05f41d9c-b9f8-5118-bb09-a922570ac86a",
+        "18329310-8103-588c-afc5-c9ce7b7565b5",
+        "f3026938-1258-5475-8d6b-6216e6fe79f9"
+      ],
+      "returned": [
+        {
+          "id": "dd838adc-f3b0-5ccc-95e0-855e69028051",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": 5.771811008453369,
+          "section": "Page 9",
+          "relevance_grade": 2
+        },
+        {
+          "id": "f3026938-1258-5475-8d6b-6216e6fe79f9",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": 5.039670467376709,
+          "section": "Page 10",
+          "relevance_grade": 2
+        },
+        {
+          "id": "05f41d9c-b9f8-5118-bb09-a922570ac86a",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": 2.010681629180908,
+          "section": "Page 10",
+          "relevance_grade": 2
+        },
+        {
+          "id": "18329310-8103-588c-afc5-c9ce7b7565b5",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": -0.2553325593471527,
+          "section": "Page 21",
+          "relevance_grade": 2
+        },
+        {
+          "id": "4849dc19-db99-5843-bf29-1825de9e2f6e",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": -0.3504401743412018,
+          "section": "Page 15",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-003",
+      "query": "How long are participants tracked in NCT03387735, and how is intervention access divided from follow-up?",
+      "precision_at_k": 0.6,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "137726e3-00ed-5a3e-b0d5-377bf4d3f2ca",
+        "2f8693df-3e5d-50ae-ad2f-e8c3a059db5e",
+        "77452840-f452-5d05-8754-23c77c872566"
+      ],
+      "returned": [
+        {
+          "id": "2f8693df-3e5d-50ae-ad2f-e8c3a059db5e",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": 4.671701908111572,
+          "section": "Page 16",
+          "relevance_grade": 2
+        },
+        {
+          "id": "77452840-f452-5d05-8754-23c77c872566",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": 4.4071197509765625,
+          "section": "Page 5",
+          "relevance_grade": 2
+        },
+        {
+          "id": "137726e3-00ed-5a3e-b0d5-377bf4d3f2ca",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": -0.026134148240089417,
+          "section": "Page 14",
+          "relevance_grade": 1
+        },
+        {
+          "id": "4a7ef007-3ab0-5b8c-9918-a0cccd2618aa",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": -2.2416810989379883,
+          "section": "Page 16",
+          "relevance_grade": 0
+        },
+        {
+          "id": "be1cc5e9-cb8c-52e9-8157-75ef8eb79f81",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "score": -3.0348448753356934,
+          "section": "Page 13",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-004",
+      "query": "What minimum age is required in the inclusion criteria of NCT05470842?",
+      "precision_at_k": 0.4,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "1f56f59a-2246-57e1-baa7-05b87bd9e6fd",
+        "a3489c38-9e52-5402-aee3-bcee142c1471"
+      ],
+      "returned": [
+        {
+          "id": "a3489c38-9e52-5402-aee3-bcee142c1471",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": -1.0984530448913574,
+          "section": "Page 16",
+          "relevance_grade": 2
+        },
+        {
+          "id": "1f56f59a-2246-57e1-baa7-05b87bd9e6fd",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": -4.800909996032715,
+          "section": "Page 3",
+          "relevance_grade": 2
+        },
+        {
+          "id": "8c491b45-b5b6-5ef6-b688-c40967734676",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": -8.84840202331543,
+          "section": "Page 15",
+          "relevance_grade": 0
+        },
+        {
+          "id": "807fafe9-414d-5995-b03f-01ddda6044c5",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": -9.894905090332031,
+          "section": "Page 3",
+          "relevance_grade": 0
+        },
+        {
+          "id": "e3dfd196-ee10-5a48-8c63-45602184a876",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": -10.280272483825684,
+          "section": "Page 10",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-005",
+      "query": "What is the planned recruitment target in NCT05470842?",
+      "precision_at_k": 0.4,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "f0de5b90-8a8c-5ea8-a4a1-48557bd4cef0",
+        "807fafe9-414d-5995-b03f-01ddda6044c5"
+      ],
+      "returned": [
+        {
+          "id": "f0de5b90-8a8c-5ea8-a4a1-48557bd4cef0",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": -9.919275283813477,
+          "section": "Page 20",
+          "relevance_grade": 2
+        },
+        {
+          "id": "cd557d11-4090-505d-9b60-13a3979bd3a4",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": -10.656814575195312,
+          "section": "Page 13",
+          "relevance_grade": 0
+        },
+        {
+          "id": "7a63e9ba-fdb0-5cab-afab-811ecfb9c38a",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": -10.872705459594727,
+          "section": "Page 17",
+          "relevance_grade": 0
+        },
+        {
+          "id": "807fafe9-414d-5995-b03f-01ddda6044c5",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": -10.9965181350708,
+          "section": "Page 3",
+          "relevance_grade": 2
+        },
+        {
+          "id": "eea4de6c-57e6-5c13-b847-4dd7949ccc19",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": -11.119091033935547,
+          "section": "Page 29",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-006",
+      "query": "For how long are participants asked to wear the Dexcom G6 sensor in NCT05470842?",
+      "precision_at_k": 1.0,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.6,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "65b0863b-0f40-54aa-b5d1-704beb5e098a",
+        "8c491b45-b5b6-5ef6-b688-c40967734676",
+        "3fff62e4-2b16-5edf-bcde-13384383538e",
+        "2ec3ad71-6601-5d9f-a795-4b667033339d",
+        "7b466c81-5646-5228-b4eb-987897c69b1e"
+      ],
+      "returned": [
+        {
+          "id": "7b466c81-5646-5228-b4eb-987897c69b1e",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": 7.138935565948486,
+          "section": "Page 17",
+          "relevance_grade": 2
+        },
+        {
+          "id": "8c491b45-b5b6-5ef6-b688-c40967734676",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": 3.9090921878814697,
+          "section": "Page 15",
+          "relevance_grade": 1
+        },
+        {
+          "id": "2ec3ad71-6601-5d9f-a795-4b667033339d",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": 2.612323045730591,
+          "section": "Page 21",
+          "relevance_grade": 1
+        },
+        {
+          "id": "3fff62e4-2b16-5edf-bcde-13384383538e",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": 1.6320182085037231,
+          "section": "Page 7",
+          "relevance_grade": 2
+        },
+        {
+          "id": "65b0863b-0f40-54aa-b5d1-704beb5e098a",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "score": 0.09337708353996277,
+          "section": "Page 19",
+          "relevance_grade": 2
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-007",
+      "query": "What screening age range is allowed in NCT04672655?",
+      "precision_at_k": 0.4,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "aa639535-2017-5093-a7ea-1878bf2a332a",
+        "7eec3c9d-dab2-523e-bc81-92b44e078931"
+      ],
+      "returned": [
+        {
+          "id": "aa639535-2017-5093-a7ea-1878bf2a332a",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -2.0380637645721436,
+          "section": "Page 9",
+          "relevance_grade": 2
+        },
+        {
+          "id": "7eec3c9d-dab2-523e-bc81-92b44e078931",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -7.88320255279541,
+          "section": "Page 6",
+          "relevance_grade": 2
+        },
+        {
+          "id": "728382ba-f789-50aa-a181-6ea35f44fa77",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -8.602707862854004,
+          "section": "Page 4",
+          "relevance_grade": 0
+        },
+        {
+          "id": "1e573114-34bf-5d17-b1a1-149d86eb7718",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -9.5349760055542,
+          "section": "Page 10",
+          "relevance_grade": 0
+        },
+        {
+          "id": "dd338633-4ccd-5162-83d1-c6ab1ef16a37",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -9.58453369140625,
+          "section": "Page 10",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-008",
+      "query": "What are the glycemic and psychosocial primary endpoints in NCT04672655?",
+      "precision_at_k": 0.4,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "759b2280-da6c-5e2a-a37f-d0a84a77a683",
+        "9c09e242-b732-5e58-81bd-42610b38226e"
+      ],
+      "returned": [
+        {
+          "id": "9c09e242-b732-5e58-81bd-42610b38226e",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": 1.2432186603546143,
+          "section": "Page 3",
+          "relevance_grade": 2
+        },
+        {
+          "id": "759b2280-da6c-5e2a-a37f-d0a84a77a683",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": 0.07874539494514465,
+          "section": "Page 6",
+          "relevance_grade": 2
+        },
+        {
+          "id": "fb6b5072-2c00-55b6-8dcd-9e2f0180121a",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -4.718153476715088,
+          "section": "Page 3",
+          "relevance_grade": 0
+        },
+        {
+          "id": "7eec3c9d-dab2-523e-bc81-92b44e078931",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -5.513542175292969,
+          "section": "Page 6",
+          "relevance_grade": 0
+        },
+        {
+          "id": "8e12f7a1-d86d-5a3b-94c3-2aac8cacc679",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -7.942675590515137,
+          "section": "Page 8",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-009",
+      "query": "After the initial three-month comparison, at which later months are outcomes followed in NCT04672655?",
+      "precision_at_k": 0.8,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.6,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "fb6b5072-2c00-55b6-8dcd-9e2f0180121a",
+        "9c09e242-b732-5e58-81bd-42610b38226e",
+        "48e840da-d98c-501d-baec-482e06ad8897",
+        "7eec3c9d-dab2-523e-bc81-92b44e078931"
+      ],
+      "returned": [
+        {
+          "id": "7eec3c9d-dab2-523e-bc81-92b44e078931",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": 0.939912736415863,
+          "section": "Page 6",
+          "relevance_grade": 2
+        },
+        {
+          "id": "759b2280-da6c-5e2a-a37f-d0a84a77a683",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -1.2066874504089355,
+          "section": "Page 6",
+          "relevance_grade": 0
+        },
+        {
+          "id": "9c09e242-b732-5e58-81bd-42610b38226e",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -1.4702394008636475,
+          "section": "Page 3",
+          "relevance_grade": 1
+        },
+        {
+          "id": "fb6b5072-2c00-55b6-8dcd-9e2f0180121a",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -2.6354002952575684,
+          "section": "Page 3",
+          "relevance_grade": 2
+        },
+        {
+          "id": "48e840da-d98c-501d-baec-482e06ad8897",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "score": -3.5603442192077637,
+          "section": "Page 9",
+          "relevance_grade": 2
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-010",
+      "query": "What participant age range is specified in Table 6 inclusion criteria for NCT03455985?",
+      "precision_at_k": 0.4,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "58e0c68c-4390-5ebe-80ed-f8553ad48f36",
+        "649220d0-22c1-5e91-b504-06809b8bf0a5"
+      ],
+      "returned": [
+        {
+          "id": "58e0c68c-4390-5ebe-80ed-f8553ad48f36",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": 0.6087754964828491,
+          "section": "Page 8",
+          "relevance_grade": 2
+        },
+        {
+          "id": "649220d0-22c1-5e91-b504-06809b8bf0a5",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -3.490180492401123,
+          "section": "Page 19",
+          "relevance_grade": 2
+        },
+        {
+          "id": "ea329682-6951-56ff-b916-7fb8c60852ea",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -6.802811622619629,
+          "section": "Page 19",
+          "relevance_grade": 0
+        },
+        {
+          "id": "ded9ce59-665a-5f36-b7d2-60c6a8606bed",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -9.08273696899414,
+          "section": "Page 8",
+          "relevance_grade": 0
+        },
+        {
+          "id": "aecde4ff-ba79-5df0-a698-2c1a4dd45c31",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -9.549715042114258,
+          "section": "Page 6",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-011",
+      "query": "What HbA1c threshold is required in the inclusion criteria of NCT03455985?",
+      "precision_at_k": 0.4,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "58e0c68c-4390-5ebe-80ed-f8553ad48f36",
+        "ded9ce59-665a-5f36-b7d2-60c6a8606bed"
+      ],
+      "returned": [
+        {
+          "id": "58e0c68c-4390-5ebe-80ed-f8553ad48f36",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": 1.0888571739196777,
+          "section": "Page 8",
+          "relevance_grade": 2
+        },
+        {
+          "id": "ded9ce59-665a-5f36-b7d2-60c6a8606bed",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": 0.10401257872581482,
+          "section": "Page 8",
+          "relevance_grade": 2
+        },
+        {
+          "id": "ea329682-6951-56ff-b916-7fb8c60852ea",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -2.0419139862060547,
+          "section": "Page 19",
+          "relevance_grade": 0
+        },
+        {
+          "id": "817a6326-0370-5661-9fac-f13affdf45ed",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -2.9978485107421875,
+          "section": "Page 13",
+          "relevance_grade": 0
+        },
+        {
+          "id": "3fb01bb2-b970-5411-971a-e1726081afde",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -3.732736587524414,
+          "section": "Page 5",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "fresh-v3-012",
+      "query": "What primary glycemic endpoint and assessment time are specified in NCT03455985?",
+      "precision_at_k": 0.4,
+      "split": "fresh-heldout",
+      "category": null,
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "1cc6ef81-0654-5fc1-9f06-3ea81a139c5e",
+        "dad8386a-9686-50b9-82dd-dea1c601e7fe"
+      ],
+      "returned": [
+        {
+          "id": "1cc6ef81-0654-5fc1-9f06-3ea81a139c5e",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": 1.1747527122497559,
+          "section": "Page 13",
+          "relevance_grade": 2
+        },
+        {
+          "id": "9cbccdd4-148f-5665-857f-629308eedf8f",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -6.2766032218933105,
+          "section": "Page 11",
+          "relevance_grade": 0
+        },
+        {
+          "id": "dad8386a-9686-50b9-82dd-dea1c601e7fe",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -6.540668964385986,
+          "section": "Page 13",
+          "relevance_grade": 2
+        },
+        {
+          "id": "00ff0a7d-7628-5ca8-b093-c9ddd0725e87",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -6.740869045257568,
+          "section": "Page 2",
+          "relevance_grade": 0
+        },
+        {
+          "id": "3ad53cde-09b6-5d7f-830a-5e7b9feb9933",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "score": -7.634334087371826,
+          "section": "Page 10",
+          "relevance_grade": 0
+        }
+      ]
+    }
+  ],
+  "retrieval_settings": {
+    "candidates": 60,
+    "hybrid": true,
+    "noise": true,
+    "local_exact": true,
+    "strip_nct": true
+  },
+  "settings_freeze_sha256": "0e71f30b6b8d34f0e98352bd81a14fd2c887c9513a7ce02d48b553a9f6a9fc20"
+}

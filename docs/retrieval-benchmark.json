@@ -1,0 +1,873 @@
+{
+  "provenance": {
+    "timestamp_utc": "2026-12-05T10:33:10.871142+00:00",
+    "python": "3.11.16",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "collection": "clinical_protocols_v2",
+    "points": 45968,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "llm_model": "tinyllama",
+    "llm_endpoint": "http://localhost:11434/v1",
+    "versions": {
+      "langgraph": "1.2.25",
+      "qdrant-client": "1.20.0",
+      "sentence-transformers": "6.3.0"
+    }
+  },
+  "evaluation_kind": "known-document-title-lookup",
+  "labels_reviewed": false,
+  "dataset_sha256": "17ab646e25d19cbd1e35c9f3de4c5eb83a50c55c06664b567b8b3d1fea05205b",
+  "queries": 20,
+  "rounds": 3,
+  "k": 5,
+  "relevance_unit": "source",
+  "mean_precision_at_k": 0.78,
+  "latency_ms": {
+    "uncached_p50": 276.17133350577205,
+    "uncached_p95": 370.51179201807827,
+    "cold_cache_p50": 282.3958960361779,
+    "warm_cache_p50": 0.028292008209973574,
+    "warm_cache_p95": 0.030666007660329342
+  },
+  "warm_cache_latency_reduction_percent": 99.98975563182071,
+  "targets": {
+    "95_percent_clinical_precision": null,
+    "40_percent_warm_cache_latency_reduction": true
+  },
+  "limitations": [
+    "Warm-cache gains apply only to repeated queries within TTL.",
+    "Known-document title lookup is a smoke evaluation, not a clinical relevance benchmark."
+  ],
+  "samples": {
+    "uncached_ms": [
+      291.0557909635827,
+      291.89241700805724,
+      304.5859159901738,
+      236.6225419100374,
+      235.60816701501608,
+      225.39625002536923,
+      372.07683303859085,
+      370.7299589877948,
+      364.9244159460068,
+      277.00604090932757,
+      275.10712505318224,
+      274.1273749852553,
+      198.97870800923556,
+      192.91462493129075,
+      236.9101250078529,
+      294.6000839583576,
+      285.52854200825095,
+      285.8604999491945,
+      328.5915420856327,
+      329.0641250787303,
+      330.0736660603434,
+      320.25824999436736,
+      321.0182080511004,
+      320.8736669039354,
+      278.2836660044268,
+      285.0504170637578,
+      275.7728339638561,
+      251.36491702869534,
+      252.2741659777239,
+      252.47674994170666,
+      259.72649990580976,
+      263.44624999910593,
+      256.1738750664517,
+      249.7630410362035,
+      247.98562505748123,
+      246.83287495281547,
+      279.0183339966461,
+      276.569833047688,
+      275.40312497876585,
+      240.8199169440195,
+      242.13874991983175,
+      241.89270904753357,
+      265.5950830085203,
+      257.15395889710635,
+      257.50908302143216,
+      278.1270829727873,
+      277.8948330087587,
+      278.66162499412894,
+      368.33412502892315,
+      370.51179201807827,
+      376.5736250206828,
+      322.3388330079615,
+      321.01704203523695,
+      320.70333405863494,
+      262.44391698855907,
+      248.9615409867838,
+      300.3584169782698,
+      243.02766704931855,
+      242.4849170492962,
+      243.68016701191664
+    ],
+    "warm_cache_ms": [
+      0.030666007660329342,
+      0.019000028260052204,
+      0.030709081329405308,
+      0.038375030271708965,
+      0.01962494570761919,
+      0.028999987989664078,
+      0.029999995604157448,
+      0.018291990272700787,
+      0.02858403604477644,
+      0.0290420139208436,
+      0.01850002445280552,
+      0.027916044928133488,
+      0.028791953809559345,
+      0.018333899788558483,
+      0.02945796586573124,
+      0.027667032554745674,
+      0.018040998838841915,
+      0.028333044610917568,
+      0.029999995604157448,
+      0.01895800232887268,
+      0.02762500662356615,
+      0.029082992114126682,
+      0.018457998521625996,
+      0.027249916456639767,
+      0.02875004429370165,
+      0.018583028577268124,
+      0.02762500662356615,
+      0.02975005190819502,
+      0.018459046259522438,
+      0.028292066417634487,
+      0.029416987672448158,
+      0.018124934285879135,
+      0.028082984499633312,
+      0.02887495793402195,
+      0.018417020328342915,
+      0.029667047783732414,
+      0.02904096618294716,
+      0.018125050701200962,
+      0.028125010430812836,
+      0.028916052542626858,
+      0.018124934285879135,
+      0.02833292819559574,
+      0.03191607538610697,
+      0.01845892984420061,
+      0.02775003667920828,
+      0.02975005190819502,
+      0.018958933651447296,
+      0.02987496554851532,
+      0.027875066734850407,
+      0.018124934285879135,
+      0.028791953809559345,
+      0.028790906071662903,
+      0.018874998204410076,
+      0.029082992114126682,
+      0.028583919629454613,
+      0.01808302477002144,
+      0.028542010113596916,
+      0.030166935175657272,
+      0.01870805863291025,
+      0.02829195000231266
+    ],
+    "cold_cache_ms": [
+      292.4890830181539,
+      248.79404192324728,
+      393.70508305728436,
+      285.57537496089935,
+      199.3965000147,
+      292.09729202557355,
+      336.1243340186775,
+      331.60487504210323,
+      279.91045906674117,
+      254.2768339626491,
+      265.23754198569804,
+      251.5850830823183,
+      284.8813330056146,
+      248.33095795474946,
+      265.109458938241,
+      287.898457958363,
+      386.0322500113398,
+      324.4624169310555,
+      254.02591691818088,
+      246.6454579262063
+    ]
+  },
+  "per_query": [
+    {
+      "query": "Effect of Linagliptin + Metformin vs Metformin Alone on the Role of Pancreatic Islet Function, Insulin Resistance and Markers of Cardiovascular Risk in Patients With Prediabetes: Randomized Clinical Trial",
+      "precision_at_k": 0.6,
+      "relevant_source_ids": [
+        "d642d9f797ba337c0c931e238f2dc162398352f676ee9f63be68b505290fd05f"
+      ],
+      "returned": [
+        {
+          "id": "c3b8c4c1-df65-506a-80a6-c4969efdc9e4",
+          "source_id": "d642d9f797ba337c0c931e238f2dc162398352f676ee9f63be68b505290fd05f",
+          "score": 4.667760372161865
+        },
+        {
+          "id": "3255b352-4b51-5f3d-a354-7a51be927c24",
+          "source_id": "0fce18f0e2dd32587787fa92279dd2b6aa02e8ac7f728f943071eace2c903eeb",
+          "score": 2.6250722408294678
+        },
+        {
+          "id": "f9bba36d-699e-5e7d-be30-8203729cfc0f",
+          "source_id": "d642d9f797ba337c0c931e238f2dc162398352f676ee9f63be68b505290fd05f",
+          "score": 2.519778251647949
+        },
+        {
+          "id": "4a4883c8-1383-5e8d-8fab-299d53a6e3c5",
+          "source_id": "d642d9f797ba337c0c931e238f2dc162398352f676ee9f63be68b505290fd05f",
+          "score": 2.291475296020508
+        },
+        {
+          "id": "ef76779d-f9fd-5d96-bbce-a74690a1b00c",
+          "source_id": "0fce18f0e2dd32587787fa92279dd2b6aa02e8ac7f728f943071eace2c903eeb",
+          "score": 1.89678955078125
+        }
+      ]
+    },
+    {
+      "query": "Reducing Metabolic Dysregulation in Obese Latina Breast Cancer Survivors Using Physical Activity: The ROSA Trial",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "d4c57f5808854d8c95065426ab475ba4ee19d8f856e431aeb4705e3b0b0d4c3f"
+      ],
+      "returned": [
+        {
+          "id": "cd11a300-a91e-547f-b7d6-6cdd0b417300",
+          "source_id": "d4c57f5808854d8c95065426ab475ba4ee19d8f856e431aeb4705e3b0b0d4c3f",
+          "score": 8.823431015014648
+        },
+        {
+          "id": "56cade7b-9244-5a38-9f47-a4591d963dde",
+          "source_id": "d4c57f5808854d8c95065426ab475ba4ee19d8f856e431aeb4705e3b0b0d4c3f",
+          "score": 8.423497200012207
+        },
+        {
+          "id": "d0e40ef1-1fa1-5add-975e-6cd6a24ed580",
+          "source_id": "d4c57f5808854d8c95065426ab475ba4ee19d8f856e431aeb4705e3b0b0d4c3f",
+          "score": 4.1005120277404785
+        },
+        {
+          "id": "ed89d4a8-c302-5f58-9c30-133581055860",
+          "source_id": "d4c57f5808854d8c95065426ab475ba4ee19d8f856e431aeb4705e3b0b0d4c3f",
+          "score": 2.0297493934631348
+        },
+        {
+          "id": "03ab1ef4-7bc4-5ed7-ac39-9533cc0d8b9f",
+          "source_id": "d4c57f5808854d8c95065426ab475ba4ee19d8f856e431aeb4705e3b0b0d4c3f",
+          "score": 1.377805233001709
+        }
+      ]
+    },
+    {
+      "query": "Comparative Effectiveness of Point-of-care Glycosylated Hemoglobin Measurement (POC-A1c) vs the Current Standard Based on Oral Glucose Tolerance Test for Early Detection of Type 2 Diabetes Mellitus (DM2) in Colombia",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0"
+      ],
+      "returned": [
+        {
+          "id": "340ec8dd-865a-5a09-b788-e10394a71249",
+          "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+          "score": 9.34280776977539
+        },
+        {
+          "id": "6ee80818-191f-5372-84ec-c37c5dcc0765",
+          "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+          "score": 9.257140159606934
+        },
+        {
+          "id": "73cee90d-0031-53a5-8337-40ff45cd0b36",
+          "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+          "score": 8.841315269470215
+        },
+        {
+          "id": "e051413c-0bf9-5a93-a847-da6cfd05b6a7",
+          "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+          "score": 8.710770606994629
+        },
+        {
+          "id": "882bc93e-aa28-5d2b-b070-42600ca111e7",
+          "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+          "score": 8.493066787719727
+        }
+      ]
+    },
+    {
+      "query": "Multi-center, Randomized, Parallel, Adaptive, Controlled Trial in Adult and Pediatric Patients With Type 1 Diabetes Using Hybrid Closed Loop System and Control (CSII, MDI and SAP) at Home",
+      "precision_at_k": 0.4,
+      "relevant_source_ids": [
+        "76676698ca2f80a8bd377a61a57280d93c9caf6879c48422de772e1a346de9d6"
+      ],
+      "returned": [
+        {
+          "id": "fc558347-8105-599d-9d85-40ef89ec6b82",
+          "source_id": "76676698ca2f80a8bd377a61a57280d93c9caf6879c48422de772e1a346de9d6",
+          "score": 9.527295112609863
+        },
+        {
+          "id": "ecb97cff-f2ab-5587-9ab9-ba5910891c7d",
+          "source_id": "76676698ca2f80a8bd377a61a57280d93c9caf6879c48422de772e1a346de9d6",
+          "score": 8.013919830322266
+        },
+        {
+          "id": "e8c96888-c283-5f39-923c-b41f14b3f36b",
+          "source_id": "8419f73d5c7e354cbc736da12b14773a911aee690b2a2de92603b6a062dd8a12",
+          "score": 6.729862213134766
+        },
+        {
+          "id": "83ebf471-bff9-5682-a05d-cdcb5b3452ed",
+          "source_id": "8419f73d5c7e354cbc736da12b14773a911aee690b2a2de92603b6a062dd8a12",
+          "score": 6.056764602661133
+        },
+        {
+          "id": "3fb5b05d-f08d-53c8-bf16-b03e6fe6c156",
+          "source_id": "930a0eda45dbeb377b25841be050b3c4caf7821f0267897e1254f7446c678d84",
+          "score": 5.772948265075684
+        }
+      ]
+    },
+    {
+      "query": "A Trial to Complare the Injection Site Pain Experience of Semaglutide 0.25 mg and Dulaglutide 0.75 mg Administered sc",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "7da39190e756791f4f14d2d3ec0993f31f92ef5f80b231e8fdce6dd7ad28347d"
+      ],
+      "returned": [
+        {
+          "id": "5886555c-1d29-5c1f-a3eb-8e23a2a1edc4",
+          "source_id": "7da39190e756791f4f14d2d3ec0993f31f92ef5f80b231e8fdce6dd7ad28347d",
+          "score": 8.53975772857666
+        },
+        {
+          "id": "94e7e1a9-a306-5dd9-98ef-9ae2285b2af1",
+          "source_id": "7da39190e756791f4f14d2d3ec0993f31f92ef5f80b231e8fdce6dd7ad28347d",
+          "score": 8.4096097946167
+        },
+        {
+          "id": "187bbe68-4177-5e87-8542-1867cf076d2b",
+          "source_id": "7da39190e756791f4f14d2d3ec0993f31f92ef5f80b231e8fdce6dd7ad28347d",
+          "score": 7.234805107116699
+        },
+        {
+          "id": "45ae1d90-93f6-53f3-837a-b43361bf1df4",
+          "source_id": "7da39190e756791f4f14d2d3ec0993f31f92ef5f80b231e8fdce6dd7ad28347d",
+          "score": 6.852585315704346
+        },
+        {
+          "id": "0ec854b7-a25f-53bb-993f-997428b05f0c",
+          "source_id": "7da39190e756791f4f14d2d3ec0993f31f92ef5f80b231e8fdce6dd7ad28347d",
+          "score": 6.73313570022583
+        }
+      ]
+    },
+    {
+      "query": "Effects of Metformin on Hepatic Free Fatty Acid Metabolism in Patients Diagnosed With Type 2 Diabetes: A C11 PET Study",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f"
+      ],
+      "returned": [
+        {
+          "id": "0289dead-9134-5a5b-b8f0-5b063c7f81c5",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 6.198070049285889
+        },
+        {
+          "id": "9fe1de09-ef63-5706-880c-c12c7a069259",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 6.119455337524414
+        },
+        {
+          "id": "842d2961-5a3a-52a1-a6b1-c55437e0046c",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 5.696120738983154
+        },
+        {
+          "id": "39f3c9c1-775e-502b-ab9f-c6e04aa1661d",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 4.0048041343688965
+        },
+        {
+          "id": "f544ca82-0a0f-549e-8ddf-5aa779f28133",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 3.7761919498443604
+        }
+      ]
+    },
+    {
+      "query": "Comparative Effectiveness of Dulaglutide, Semaglutide, and Tirzepatide in Preventing Cardiovascular Events in Patients With Type 2 Diabetes and Obesity With or Without Atherosclerotic Cardiovascular Disease.",
+      "precision_at_k": 0.0,
+      "relevant_source_ids": [
+        "4319df20a5731ac5e71bcdd39483220d2f54ea7262ab629eaae0da9818594806",
+        "895c7a3982f46a5531b3e3bb9da01dc7ce1ad894a0e72d01815dfe2dbde1ecd6"
+      ],
+      "returned": [
+        {
+          "id": "109f3a7c-a55e-5bd8-9dc1-36b1bc8ba99c",
+          "source_id": "bab1833c4ffce8d26f7c6ad0c0e765f0a5dcb0dcab6022cba8b84d4ab0c09a0d",
+          "score": 7.818686008453369
+        },
+        {
+          "id": "08ef04ba-0143-5f63-83f5-d1f7164c4774",
+          "source_id": "bab1833c4ffce8d26f7c6ad0c0e765f0a5dcb0dcab6022cba8b84d4ab0c09a0d",
+          "score": 7.294165134429932
+        },
+        {
+          "id": "d7c319c4-6293-567a-912c-d25cdc7573fc",
+          "source_id": "bab1833c4ffce8d26f7c6ad0c0e765f0a5dcb0dcab6022cba8b84d4ab0c09a0d",
+          "score": 6.903139114379883
+        },
+        {
+          "id": "ee2e7f7f-8c1d-5203-9f04-1b0f6090d56a",
+          "source_id": "bab1833c4ffce8d26f7c6ad0c0e765f0a5dcb0dcab6022cba8b84d4ab0c09a0d",
+          "score": 6.071720123291016
+        },
+        {
+          "id": "7fd2bb8a-88de-5d32-9327-975d97ba130a",
+          "source_id": "bab1833c4ffce8d26f7c6ad0c0e765f0a5dcb0dcab6022cba8b84d4ab0c09a0d",
+          "score": 5.912445545196533
+        }
+      ]
+    },
+    {
+      "query": "A Randomized Patient-and-physician Blinded, Placebo-controlled, 24-week Study to Assess the Safety, Tolerability and Efficacy of LMB763 in Patients With Diabetic Nephropathy",
+      "precision_at_k": 0.8,
+      "relevant_source_ids": [
+        "7b2eea85262d1187782e231c11c333b785156156629e151f143dd9760e5485e7"
+      ],
+      "returned": [
+        {
+          "id": "03295269-4fa9-5013-94c3-df613d5fcb18",
+          "source_id": "7b2eea85262d1187782e231c11c333b785156156629e151f143dd9760e5485e7",
+          "score": 8.67897891998291
+        },
+        {
+          "id": "0f534555-d84a-5245-b42b-381a478913cb",
+          "source_id": "7b2eea85262d1187782e231c11c333b785156156629e151f143dd9760e5485e7",
+          "score": 5.583340644836426
+        },
+        {
+          "id": "cab62767-3840-5357-b12b-52a12e4c5b81",
+          "source_id": "7b2eea85262d1187782e231c11c333b785156156629e151f143dd9760e5485e7",
+          "score": -0.8412554860115051
+        },
+        {
+          "id": "06857f10-73a0-54b4-bac3-5b46ca7625f2",
+          "source_id": "7b2eea85262d1187782e231c11c333b785156156629e151f143dd9760e5485e7",
+          "score": -1.199582576751709
+        },
+        {
+          "id": "c107520a-2f73-56a3-8884-24a52f903c7b",
+          "source_id": "1d033e11283f481376a1a012d7ef4d50a56577bd119e1464f5d45cbc9f17eafb",
+          "score": -1.9586373567581177
+        }
+      ]
+    },
+    {
+      "query": "Adaptive Biobehavioral Control (ABC) in a Closed-Loop System: A Randomized Crossover Clinical Trial",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "13a918db61f3444b153f245f3aeeb7b20ab9b3c9728da39059e425d0c596b36f"
+      ],
+      "returned": [
+        {
+          "id": "30225508-e90c-5c75-be38-f20e29aaf114",
+          "source_id": "13a918db61f3444b153f245f3aeeb7b20ab9b3c9728da39059e425d0c596b36f",
+          "score": 9.634048461914062
+        },
+        {
+          "id": "e2cb1cc2-ad59-591a-8913-7289a7e3b71e",
+          "source_id": "13a918db61f3444b153f245f3aeeb7b20ab9b3c9728da39059e425d0c596b36f",
+          "score": 8.858009338378906
+        },
+        {
+          "id": "b49432fb-09aa-5a9f-ae1a-e20eb8f950b1",
+          "source_id": "13a918db61f3444b153f245f3aeeb7b20ab9b3c9728da39059e425d0c596b36f",
+          "score": 7.585548400878906
+        },
+        {
+          "id": "0c9e44c8-d98f-51a7-850b-b246eee22747",
+          "source_id": "13a918db61f3444b153f245f3aeeb7b20ab9b3c9728da39059e425d0c596b36f",
+          "score": 5.789313793182373
+        },
+        {
+          "id": "3f9b83fb-ea94-567f-9699-7991fd04e8c5",
+          "source_id": "13a918db61f3444b153f245f3aeeb7b20ab9b3c9728da39059e425d0c596b36f",
+          "score": 3.4509482383728027
+        }
+      ]
+    },
+    {
+      "query": "Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Multiple-Ascending Subcutaneous Doses of LY3493269 in Patients With Type 2 Diabetes Mellitus",
+      "precision_at_k": 0.6,
+      "relevant_source_ids": [
+        "8058e2ab3e21434470394d73b266944a3e242e3f532eb519afb448dfc0117545"
+      ],
+      "returned": [
+        {
+          "id": "fbd5e935-07c5-5068-8fed-b997ce903740",
+          "source_id": "8058e2ab3e21434470394d73b266944a3e242e3f532eb519afb448dfc0117545",
+          "score": 7.983974456787109
+        },
+        {
+          "id": "32cfcaf0-10c5-5ae3-828f-94dd789eb278",
+          "source_id": "8058e2ab3e21434470394d73b266944a3e242e3f532eb519afb448dfc0117545",
+          "score": 7.745113372802734
+        },
+        {
+          "id": "7b70cb56-b15d-5f1f-87cd-c9f51742e6af",
+          "source_id": "0fce18f0e2dd32587787fa92279dd2b6aa02e8ac7f728f943071eace2c903eeb",
+          "score": 3.675379514694214
+        },
+        {
+          "id": "6312b84b-31a0-59ff-9b7e-3400e8a997ff",
+          "source_id": "d3cfd7fa51fa1e617ec56bd8afb2ee1b70931d30d276dcbad173e220e3bc5b6f",
+          "score": 1.0520578622817993
+        },
+        {
+          "id": "ed0fef35-004d-5afc-91d7-e284846ff55a",
+          "source_id": "8058e2ab3e21434470394d73b266944a3e242e3f532eb519afb448dfc0117545",
+          "score": 0.9171649217605591
+        }
+      ]
+    },
+    {
+      "query": "G-Pen (Glucagon Injection) Compared to GlucaGen\u00ae Hypokit\u00ae (Glucagon) for Induced Hypoglycemia Rescue in Adults With T1D: A Phase 3 Multi-center, Randomized, Controlled, Single Blind, 2-way Crossover Study to Evaluate Efficacy and Safety",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993"
+      ],
+      "returned": [
+        {
+          "id": "bff55bb7-f075-5582-ac4b-5b36215e2539",
+          "source_id": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+          "score": 8.163928031921387
+        },
+        {
+          "id": "ce2fc0c1-2b6c-52a1-bc14-e202a68dfe68",
+          "source_id": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+          "score": 8.125460624694824
+        },
+        {
+          "id": "21ca1bcb-b575-5ad2-a993-7ce10633e1c6",
+          "source_id": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+          "score": 7.787123203277588
+        },
+        {
+          "id": "126881b9-1a64-54a0-934a-ebb6267e0f51",
+          "source_id": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+          "score": 5.438035011291504
+        },
+        {
+          "id": "82f765b7-128c-5188-b77d-07e70847ff0b",
+          "source_id": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+          "score": 5.251497268676758
+        }
+      ]
+    },
+    {
+      "query": "Replication of the Dapagliflozin Effect on Cardiovascular Events (DECLARE)-TIMI 58 Diabetes Trial in Healthcare Claims",
+      "precision_at_k": 0.0,
+      "relevant_source_ids": [
+        "e4e666e188b2954d2e51b7204bb59c5b1300904369544e1a37cb3f4690f9cd87"
+      ],
+      "returned": [
+        {
+          "id": "d73d206d-d06a-5972-9474-77a32251aa93",
+          "source_id": "0549b8245db57a7829f4caa64b8e087139e221c312a2a3ec0a367f39b75f5a05",
+          "score": 2.6463918685913086
+        },
+        {
+          "id": "94e4fb29-5747-5d1b-af73-483d08469037",
+          "source_id": "1d033e11283f481376a1a012d7ef4d50a56577bd119e1464f5d45cbc9f17eafb",
+          "score": 1.6688508987426758
+        },
+        {
+          "id": "51492a5a-cdc4-5c50-b52e-ba0a5b1ef064",
+          "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+          "score": 1.535618543624878
+        },
+        {
+          "id": "34419f47-7a80-57c6-888c-692c7097d99f",
+          "source_id": "00c904c7fd96cb217a46b007adccf13d2f4f2aaa3dd95733d369739b12565688",
+          "score": 1.4877089262008667
+        },
+        {
+          "id": "c4172051-5517-5882-bbb6-a5ff7f00c612",
+          "source_id": "e1e886024369b6c0fa71e2213a1eada46d072ef12ed80982d7877fc59418c37b",
+          "score": 0.15971681475639343
+        }
+      ]
+    },
+    {
+      "query": "Inpatient Diabetes Mellitus (DM) Management With Continuous Glucose Monitoring Devices, a Pilot Study.",
+      "precision_at_k": 0.4,
+      "relevant_source_ids": [
+        "a3e8cca04eb5d3f2eb92e6dc03c8e4ecb39a49414df6ec5d1548d5c128e0e303"
+      ],
+      "returned": [
+        {
+          "id": "b7af4a08-4dac-5234-951b-e8025131c923",
+          "source_id": "a3e8cca04eb5d3f2eb92e6dc03c8e4ecb39a49414df6ec5d1548d5c128e0e303",
+          "score": 9.293791770935059
+        },
+        {
+          "id": "99a6c079-9ce6-5f5b-82d2-1f525530776f",
+          "source_id": "2bce57938196bd1cf4df192b2cdcc36279a3bebd3daeceb63e672a5284877906",
+          "score": 5.335415363311768
+        },
+        {
+          "id": "23970e0c-abc0-53ce-b520-2b4b628b7ac7",
+          "source_id": "2bce57938196bd1cf4df192b2cdcc36279a3bebd3daeceb63e672a5284877906",
+          "score": 4.712644577026367
+        },
+        {
+          "id": "81c9b91a-d1cf-5819-b6d3-e5bcfa8886b6",
+          "source_id": "a3e8cca04eb5d3f2eb92e6dc03c8e4ecb39a49414df6ec5d1548d5c128e0e303",
+          "score": 4.169984817504883
+        },
+        {
+          "id": "6381d002-79dd-55bf-901f-44dd3ed95eb0",
+          "source_id": "2bce57938196bd1cf4df192b2cdcc36279a3bebd3daeceb63e672a5284877906",
+          "score": 3.528900623321533
+        }
+      ]
+    },
+    {
+      "query": "A Randomized, Active-controlled, Parallel Group, 16-Week Open Label Study Comparing the Efficacy and Safety of the Morning Injection of Toujeo (Insulin Glargine-U300) Versus Lantus in Patients With Type 1 Diabetes Mellitus",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "01a8ed2ce71735116b9ba529290b2027728decd0d19240faba5058ac0ba28f09"
+      ],
+      "returned": [
+        {
+          "id": "ec9d2f8c-95c0-53ef-a4a5-a721c7fca120",
+          "source_id": "01a8ed2ce71735116b9ba529290b2027728decd0d19240faba5058ac0ba28f09",
+          "score": 8.158113479614258
+        },
+        {
+          "id": "ec2c2569-859c-5ccf-8a94-a406736131b3",
+          "source_id": "01a8ed2ce71735116b9ba529290b2027728decd0d19240faba5058ac0ba28f09",
+          "score": 7.47592830657959
+        },
+        {
+          "id": "f4f81795-2e9a-5da4-9e58-e05e05e79562",
+          "source_id": "01a8ed2ce71735116b9ba529290b2027728decd0d19240faba5058ac0ba28f09",
+          "score": 6.3238654136657715
+        },
+        {
+          "id": "4d859c80-ed19-52f9-9a69-8a38cf9dff99",
+          "source_id": "01a8ed2ce71735116b9ba529290b2027728decd0d19240faba5058ac0ba28f09",
+          "score": 4.483985424041748
+        },
+        {
+          "id": "85de50a3-835b-557b-9b50-b9c20f9ce502",
+          "source_id": "01a8ed2ce71735116b9ba529290b2027728decd0d19240faba5058ac0ba28f09",
+          "score": 3.4740190505981445
+        }
+      ]
+    },
+    {
+      "query": "A 24-Week, Multicenter, Randomized, Open-Label, Parallel-Group Trial Comparing the Efficacy and Safety of Insulin Glargine 300 U/mL (Gla-300) and Insulin Degludec 100 U/mL (IDeg-100) in Insulin-Na\u00efve People With Type 2 Diabetes Mellitus and Renal Impairment: TRENT Trial",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9"
+      ],
+      "returned": [
+        {
+          "id": "458905c9-583f-5cc7-8508-e3a51198c1f1",
+          "source_id": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+          "score": 7.749172210693359
+        },
+        {
+          "id": "88389846-e620-5b1c-afc6-a9ca710abf9b",
+          "source_id": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+          "score": 6.248941898345947
+        },
+        {
+          "id": "0f163c25-a251-58ab-a68a-b63360d62cb7",
+          "source_id": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+          "score": 4.510006904602051
+        },
+        {
+          "id": "6feebc70-9aff-592c-afdb-e933f9aa5906",
+          "source_id": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+          "score": 4.113712310791016
+        },
+        {
+          "id": "9e4808fd-b9db-5636-ac17-740e7aa500a2",
+          "source_id": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+          "score": 3.809447765350342
+        }
+      ]
+    },
+    {
+      "query": "Continuous Subcutaneous Glucose Monitoring: A Descriptive Study of Its Use in Critical Patients",
+      "precision_at_k": 0.8,
+      "relevant_source_ids": [
+        "34d91b7db265db17104d5c72073e6261db953fcd5ee2a313d616973f711ae62f"
+      ],
+      "returned": [
+        {
+          "id": "cc276e0c-5dc1-53ba-ae88-89820f30b848",
+          "source_id": "34d91b7db265db17104d5c72073e6261db953fcd5ee2a313d616973f711ae62f",
+          "score": 9.665388107299805
+        },
+        {
+          "id": "34673af7-8b74-5058-a6b8-620182dce4d7",
+          "source_id": "34d91b7db265db17104d5c72073e6261db953fcd5ee2a313d616973f711ae62f",
+          "score": 9.099662780761719
+        },
+        {
+          "id": "fc88e575-4e06-578d-84bf-4e84bc5c37c1",
+          "source_id": "34d91b7db265db17104d5c72073e6261db953fcd5ee2a313d616973f711ae62f",
+          "score": 6.98569917678833
+        },
+        {
+          "id": "bc22053e-d63f-5bcf-b840-bd557526d103",
+          "source_id": "34d91b7db265db17104d5c72073e6261db953fcd5ee2a313d616973f711ae62f",
+          "score": 5.677390098571777
+        },
+        {
+          "id": "6e073cc9-f79c-55a7-aa02-62f7e79ba30a",
+          "source_id": "a3e8cca04eb5d3f2eb92e6dc03c8e4ecb39a49414df6ec5d1548d5c128e0e303",
+          "score": 4.8683881759643555
+        }
+      ]
+    },
+    {
+      "query": "Broccoli Effect on Glycated Haemoglobin (HbA1c) - BETA Study, A Randomised Double-blinded Crossover Study",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55"
+      ],
+      "returned": [
+        {
+          "id": "f66a2d0d-846b-5083-b633-61388d5340a3",
+          "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+          "score": 6.66011905670166
+        },
+        {
+          "id": "942675cf-c300-5271-9e84-543013f664b0",
+          "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+          "score": 5.742011070251465
+        },
+        {
+          "id": "4b0d9a0e-6e4d-51f3-9785-14571f0eb821",
+          "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+          "score": 4.101570129394531
+        },
+        {
+          "id": "d807eea3-8432-505a-a92e-7d9cbe88717d",
+          "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+          "score": 3.933098793029785
+        },
+        {
+          "id": "05390fd7-e0f2-5aea-a842-fca9da49f91d",
+          "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+          "score": 3.464860439300537
+        }
+      ]
+    },
+    {
+      "query": "A 12-months, Randomized, VA-assessor Blinded, Multicenter, Controlled Phase IV Trial to Investigate Noninferiority of Two Treatment Algorithms (Discretion of the Investigator vs. Pro re Nata) of 0.5 mg Ranibizumab in Patients With Visual Impairment Due to Diabetic Macula Edema",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "dc99bc684cd9f1c2630852468e94cec29b4106018581f164e9e2fa41c2c6dfea"
+      ],
+      "returned": [
+        {
+          "id": "4e0a0ff5-4e67-516c-9c7d-5e1af450011e",
+          "source_id": "dc99bc684cd9f1c2630852468e94cec29b4106018581f164e9e2fa41c2c6dfea",
+          "score": 7.8784332275390625
+        },
+        {
+          "id": "9fbfe153-1bfe-5f57-80b8-b07e61ea8149",
+          "source_id": "dc99bc684cd9f1c2630852468e94cec29b4106018581f164e9e2fa41c2c6dfea",
+          "score": 7.347297191619873
+        },
+        {
+          "id": "98a07257-6d82-5704-91e5-c87b16e256b9",
+          "source_id": "dc99bc684cd9f1c2630852468e94cec29b4106018581f164e9e2fa41c2c6dfea",
+          "score": 0.9192362427711487
+        },
+        {
+          "id": "3b0092ad-6782-5a6f-9454-7c1d68e7b96c",
+          "source_id": "dc99bc684cd9f1c2630852468e94cec29b4106018581f164e9e2fa41c2c6dfea",
+          "score": -0.6595790386199951
+        },
+        {
+          "id": "8e47980d-6140-559d-834e-0cc2429816a2",
+          "source_id": "dc99bc684cd9f1c2630852468e94cec29b4106018581f164e9e2fa41c2c6dfea",
+          "score": -3.4450645446777344
+        }
+      ]
+    },
+    {
+      "query": "Effect of Delayed-Release Bile Acid on Insulin Sensitivity, Gastric Emptying and Body Weight in Overweight or Obese Patients With Type 2 Diabetes Mellitus",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "10abfe2d01143c3953694268038f2fe416bef3fd1fcabf4a0eabc53ca0ad1874"
+      ],
+      "returned": [
+        {
+          "id": "3eb244ff-5308-5846-bbc9-ab0c29cd796c",
+          "source_id": "10abfe2d01143c3953694268038f2fe416bef3fd1fcabf4a0eabc53ca0ad1874",
+          "score": 9.169510841369629
+        },
+        {
+          "id": "6dd56d88-5cc7-5b80-876a-c22b00ffa40c",
+          "source_id": "10abfe2d01143c3953694268038f2fe416bef3fd1fcabf4a0eabc53ca0ad1874",
+          "score": 8.663427352905273
+        },
+        {
+          "id": "ec51186d-c189-547c-8def-e02a379b3d1b",
+          "source_id": "10abfe2d01143c3953694268038f2fe416bef3fd1fcabf4a0eabc53ca0ad1874",
+          "score": 8.477864265441895
+        },
+        {
+          "id": "396d1487-6438-5a40-9f59-2e1dd2f30e76",
+          "source_id": "10abfe2d01143c3953694268038f2fe416bef3fd1fcabf4a0eabc53ca0ad1874",
+          "score": 7.547740936279297
+        },
+        {
+          "id": "84e5324c-e34c-51f8-bd61-e36ce5350237",
+          "source_id": "10abfe2d01143c3953694268038f2fe416bef3fd1fcabf4a0eabc53ca0ad1874",
+          "score": 7.064297199249268
+        }
+      ]
+    },
+    {
+      "query": "Open, Single Arm, Prospective, Multicenter Study of an Investigational Extended Wear Insulin Infusion Set During Home Use in People With Type 1 Diabetes",
+      "precision_at_k": 1.0,
+      "relevant_source_ids": [
+        "39f205ae955de8d28c8425b3ff821a1a9c0db10a3d6b4ea84a81b9012f9d2762"
+      ],
+      "returned": [
+        {
+          "id": "bbf83ac7-2590-5670-aa06-e2e4cc5fe4d3",
+          "source_id": "39f205ae955de8d28c8425b3ff821a1a9c0db10a3d6b4ea84a81b9012f9d2762",
+          "score": 9.74393367767334
+        },
+        {
+          "id": "15b55000-119f-532b-8bba-e0846ae48407",
+          "source_id": "39f205ae955de8d28c8425b3ff821a1a9c0db10a3d6b4ea84a81b9012f9d2762",
+          "score": 9.268561363220215
+        },
+        {
+          "id": "64ffa0f0-436c-58d5-9d6c-b1a285dc5a88",
+          "source_id": "39f205ae955de8d28c8425b3ff821a1a9c0db10a3d6b4ea84a81b9012f9d2762",
+          "score": 4.612380027770996
+        },
+        {
+          "id": "8051d9ee-4bf5-52d4-9f03-d455b9e9b53f",
+          "source_id": "39f205ae955de8d28c8425b3ff821a1a9c0db10a3d6b4ea84a81b9012f9d2762",
+          "score": 2.743494987487793
+        },
+        {
+          "id": "9075d5ce-5691-54d0-94b4-b9a94f644696",
+          "source_id": "39f205ae955de8d28c8425b3ff821a1a9c0db10a3d6b4ea84a81b9012f9d2762",
+          "score": 2.706737756729126
+        }
+      ]
+    }
+  ]
+}

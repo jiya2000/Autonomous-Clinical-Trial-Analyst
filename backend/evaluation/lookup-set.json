@@ -1,0 +1,128 @@
+{
+  "kind": "known-document-title-lookup",
+  "labels_reviewed": false,
+  "k": 5,
+  "examples": [
+    {
+      "query": "Effect of Linagliptin + Metformin vs Metformin Alone on the Role of Pancreatic Islet Function, Insulin Resistance and Markers of Cardiovascular Risk in Patients With Prediabetes: Randomized Clinical Trial",
+      "relevant_source_ids": [
+        "d642d9f797ba337c0c931e238f2dc162398352f676ee9f63be68b505290fd05f"
+      ]
+    },
+    {
+      "query": "Reducing Metabolic Dysregulation in Obese Latina Breast Cancer Survivors Using Physical Activity: The ROSA Trial",
+      "relevant_source_ids": [
+        "d4c57f5808854d8c95065426ab475ba4ee19d8f856e431aeb4705e3b0b0d4c3f"
+      ]
+    },
+    {
+      "query": "Comparative Effectiveness of Point-of-care Glycosylated Hemoglobin Measurement (POC-A1c) vs the Current Standard Based on Oral Glucose Tolerance Test for Early Detection of Type 2 Diabetes Mellitus (DM2) in Colombia",
+      "relevant_source_ids": [
+        "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0"
+      ]
+    },
+    {
+      "query": "Multi-center, Randomized, Parallel, Adaptive, Controlled Trial in Adult and Pediatric Patients With Type 1 Diabetes Using Hybrid Closed Loop System and Control (CSII, MDI and SAP) at Home",
+      "relevant_source_ids": [
+        "76676698ca2f80a8bd377a61a57280d93c9caf6879c48422de772e1a346de9d6"
+      ]
+    },
+    {
+      "query": "A Trial to Complare the Injection Site Pain Experience of Semaglutide 0.25 mg and Dulaglutide 0.75 mg Administered sc",
+      "relevant_source_ids": [
+        "7da39190e756791f4f14d2d3ec0993f31f92ef5f80b231e8fdce6dd7ad28347d"
+      ]
+    },
+    {
+      "query": "Effects of Metformin on Hepatic Free Fatty Acid Metabolism in Patients Diagnosed With Type 2 Diabetes: A C11 PET Study",
+      "relevant_source_ids": [
+        "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f"
+      ]
+    },
+    {
+      "query": "Comparative Effectiveness of Dulaglutide, Semaglutide, and Tirzepatide in Preventing Cardiovascular Events in Patients With Type 2 Diabetes and Obesity With or Without Atherosclerotic Cardiovascular Disease.",
+      "relevant_source_ids": [
+        "4319df20a5731ac5e71bcdd39483220d2f54ea7262ab629eaae0da9818594806",
+        "895c7a3982f46a5531b3e3bb9da01dc7ce1ad894a0e72d01815dfe2dbde1ecd6"
+      ]
+    },
+    {
+      "query": "A Randomized Patient-and-physician Blinded, Placebo-controlled, 24-week Study to Assess the Safety, Tolerability and Efficacy of LMB763 in Patients With Diabetic Nephropathy",
+      "relevant_source_ids": [
+        "7b2eea85262d1187782e231c11c333b785156156629e151f143dd9760e5485e7"
+      ]
+    },
+    {
+      "query": "Adaptive Biobehavioral Control (ABC) in a Closed-Loop System: A Randomized Crossover Clinical Trial",
+      "relevant_source_ids": [
+        "13a918db61f3444b153f245f3aeeb7b20ab9b3c9728da39059e425d0c596b36f"
+      ]
+    },
+    {
+      "query": "Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Multiple-Ascending Subcutaneous Doses of LY3493269 in Patients With Type 2 Diabetes Mellitus",
+      "relevant_source_ids": [
+        "8058e2ab3e21434470394d73b266944a3e242e3f532eb519afb448dfc0117545"
+      ]
+    },
+    {
+      "query": "G-Pen (Glucagon Injection) Compared to GlucaGen\u00ae Hypokit\u00ae (Glucagon) for Induced Hypoglycemia Rescue in Adults With T1D: A Phase 3 Multi-center, Randomized, Controlled, Single Blind, 2-way Crossover Study to Evaluate Efficacy and Safety",
+      "relevant_source_ids": [
+        "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993"
+      ]
+    },
+    {
+      "query": "Replication of the Dapagliflozin Effect on Cardiovascular Events (DECLARE)-TIMI 58 Diabetes Trial in Healthcare Claims",
+      "relevant_source_ids": [
+        "e4e666e188b2954d2e51b7204bb59c5b1300904369544e1a37cb3f4690f9cd87"
+      ]
+    },
+    {
+      "query": "Inpatient Diabetes Mellitus (DM) Management With Continuous Glucose Monitoring Devices, a Pilot Study.",
+      "relevant_source_ids": [
+        "a3e8cca04eb5d3f2eb92e6dc03c8e4ecb39a49414df6ec5d1548d5c128e0e303"
+      ]
+    },
+    {
+      "query": "A Randomized, Active-controlled, Parallel Group, 16-Week Open Label Study Comparing the Efficacy and Safety of the Morning Injection of Toujeo (Insulin Glargine-U300) Versus Lantus in Patients With Type 1 Diabetes Mellitus",
+      "relevant_source_ids": [
+        "01a8ed2ce71735116b9ba529290b2027728decd0d19240faba5058ac0ba28f09"
+      ]
+    },
+    {
+      "query": "A 24-Week, Multicenter, Randomized, Open-Label, Parallel-Group Trial Comparing the Efficacy and Safety of Insulin Glargine 300 U/mL (Gla-300) and Insulin Degludec 100 U/mL (IDeg-100) in Insulin-Na\u00efve People With Type 2 Diabetes Mellitus and Renal Impairment: TRENT Trial",
+      "relevant_source_ids": [
+        "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9"
+      ]
+    },
+    {
+      "query": "Continuous Subcutaneous Glucose Monitoring: A Descriptive Study of Its Use in Critical Patients",
+      "relevant_source_ids": [
+        "34d91b7db265db17104d5c72073e6261db953fcd5ee2a313d616973f711ae62f"
+      ]
+    },
+    {
+      "query": "Broccoli Effect on Glycated Haemoglobin (HbA1c) - BETA Study, A Randomised Double-blinded Crossover Study",
+      "relevant_source_ids": [
+        "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55"
+      ]
+    },
+    {
+      "query": "A 12-months, Randomized, VA-assessor Blinded, Multicenter, Controlled Phase IV Trial to Investigate Noninferiority of Two Treatment Algorithms (Discretion of the Investigator vs. Pro re Nata) of 0.5 mg Ranibizumab in Patients With Visual Impairment Due to Diabetic Macula Edema",
+      "relevant_source_ids": [
+        "dc99bc684cd9f1c2630852468e94cec29b4106018581f164e9e2fa41c2c6dfea"
+      ]
+    },
+    {
+      "query": "Effect of Delayed-Release Bile Acid on Insulin Sensitivity, Gastric Emptying and Body Weight in Overweight or Obese Patients With Type 2 Diabetes Mellitus",
+      "relevant_source_ids": [
+        "10abfe2d01143c3953694268038f2fe416bef3fd1fcabf4a0eabc53ca0ad1874"
+      ]
+    },
+    {
+      "query": "Open, Single Arm, Prospective, Multicenter Study of an Investigational Extended Wear Insulin Infusion Set During Home Use in People With Type 1 Diabetes",
+      "relevant_source_ids": [
+        "39f205ae955de8d28c8425b3ff821a1a9c0db10a3d6b4ea84a81b9012f9d2762"
+      ]
+    }
+  ]
+}

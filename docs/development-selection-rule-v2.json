@@ -1,0 +1,28 @@
+{
+  "primary_metric": "mean_precision_at_k",
+  "k": 5,
+  "relevant_grades": [
+    1,
+    2
+  ],
+  "secondary_metrics": [
+    "hit_rate_at_1",
+    "mean_strict_precision_at_k",
+    "mean_reciprocal_rank_at_k"
+  ],
+  "tie_break": "lower uncached median latency",
+  "grid": {
+    "candidates": [
+      20,
+      60
+    ],
+    "strip_nct": [
+      false,
+      true
+    ]
+  },
+  "selection_split": "development",
+  "heldout_policy": "evaluate only after setting freeze; no further tuning",
+  "review_policy": "shuffle and hide ranks/scores; preserve unchanged v1 judgments; manually grade new passages using original PDFs",
+  "latency_policy": "rerun warm-model uncached retrieval for 3 rounds before selection"
+}

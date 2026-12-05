@@ -1,15 +1,12 @@
-fastapi
-uvicorn[standard]
-# Let pip choose mutually compatible versions of the LangChain stack
-langgraph
-langchain-core
-langchain-openai
-qdrant-client
-websockets
-pydantic
-pydantic-settings
-requests
-llama-parse
-sentence-transformers
-spacy
-tf-keras
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+langgraph==1.2.25
+langchain-openai==1.8.6
+qdrant-client==1.20.0
+pydantic-settings==2.16.4
+requests==2.34.2
+httpx==0.29.0
+llama-parse==0.6.94
+sentence-transformers==6.3.0
+pypdf==7.2.0
+fonttools==4.69.1

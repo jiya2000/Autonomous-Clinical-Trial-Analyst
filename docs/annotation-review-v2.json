@@ -1,0 +1,496 @@
+{
+  "new_reviews": [
+    {
+      "question_id": "clinical-009",
+      "point_id": "55282d2d-4926-5951-a22f-7ed733eafb3e",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "b9fd4130463fa12ef94dce14406b3a43e214405091a133a552144bc03b91ac0f",
+      "grade": 0,
+      "rationale": "AE definition, no whole-study stopping threshold.",
+      "reviewed_physical_page": 41,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "1c316203-ba61-5fdf-8ebe-44869c7b3039",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "29caae0e4c08d74a1fd377f2994a6cf662958f02266ebe21b38b4331558c6cad",
+      "grade": 2,
+      "rationale": "Explicit HbA1C>8.5% exclusion on original page 5.",
+      "reviewed_physical_page": 5,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-020",
+      "point_id": "f3adf8bc-c57a-538a-ba7e-42c637b974e4",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "9714cd52848eeb85fbf929791cbecde9efcd27112a099318b99870df631ab5b8",
+      "grade": 0,
+      "rationale": "Timeline and billing, no gold-standard comparator.",
+      "reviewed_physical_page": 30,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-009",
+      "point_id": "2bdf31a2-3aa1-5f52-9250-5ddd3d3af469",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "3e5b0bf4fe405b0755146cae99ca59317e604789de6cb6d082df7c992d36e4b8",
+      "grade": 0,
+      "rationale": "Rescreening criteria, no whole-study stopping threshold.",
+      "reviewed_physical_page": 24,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-020",
+      "point_id": "990d8a55-904c-5f82-8282-29525b2e9498",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "947f31f5947418a04ec874fb09e36530c08a6d56d87220cf407b0dcb82a58814",
+      "grade": 0,
+      "rationale": "Mentions angiography as routine care but does not identify the study gold standard.",
+      "reviewed_physical_page": 24,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "b2841dd8-ec3a-5bb9-aa2e-5f83c03f07fd",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "eeaa124a8f913aa50b9b53a061d50e9f6ab02708a4fb7c0df56e39c53db29f4e",
+      "grade": 0,
+      "rationale": "Lipid background, no HbA1c exclusion.",
+      "reviewed_physical_page": 3,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-014",
+      "point_id": "082347ca-e142-5e79-8988-6e164f6db6a6",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "c4df2ec2c880a327066a152a4abb60f9ccde0006c5b4956359f5671b33796bfe",
+      "grade": 0,
+      "rationale": "Accrual and biochemical testing, no neoplasm size limit.",
+      "reviewed_physical_page": 5,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-008",
+      "point_id": "7763d474-1519-5ac8-b333-bf70d0332ad4",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "c627ad8a15027064809def9872b76e5370d281de65a40e73e699bee5e61d97ba",
+      "grade": 0,
+      "rationale": "Table of contents, no primary endpoint definition.",
+      "reviewed_physical_page": 3,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-020",
+      "point_id": "25bfc6a6-cd95-562c-99e1-6c09037de7e3",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "cf58d37213b4749cc5bdb0b3035a561da16e5219c5e763288c330c544b602e8d",
+      "grade": 2,
+      "rationale": "Explicit gold-standard angiography reference for digital ABI study.",
+      "reviewed_physical_page": 21,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "00cde3af-bc7d-5a29-957e-195cc21da4e4",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "2222f0ea4ab9abea58e1fb58723f598798c5add4aecd21c1534ae5694a052623",
+      "grade": 0,
+      "rationale": "PAD background, no ABI classification interval.",
+      "reviewed_physical_page": 20,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-021",
+      "point_id": "d9b22d32-e57f-5639-b7bf-addd439ded9a",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "45dce0db1961dfca882550eac09974084019447c19ae18be884e7294bdaaf60f",
+      "grade": 0,
+      "rationale": "Attachment list, no sample-size increase.",
+      "reviewed_physical_page": 44,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "07bd44de-9430-5cf1-9d75-3005e7e5942e",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "d944afc78cdf898ce004854beb28b574250f0241905be6232c1baf6b175136e1",
+      "grade": 0,
+      "rationale": "Radiation risks, no participant age criterion.",
+      "reviewed_physical_page": 7,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-020",
+      "point_id": "3f8e2bf1-e880-5100-895b-de7db25f41d2",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "ae48148bc9efd6ce622d7b43e7f67ed70942db1a5e870b63c5b6643be9d6d861",
+      "grade": 0,
+      "rationale": "Observed prior study results, no gold-standard procedure specified.",
+      "reviewed_physical_page": 7,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "eb616d7b-869a-587b-845b-17619ea0d2fb",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "2bbe9941cec052fe6cf75da1729eaed2d1a753406ee9ffcea46d84eb3946b537",
+      "grade": 0,
+      "rationale": "Study purpose, no planned group counts.",
+      "reviewed_physical_page": 2,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-021",
+      "point_id": "741710fb-fe13-5e3d-b96a-3d7e17a53e09",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "3eee8c2e5142292c0628bfcf8f7843722162c69d11ccb7a16d8666fd5485c6d5",
+      "grade": 0,
+      "rationale": "Amendment log dates, no sample-size figures.",
+      "reviewed_physical_page": 46,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "04819cc4-4011-595e-9fd0-00bc158ec420",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "a3cf1e39776946e2e24b37b5d76a050b944535615ad445c121596c7ef4c0206c",
+      "grade": 1,
+      "rationale": "Contains 12 matched controls but patient count falls outside chunk.",
+      "reviewed_physical_page": 4,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "bc21835d-b9cb-5cd4-b527-0ad882fd9210",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "cbc805a96f07aec4c5ba6fe9112a0487adee38a528634f05c2c91cac53bdde6f",
+      "grade": 0,
+      "rationale": "Title page, no exclusion threshold.",
+      "reviewed_physical_page": 1,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-008",
+      "point_id": "c2ed9132-248c-506b-82a7-aa430945a585",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "79dee8a176848e3ba5e93411b9f6cc82c8b9871772a1334a1250e371d69b4351",
+      "grade": 0,
+      "rationale": "Safety oversight, no primary endpoint.",
+      "reviewed_physical_page": 51,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "35a79b8f-c5be-5433-860b-84c04243b570",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "6543585a3d6e53ee1a53fc6d44932a19c8890293372904294daaaca10ee53464",
+      "grade": 0,
+      "rationale": "Conflict disclosure, no ABI interval.",
+      "reviewed_physical_page": 39,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-013",
+      "point_id": "93385890-7203-5532-88f9-decdfd64d53c",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "21c2bd1be71e731d4d0dba24cd2cdfcb6766b6047b4fbbcada47c82c4a812f66",
+      "grade": 0,
+      "rationale": "Contents list, no minimum age.",
+      "reviewed_physical_page": 7,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "3f8e2bf1-e880-5100-895b-de7db25f41d2",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "ae48148bc9efd6ce622d7b43e7f67ed70942db1a5e870b63c5b6643be9d6d861",
+      "grade": 0,
+      "rationale": "Prior results, no numeric ABI classification interval.",
+      "reviewed_physical_page": 7,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "6954d967-d5b2-5d97-aa91-458b519b6fa3",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "b6d10b3f81670dbf4801d62ff89e9ea50e2113f416f1936bdb916eb86c4cf145",
+      "grade": 0,
+      "rationale": "Radiation age restriction, no HbA1c exclusion.",
+      "reviewed_physical_page": 8,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "2b813ba7-83f2-5f7d-90fc-d02062faf75a",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "d38aefc307c6636672142749b743cd87974f4b2447d59dc1ebb8c1655b17656e",
+      "grade": 0,
+      "rationale": "Administrative enrollment count, no ABI interval.",
+      "reviewed_physical_page": 4,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-008",
+      "point_id": "8ab65ec3-66f7-58c0-9950-3eb6397b8d5a",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "1d46b99556c1757a9eec838832ddef3988ebb13df121af16bd3f0f91dca49c4a",
+      "grade": 0,
+      "rationale": "Contents list, no primary endpoint definition.",
+      "reviewed_physical_page": 2,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "e7ebe43b-2178-5674-bb95-04e1c3b47252",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "152e90d2c8310e81a717fc3a00ac24814d70ad64bb1b02820d46b2ecfdd4c456",
+      "grade": 0,
+      "rationale": "Matched controls and methods, no numeric age range.",
+      "reviewed_physical_page": 2,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "f3b5988d-fa0f-54b3-9ac8-67b41308873b",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "684e1d1a28daaacb46a227f2757d3ba841d7d0659fc3ed6442f610dc461fd976",
+      "grade": 0,
+      "rationale": "Introduction, no planned group counts.",
+      "reviewed_physical_page": 2,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "4bcde341-a729-5571-80f8-12130c011f1d",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "a449998c969fec29d93674f484b11ce82516d0221de4d61f472734fa41b999a8",
+      "grade": 2,
+      "rationale": "Explicit 24 newly diagnosed T2D patients and 12 controls on page 5.",
+      "reviewed_physical_page": 5,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "517ef2c4-c91e-53f7-bd12-8baab8591088",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "378aa9d6cc88646be7839def81c9420e7da0d10bf0f92d6c65c26b98ad93bfef",
+      "grade": 0,
+      "rationale": "Laboratory methods and data handling, no HbA1c threshold.",
+      "reviewed_physical_page": 7,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "6954d967-d5b2-5d97-aa91-458b519b6fa3",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "b6d10b3f81670dbf4801d62ff89e9ea50e2113f416f1936bdb916eb86c4cf145",
+      "grade": 1,
+      "rationale": "Protocol-specific lower age restriction >50, partial support without upper bound or control ages.",
+      "reviewed_physical_page": 8,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-021",
+      "point_id": "c0b13c6d-fed7-59ed-a50b-944b24c1fab3",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "cd4b3fbfb101c958da26f40c1c4f888b29ca8916704621c0d8070ecab5d770a1",
+      "grade": 0,
+      "rationale": "Amendment log dates, no requested sample-size change.",
+      "reviewed_physical_page": 47,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "1a01ed6d-7c04-5656-8a52-91cd5db9b70d",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "c3a243360826f3e5bab72d2130b4ae32bf951c13be1e02aff4221d95d8a9b9cc",
+      "grade": 0,
+      "rationale": "General checklist, no ABI interval.",
+      "reviewed_physical_page": 16,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-013",
+      "point_id": "49d1ff53-104e-54e1-bf0f-aae20c78c182",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "8a4a3f51245d28d6120abb2d3a7a99ea0f17508f1abba46697bbbed71db01a95",
+      "grade": 0,
+      "rationale": "Adults unable to consent and surrogate procedures, no numeric minimum age.",
+      "reviewed_physical_page": 33,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-013",
+      "point_id": "fdfb39a3-f270-537f-8533-5aca97ea8b0f",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "69f6357715e9e413c64612149c6b4060534a8fc7ab87058de9a815372daf5a4f",
+      "grade": 0,
+      "rationale": "Contents list, no numeric minimum age.",
+      "reviewed_physical_page": 8,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-013",
+      "point_id": "1a2bc9b9-ddb3-5311-b315-4da2376e4b46",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "9022743a318ed00c4f7e8f3c3cfafb886c356eb15e80f85e34d6a2f67a0ed795",
+      "grade": 0,
+      "rationale": "Background demographic age, not participant minimum age.",
+      "reviewed_physical_page": 14,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-009",
+      "point_id": "dcee361c-bbc9-599e-a2f0-1b6634863697",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "5bb1c5808848eccd49b9b14e4d3a2c239b4e3d9a3730ebc13f0ac80ec33f7d01",
+      "grade": 0,
+      "rationale": "Individual withdrawal visit schedule, not whole-study stopping.",
+      "reviewed_physical_page": 40,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "bc21835d-b9cb-5cd4-b527-0ad882fd9210",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "cbc805a96f07aec4c5ba6fe9112a0487adee38a528634f05c2c91cac53bdde6f",
+      "grade": 0,
+      "rationale": "Title page, no age range.",
+      "reviewed_physical_page": 1,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-020",
+      "point_id": "0015c4c9-9865-5c76-ba5b-c935f7cca4f4",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "42c35c2d4e9ea2833de4ed768893c1e05b8f3e200ed23398207212eb5e019366",
+      "grade": 0,
+      "rationale": "Template and standard-care prompt, no gold-standard procedure.",
+      "reviewed_physical_page": 24,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-009",
+      "point_id": "6cb1647e-4396-5021-8c8b-5a33d6da794e",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "3ba0438b086f707035733ee79e4c99d8439da781af46310649bdf83d5641dfcd",
+      "grade": 0,
+      "rationale": "SAE reporting deadlines, not whole-study threshold.",
+      "reviewed_physical_page": 44,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "04819cc4-4011-595e-9fd0-00bc158ec420",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "a3cf1e39776946e2e24b37b5d76a050b944535615ad445c121596c7ef4c0206c",
+      "grade": 0,
+      "rationale": "Age matching but no numeric age range.",
+      "reviewed_physical_page": 4,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "9172cc6b-e176-5e73-bff5-293f30d9d17e",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "3c33bf0230fe47452220ae418f19eb926f8fe446a395cabe71dca9aab03d444c",
+      "grade": 0,
+      "rationale": "Follow-up and risk template, no ABI interval.",
+      "reviewed_physical_page": 31,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "16e09f72-33eb-59c2-b5a2-fbf18cfbf67b",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "09e1689ae5216ed2ada3af964c0fd0c79301c4131f96c64dcca63b268022a220",
+      "grade": 0,
+      "rationale": "Bibliography, no HbA1c exclusion threshold.",
+      "reviewed_physical_page": 9,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "4bcde341-a729-5571-80f8-12130c011f1d",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "a449998c969fec29d93674f484b11ce82516d0221de4d61f472734fa41b999a8",
+      "grade": 2,
+      "rationale": "Explicit HbA1C>8.5% exclusion on original page 5.",
+      "reviewed_physical_page": 5,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "45d1b529-b3ea-5303-bb56-789a07762aa5",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "33ce9820267a4780eca7f8e95896901044a69d2eb261b74536d98c783af81d6a",
+      "grade": 0,
+      "rationale": "Protocol violations, no ABI classification interval.",
+      "reviewed_physical_page": 5,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-008",
+      "point_id": "a748dc88-b838-5773-9681-9e844aac4e27",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "4bbd17653b050177d075bb6d22d2ba0e55c931f3147952a68d6519debc59cf12",
+      "grade": 0,
+      "rationale": "Stopping rules and primary objective, no incidence-of-AEs/SAEs primary endpoint definition.",
+      "reviewed_physical_page": 7,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-007",
+      "point_id": "2394a3f7-c6a5-58b7-9463-0b91695a32e1",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "6851be5b1224987bd81755cbb7d4209e12ce27948942a790dbcee2eb9a840952",
+      "grade": 0,
+      "rationale": "Different donor-site wound study with three applications, not this protocol schedule.",
+      "reviewed_physical_page": 18,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "4bcde341-a729-5571-80f8-12130c011f1d",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "a449998c969fec29d93674f484b11ce82516d0221de4d61f472734fa41b999a8",
+      "grade": 2,
+      "rationale": "Formal inclusion criteria specify 50\u201370 for both groups on original page 5.",
+      "reviewed_physical_page": 5,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-013",
+      "point_id": "da71b2de-653d-5da3-aed3-4f28b96a53ff",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "3c0c922b215517789509a176b94b787ac43fcd9f04ad91d6dd29de6e132fe3c0",
+      "grade": 0,
+      "rationale": "Registration and randomization procedures, no minimum age.",
+      "reviewed_physical_page": 18,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "1c316203-ba61-5fdf-8ebe-44869c7b3039",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "29caae0e4c08d74a1fd377f2994a6cf662958f02266ebe21b38b4331558c6cad",
+      "grade": 0,
+      "rationale": "Exclusions and power calculation, no planned group counts.",
+      "reviewed_physical_page": 5,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "bc21835d-b9cb-5cd4-b527-0ad882fd9210",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "cbc805a96f07aec4c5ba6fe9112a0487adee38a528634f05c2c91cac53bdde6f",
+      "grade": 0,
+      "rationale": "Title page, no planned group counts.",
+      "reviewed_physical_page": 1,
+      "reviewer_type": "AI (Codex); not independent human/clinician"
+    }
+  ],
+  "procedure": "Rank/score/config hidden; reviewed against original physical PDF pages. Unchanged v1 judgments retained.",
+  "clinician_validated": false
+}

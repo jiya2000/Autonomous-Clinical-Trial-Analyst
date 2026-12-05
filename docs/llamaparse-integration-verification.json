@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "cloud_documents": 4,
+  "cloud_pages": 20,
+  "total_documents": 150,
+  "total_pages": 10775,
+  "live_points": 45968,
+  "cloud_uploads_enabled": false,
+  "sources": [
+    {
+      "nct_id": "NCT03615755",
+      "pages": 2,
+      "chunks": 8,
+      "retrieval_verified": true
+    },
+    {
+      "nct_id": "NCT02233088",
+      "pages": 6,
+      "chunks": 25,
+      "retrieval_verified": true
+    },
+    {
+      "nct_id": "NCT01729156",
+      "pages": 10,
+      "chunks": 51,
+      "retrieval_verified": true
+    },
+    {
+      "nct_id": "NCT03457818",
+      "pages": 2,
+      "chunks": 17,
+      "retrieval_verified": true
+    }
+  ],
+  "billing": "20 pages at the published 3 credits/page is an estimate of 60 parsing credits; account billing not queried."
+}

@@ -1,0 +1,15 @@
+{
+  "source_id": "728a5f64d196c6f62718586d394ce2ba9d16e1e8acaef250a75436ea776fea97",
+  "path": "../data/protocols/NCT03457818/Prot_SAP_001.pdf",
+  "physical_pages": 2,
+  "status": "parsed",
+  "pages": 2,
+  "characters": 4181,
+  "budget": {
+    "page_limit": 20,
+    "reserved_pages": 2,
+    "documents_submitted": 1,
+    "remaining_project_pages": 18,
+    "scope": "This project only; not the account credit balance. Failures remain reserved."
+  }
+}

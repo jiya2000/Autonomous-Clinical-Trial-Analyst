@@ -1,0 +1,1439 @@
+{
+  "provenance": {
+    "timestamp_utc": "2026-12-04T16:36:33.555388+00:00",
+    "python": "3.11.16",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "collection": "clinical_protocols_v2",
+    "points": 45925,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "llm_model": "llama3:latest",
+    "versions": {
+      "langgraph": "1.2.25",
+      "qdrant-client": "1.20.0",
+      "sentence-transformers": "6.3.0"
+    }
+  },
+  "queries": [
+    "What eligibility criteria are described for adults with type 2 diabetes?",
+    "What HbA1c outcomes are measured in diabetes trials?",
+    "How are adverse events monitored in diabetes trials?",
+    "Which interventions are compared in diabetes protocols?"
+  ],
+  "rounds": 3,
+  "concurrency": 4,
+  "sequential_seconds": [
+    102.64036229101475,
+    86.9976277500391,
+    78.99117070890497
+  ],
+  "concurrent_seconds": [
+    104.83454095805064,
+    111.40245850000065,
+    79.27881299995352
+  ],
+  "batch_speedup": 0.8298565239566514,
+  "targets": {
+    "2x_batch_processing": false
+  },
+  "limitations": [
+    "Same graph, queries, models and primed retrieval cache in both modes.",
+    "Concurrency overlaps independent questions, not dependent steps of a single question.",
+    "Local LLM server capacity can limit or reverse speedup.",
+    "Completed runs include explicit evidence-based abstentions."
+  ],
+  "samples": [
+    {
+      "mode": "sequential",
+      "seconds": 102.64036229101475,
+      "verified_answers": 0,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "47c43ae8-5ac3-4c64-ba96-53e1f76b29b4",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.49808307085186243,
+            "analysis": 13933.626459096558,
+            "verification": 7380.300082964823
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "cef22c81-563d-490b-8574-ca4dd3e6e132",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.6402500439435244,
+            "analysis": 16824.282290996052,
+            "verification": 9688.828959013335
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "7053593a-17c9-494c-b528-a182b9b8a50d",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.49816700629889965,
+            "analysis": 22478.79233304411,
+            "verification": 7218.573583988473
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "a4cb1f3f-7d60-4626-985b-036b72d00421",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.6583340000361204,
+            "analysis": 15335.304124979302,
+            "verification": 9726.555790985003
+          }
+        }
+      ]
+    },
+    {
+      "mode": "concurrent",
+      "seconds": 104.83454095805064,
+      "verified_answers": 0,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "878e82a0-efdc-4fe6-8f1e-bad9fc4a2081",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 3.9348750142380595,
+            "analysis": 19954.34362499509,
+            "verification": 68066.37200003024
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "460de92d-4bb2-4ddb-b6f5-7251d5344fe0",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 3.874707967042923,
+            "analysis": 77019.22983303666,
+            "verification": 27790.523333940655
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "20406007-eeb7-41fa-831b-f316ead38fe2",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.9016660042107105,
+            "analysis": 44228.136874968186,
+            "verification": 47667.19962505158
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "f2549fb0-71ef-4576-86b3-9d6538cb1870",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.8724589133635163,
+            "analysis": 56699.44008300081,
+            "verification": 39613.61441691406
+          }
+        }
+      ]
+    },
+    {
+      "mode": "concurrent",
+      "seconds": 111.40245850000065,
+      "verified_answers": 0,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "d1829508-604c-4929-b233-76a6685635f6",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 2.398374956101179,
+            "analysis": 22988.951915991493,
+            "verification": 73675.37374992389
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "04ee104f-c19b-4c72-8e92-1d7e3988f78e",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 2.317875041626394,
+            "analysis": 87694.80395899154,
+            "verification": 23684.177250019275
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "c42692cd-1c64-44c8-8411-5812119bbec7",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 2.280042041093111,
+            "analysis": 64111.51370895095,
+            "verification": 39679.602166987024
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "efd0ae3d-aecf-430f-8e9e-b1ba97767a6e",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.9460001019760966,
+            "analysis": 36087.26399997249,
+            "verification": 64790.24783393834
+          }
+        }
+      ]
+    },
+    {
+      "mode": "sequential",
+      "seconds": 86.9976277500391,
+      "verified_answers": 0,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "ba9cf258-ba00-4ab3-95fd-cf0334c48db7",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 1955.1453749882057,
+            "analysis": 17562.28829093743,
+            "verification": 8628.541374928318
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "806a7d74-34f3-425c-8f26-0b1c8c26f922",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 605.8975419728085,
+            "analysis": 16992.17508302536,
+            "verification": 6739.40495797433
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "37c23067-e447-4f3a-b564-f1a4acd6bc92",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 423.4675000188872,
+            "analysis": 18388.908082968555,
+            "verification": 2400.2588749863207
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "73f9ba7a-4168-4b34-a1cd-2206be1ac02e",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 426.79970792960376,
+            "analysis": 9341.85604203958,
+            "verification": 3507.0159159367904
+          }
+        }
+      ]
+    },
+    {
+      "mode": "sequential",
+      "seconds": 78.99117070890497,
+      "verified_answers": 0,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "d86a326b-20d3-4779-960d-b8ce37ee9273",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.6542919436469674,
+            "analysis": 15251.148500014096,
+            "verification": 7220.307916984893
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "34561dd7-5be7-4136-98fa-ded92e186954",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.7362080505117774,
+            "analysis": 15616.392708034255,
+            "verification": 6510.397083009593
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "4873300c-4aa4-499f-8447-13973784adc4",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.7451249985024333,
+            "analysis": 19078.00637499895,
+            "verification": 2391.176625038497
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "d20a7d58-2edb-4b98-8fc0-850468ec6dd4",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.7197499508038163,
+            "analysis": 9694.803167018108,
+            "verification": 3204.361957963556
+          }
+        }
+      ]
+    },
+    {
+      "mode": "concurrent",
+      "seconds": 79.27881299995352,
+      "verified_answers": 0,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "ac9b3116-9c9e-41df-a4eb-fd2783410781",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 1.0889170225709677,
+            "analysis": 15509.99595806934,
+            "verification": 51681.95795803331
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "87d1f732-58d9-41a2-81bd-ec38cf05db43",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 1.0586250573396683,
+            "analysis": 30901.959749986418,
+            "verification": 42808.8938749861
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "3267f6e9-3d91-48a0-bc00-fb50ff0b6244",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 1.0465839877724648,
+            "analysis": 49817.12550006341,
+            "verification": 26279.086000053212
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "f5d516e4-8fe1-403c-b4f4-c0ec7728358d",
+          "content": "Insufficient verified evidence to answer this question. Verifier did not return valid JSON.",
+          "verification": {
+            "supported": false,
+            "reason": "Verifier did not return valid JSON."
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 1.036625006236136,
+            "analysis": 59451.38825010508,
+            "verification": 19818.80279199686
+          }
+        }
+      ]
+    }
+  ],
+  "execution_profile": {
+    "llm_endpoint": "http://localhost:11434/v1",
+    "note": "Existing host Ollama server; concurrency capacity was not reconfigured."
+  },
+  "valid_for_resume": false,
+  "invalid_reason": "All verifier replies failed JSON parsing. Diagnostic timing only; superseded by structured JSON integration."
+}

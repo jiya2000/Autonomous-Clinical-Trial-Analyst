@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "backend_tests": {
+    "passed": 46,
+    "seconds": 0.78
+  },
+  "frontend_build": "PASS webpack production",
+  "pip_check": "PASS no broken requirements",
+  "compileall": "PASS",
+  "compose_configuration": "PASS",
+  "git_diff_check": "PASS",
+  "upgrade_validator": "PASS docs/upgrade-validation-v2.json",
+  "baseline_preserved": true,
+  "cloud_upload_budget": 0,
+  "cloud_pages_reserved": 20,
+  "cloud_uploads_this_upgrade": 0,
+  "docker_deployment_runtime": "not verified",
+  "limitations": [
+    "AI relevance review is not independent human or clinician validation.",
+    "No new workflow concurrency measurement.",
+    "Production defaults and baseline index remain unchanged."
+  ]
+}

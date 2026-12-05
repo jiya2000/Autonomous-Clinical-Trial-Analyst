@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "nct_id": "NCT02233088",
+      "source_id": "682f052ef4e064778af131d49f037d138be7fa02e3d56d49829132776dc7db6f",
+      "pages": 6,
+      "removed_cloud_chunks": 25,
+      "local_chunks": 22,
+      "reason": "Cloud text not established as verbatim evidence; locally replace whole source rather than patch clinical facts."
+    },
+    {
+      "nct_id": "NCT03457818",
+      "source_id": "728a5f64d196c6f62718586d394ce2ba9d16e1e8acaef250a75436ea776fea97",
+      "pages": 2,
+      "removed_cloud_chunks": 17,
+      "local_chunks": 3,
+      "reason": "Cloud text not established as verbatim evidence; locally replace whole source rather than patch clinical facts."
+    },
+    {
+      "nct_id": "NCT03615755",
+      "source_id": "5dfb51967757f16f910dbb89bf494c668a02ada67151ae3079e2f464cad40b65",
+      "pages": 2,
+      "removed_cloud_chunks": 8,
+      "local_chunks": 4,
+      "reason": "Cloud text not established as verbatim evidence; locally replace whole source rather than patch clinical facts."
+    }
+  ],
+  "policy": "All four original cloud outputs preserved; only original-PDF text used as evidence in v3.",
+  "cloud_uploads": 0,
+  "ledger_unchanged": true,
+  "points": 45925
+}

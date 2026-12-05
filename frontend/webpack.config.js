@@ -32,5 +32,6 @@ module.exports = {
   devServer: {
     port: 3000,
     historyApiFallback: true,
+    proxy: [{ context: ['/ws', '/health', '/analyze'], target: process.env.BACKEND_URL || 'http://localhost:8000', ws: true }],
   },
 };

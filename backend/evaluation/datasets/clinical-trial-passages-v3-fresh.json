@@ -1,0 +1,859 @@
+{
+  "kind": "clinical-question-relevance",
+  "dataset_id": "clinical-trial-passages-v3-fresh",
+  "relevance_unit": "chunk",
+  "k": 5,
+  "labels_reviewed": true,
+  "annotation": {
+    "reviewer_type": "AI",
+    "clinician_validated": false,
+    "procedure": "Shuffled rank/score/config-hidden review against original PDFs after question freeze and retrieval setting freeze."
+  },
+  "examples": [
+    {
+      "id": "fresh-v3-001",
+      "nct_id": "NCT03387735",
+      "query": "What minimum participant age is required in NCT03387735?",
+      "reference_answer": "At least 65 years.",
+      "reference_evidence": [
+        {
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/35/NCT03387735/Prot_SAP_001.pdf",
+          "physical_page": 9,
+          "quote": "are \u226565 years old"
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "dd838adc-f3b0-5ccc-95e0-855e69028051",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "bd3ab8d511d6ec15d3dd4641411a83c182b951892773a6d22aaa54983bf134b6",
+          "grade": 2,
+          "rationale": "Explicit minimum age \u226565 in eligibility.",
+          "reviewed_physical_page": 9
+        },
+        {
+          "point_id": "77452840-f452-5d05-8754-23c77c872566",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "6382b148d0fbbe093174b6f022bb8f8124ece7b5e0b7af9f60a9a932d4b2e832",
+          "grade": 2,
+          "rationale": "Explicit cohort age \u226565.",
+          "reviewed_physical_page": 5
+        },
+        {
+          "point_id": "9b265f35-082e-5de6-80a6-963a1640be5e",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "5bfae1e0b12599938d9f5890766db67e13e808d7ed411ecc6cf2386f480718ec",
+          "grade": 1,
+          "rationale": "Age moderator strata start at 65, partial indirect support for minimum age.",
+          "reviewed_physical_page": 20
+        },
+        {
+          "point_id": "137726e3-00ed-5a3e-b0d5-377bf4d3f2ca",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "8037ad1c1300715fdccc913094fe413c6b52239fe2dcd8107de4823fdd48e74c",
+          "grade": 0,
+          "rationale": "Qualitative interviews without an age criterion.",
+          "reviewed_physical_page": 14
+        },
+        {
+          "point_id": "f3026938-1258-5475-8d6b-6216e6fe79f9",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "58510949726390cbb2abecf25d05bc1dd68a9567253284d1447f6977c795b623",
+          "grade": 2,
+          "rationale": "Explicit enrolled population age 65 and older.",
+          "reviewed_physical_page": 10
+        }
+      ],
+      "judged_point_ids": [
+        "dd838adc-f3b0-5ccc-95e0-855e69028051",
+        "77452840-f452-5d05-8754-23c77c872566",
+        "9b265f35-082e-5de6-80a6-963a1640be5e",
+        "137726e3-00ed-5a3e-b0d5-377bf4d3f2ca",
+        "f3026938-1258-5475-8d6b-6216e6fe79f9"
+      ],
+      "relevant_point_ids": [
+        "dd838adc-f3b0-5ccc-95e0-855e69028051",
+        "77452840-f452-5d05-8754-23c77c872566",
+        "9b265f35-082e-5de6-80a6-963a1640be5e",
+        "f3026938-1258-5475-8d6b-6216e6fe79f9"
+      ]
+    },
+    {
+      "id": "fresh-v3-002",
+      "nct_id": "NCT03387735",
+      "query": "How many patients does NCT03387735 plan to recruit?",
+      "reference_answer": "330 patients.",
+      "reference_evidence": [
+        {
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/35/NCT03387735/Prot_SAP_001.pdf",
+          "physical_page": 9,
+          "quote": "We will recruit 330 patients"
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "4849dc19-db99-5843-bf29-1825de9e2f6e",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "e7d31d5a90f9d1e087e28df8e6a58db1a3e5bb3042057f3bb00bfbea5e4ea398",
+          "grade": 0,
+          "rationale": "Fifteen clinicians, not target patient count.",
+          "reviewed_physical_page": 15
+        },
+        {
+          "point_id": "dd838adc-f3b0-5ccc-95e0-855e69028051",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "bd3ab8d511d6ec15d3dd4641411a83c182b951892773a6d22aaa54983bf134b6",
+          "grade": 2,
+          "rationale": "Explicit recruitment of 330 patients.",
+          "reviewed_physical_page": 9
+        },
+        {
+          "point_id": "05f41d9c-b9f8-5118-bb09-a922570ac86a",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "d12b621347ca7232a3fe774281638340eddabb07fb638acd35e47ad0175d5ee0",
+          "grade": 2,
+          "rationale": "Explicit total of 330 patients despite sentence ending at age.",
+          "reviewed_physical_page": 10
+        },
+        {
+          "point_id": "18329310-8103-588c-afc5-c9ce7b7565b5",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "f0b20588214fd21fa52395657e4c0758361a6141cbb558acacc749edce27b886",
+          "grade": 2,
+          "rationale": "Power plan explicitly recruits N=330.",
+          "reviewed_physical_page": 21
+        },
+        {
+          "point_id": "f3026938-1258-5475-8d6b-6216e6fe79f9",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "58510949726390cbb2abecf25d05bc1dd68a9567253284d1447f6977c795b623",
+          "grade": 2,
+          "rationale": "Explicit total 330 patients.",
+          "reviewed_physical_page": 10
+        }
+      ],
+      "judged_point_ids": [
+        "4849dc19-db99-5843-bf29-1825de9e2f6e",
+        "dd838adc-f3b0-5ccc-95e0-855e69028051",
+        "05f41d9c-b9f8-5118-bb09-a922570ac86a",
+        "18329310-8103-588c-afc5-c9ce7b7565b5",
+        "f3026938-1258-5475-8d6b-6216e6fe79f9"
+      ],
+      "relevant_point_ids": [
+        "dd838adc-f3b0-5ccc-95e0-855e69028051",
+        "05f41d9c-b9f8-5118-bb09-a922570ac86a",
+        "18329310-8103-588c-afc5-c9ce7b7565b5",
+        "f3026938-1258-5475-8d6b-6216e6fe79f9"
+      ]
+    },
+    {
+      "id": "fresh-v3-003",
+      "nct_id": "NCT03387735",
+      "query": "How long are participants tracked in NCT03387735, and how is intervention access divided from follow-up?",
+      "reference_answer": "18 months total: 12 months of intervention access and 6 months follow-up.",
+      "reference_evidence": [
+        {
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/35/NCT03387735/Prot_SAP_001.pdf",
+          "physical_page": 5,
+          "quote": "18 months--12 with access to the interventions and 6 months for follow up"
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "137726e3-00ed-5a3e-b0d5-377bf4d3f2ca",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "8037ad1c1300715fdccc913094fe413c6b52239fe2dcd8107de4823fdd48e74c",
+          "grade": 1,
+          "rationale": "Qualitative interview schedule provides twelve-month intervention and six-month post-intervention timing, without stating total cohort tracking.",
+          "reviewed_physical_page": 14
+        },
+        {
+          "point_id": "2f8693df-3e5d-50ae-ad2f-e8c3a059db5e",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "92eb2c66b03e96da5062162b113e8a5439e3821589c8409671e1f9692c027a3e",
+          "grade": 2,
+          "rationale": "Explicit total eighteen months, twelve intervention and six follow-up.",
+          "reviewed_physical_page": 16
+        },
+        {
+          "point_id": "4a7ef007-3ab0-5b8c-9918-a0cccd2618aa",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "82c09b523eb23679b3580686c776c8afca06d826e48826523bc9bfc6f0cde5e9",
+          "grade": 0,
+          "rationale": "Weekly check-ins without total tracking duration.",
+          "reviewed_physical_page": 16
+        },
+        {
+          "point_id": "77452840-f452-5d05-8754-23c77c872566",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "6382b148d0fbbe093174b6f022bb8f8124ece7b5e0b7af9f60a9a932d4b2e832",
+          "grade": 2,
+          "rationale": "Explicit eighteen months total, twelve intervention and six follow-up.",
+          "reviewed_physical_page": 5
+        },
+        {
+          "point_id": "be1cc5e9-cb8c-52e9-8157-75ef8eb79f81",
+          "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+          "content_sha256": "a8977dfcc1c2658d94189800705314907a35b0830885772bb704c30e7e3990ba",
+          "grade": 0,
+          "rationale": "Training and qualitative interviews, no total tracking duration.",
+          "reviewed_physical_page": 13
+        }
+      ],
+      "judged_point_ids": [
+        "137726e3-00ed-5a3e-b0d5-377bf4d3f2ca",
+        "2f8693df-3e5d-50ae-ad2f-e8c3a059db5e",
+        "4a7ef007-3ab0-5b8c-9918-a0cccd2618aa",
+        "77452840-f452-5d05-8754-23c77c872566",
+        "be1cc5e9-cb8c-52e9-8157-75ef8eb79f81"
+      ],
+      "relevant_point_ids": [
+        "137726e3-00ed-5a3e-b0d5-377bf4d3f2ca",
+        "2f8693df-3e5d-50ae-ad2f-e8c3a059db5e",
+        "77452840-f452-5d05-8754-23c77c872566"
+      ]
+    },
+    {
+      "id": "fresh-v3-004",
+      "nct_id": "NCT05470842",
+      "query": "What minimum age is required in the inclusion criteria of NCT05470842?",
+      "reference_answer": "75 years and older.",
+      "reference_evidence": [
+        {
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT05470842/Prot_SAP_000.pdf",
+          "physical_page": 16,
+          "quote": "75 years and older"
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "807fafe9-414d-5995-b03f-01ddda6044c5",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "2e9490ff08b10f1f3d3ff501a447f914e760cac9cc97ec6e6332cda529164a8e",
+          "grade": 0,
+          "rationale": "Continuation of exclusions and outcomes, no minimum age.",
+          "reviewed_physical_page": 3
+        },
+        {
+          "point_id": "1f56f59a-2246-57e1-baa7-05b87bd9e6fd",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "a23fcb1efe5772eb30fbf28c975c585c9aec7d2db53bd90b6e20f26ff6ba407d",
+          "grade": 2,
+          "rationale": "Inclusion criteria specify patients 75 and older.",
+          "reviewed_physical_page": 3
+        },
+        {
+          "point_id": "a3489c38-9e52-5402-aee3-bcee142c1471",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "380596257383d141e22c191506802e1d7d1823c00f7a9e0de951c95b65328a51",
+          "grade": 2,
+          "rationale": "Formal inclusion age 75 and older.",
+          "reviewed_physical_page": 16
+        },
+        {
+          "point_id": "8c491b45-b5b6-5ef6-b688-c40967734676",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "ba96637d01788ac1cc929b094e76b661d21ae1ecdd04c65e7dfcb37ab2fa72c9",
+          "grade": 0,
+          "rationale": "Background cohort age >65 is not study inclusion age \u226575.",
+          "reviewed_physical_page": 15
+        },
+        {
+          "point_id": "e3dfd196-ee10-5a48-8c63-45602184a876",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "fe051456250064a39e14db1542a38d4fe40fc6174174c0bae3da1bb748828aef",
+          "grade": 0,
+          "rationale": "Prior study risk factors with age >75, not this study formal \u226575 inclusion.",
+          "reviewed_physical_page": 10
+        }
+      ],
+      "judged_point_ids": [
+        "807fafe9-414d-5995-b03f-01ddda6044c5",
+        "1f56f59a-2246-57e1-baa7-05b87bd9e6fd",
+        "a3489c38-9e52-5402-aee3-bcee142c1471",
+        "8c491b45-b5b6-5ef6-b688-c40967734676",
+        "e3dfd196-ee10-5a48-8c63-45602184a876"
+      ],
+      "relevant_point_ids": [
+        "1f56f59a-2246-57e1-baa7-05b87bd9e6fd",
+        "a3489c38-9e52-5402-aee3-bcee142c1471"
+      ]
+    },
+    {
+      "id": "fresh-v3-005",
+      "nct_id": "NCT05470842",
+      "query": "What is the planned recruitment target in NCT05470842?",
+      "reference_answer": "Up to 30 participants.",
+      "reference_evidence": [
+        {
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT05470842/Prot_SAP_000.pdf",
+          "physical_page": 20,
+          "quote": "We aim to recruit up to 30 participants."
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "7a63e9ba-fdb0-5cab-afab-811ecfb9c38a",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "6041a36a1e38ebad9a6b8703b65cfa723b6448b6332cadfe7e205df97b2e6aea",
+          "grade": 0,
+          "rationale": "Glucose data review and treatment guidance, no recruitment target.",
+          "reviewed_physical_page": 17
+        },
+        {
+          "point_id": "eea4de6c-57e6-5c13-b847-4dd7949ccc19",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "2c4332dfe34b7b5c1617285f35902e3f73f5cd50e57cf24fe6c3ff56eebfdb6c",
+          "grade": 0,
+          "rationale": "Bibliography, no recruitment target.",
+          "reviewed_physical_page": 29
+        },
+        {
+          "point_id": "cd557d11-4090-505d-9b60-13a3979bd3a4",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "f804f937fd058d7cfd18502466fa2a0a41566ed45489cda049b58032a1fed4c3",
+          "grade": 0,
+          "rationale": "Background CGM targets, no planned sample size.",
+          "reviewed_physical_page": 13
+        },
+        {
+          "point_id": "f0de5b90-8a8c-5ea8-a4a1-48557bd4cef0",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "48f1d48aa64650de5cc7426f08640eb5a0f6886c6c95decbb422ea2aa9ae4402",
+          "grade": 2,
+          "rationale": "Explicit up-to-thirty recruitment target.",
+          "reviewed_physical_page": 20
+        },
+        {
+          "point_id": "807fafe9-414d-5995-b03f-01ddda6044c5",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "2e9490ff08b10f1f3d3ff501a447f914e760cac9cc97ec6e6332cda529164a8e",
+          "grade": 2,
+          "rationale": "Summary target sample size thirty.",
+          "reviewed_physical_page": 3
+        }
+      ],
+      "judged_point_ids": [
+        "7a63e9ba-fdb0-5cab-afab-811ecfb9c38a",
+        "eea4de6c-57e6-5c13-b847-4dd7949ccc19",
+        "cd557d11-4090-505d-9b60-13a3979bd3a4",
+        "f0de5b90-8a8c-5ea8-a4a1-48557bd4cef0",
+        "807fafe9-414d-5995-b03f-01ddda6044c5"
+      ],
+      "relevant_point_ids": [
+        "f0de5b90-8a8c-5ea8-a4a1-48557bd4cef0",
+        "807fafe9-414d-5995-b03f-01ddda6044c5"
+      ]
+    },
+    {
+      "id": "fresh-v3-006",
+      "nct_id": "NCT05470842",
+      "query": "For how long are participants asked to wear the Dexcom G6 sensor in NCT05470842?",
+      "reference_answer": "Up to 10 days.",
+      "reference_evidence": [
+        {
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT05470842/Prot_SAP_000.pdf",
+          "physical_page": 17,
+          "quote": "wear for up to 10 days"
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "65b0863b-0f40-54aa-b5d1-704beb5e098a",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "73a027e483e3867f180a18f00851a70fcfc50542c968fc55155f1a2c9c318355",
+          "grade": 2,
+          "rationale": "Sensor removal after ten days directly supports wear duration.",
+          "reviewed_physical_page": 19
+        },
+        {
+          "point_id": "8c491b45-b5b6-5ef6-b688-c40967734676",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "ba96637d01788ac1cc929b094e76b661d21ae1ecdd04c65e7dfcb37ab2fa72c9",
+          "grade": 1,
+          "rationale": "Study device lifespan is ten days; supports duration indirectly rather than stating instructed wear time.",
+          "reviewed_physical_page": 15
+        },
+        {
+          "point_id": "3fff62e4-2b16-5edf-bcde-13384383538e",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "b4d42c73c01eb6f2e0378944eb4177ea54a557cd1ea5d0cd0944c93458c4ccf6",
+          "grade": 2,
+          "rationale": "Flow diagram explicitly says sensor worn up to ten days.",
+          "reviewed_physical_page": 7
+        },
+        {
+          "point_id": "2ec3ad71-6601-5d9f-a795-4b667033339d",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "449feb1d2fb4a10625375a4357d1677380bd179210f08c47295992e5edec79ff",
+          "grade": 1,
+          "rationale": "Describes actual ten-day period of device use, useful support for duration.",
+          "reviewed_physical_page": 21
+        },
+        {
+          "point_id": "7b466c81-5646-5228-b4eb-987897c69b1e",
+          "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+          "content_sha256": "6a20b2cc79b05d925aaff25352d5c7de91195084cb5609e5d4e32849a5c17430",
+          "grade": 2,
+          "rationale": "Explicit instruction to wear Dexcom G6 up to ten days.",
+          "reviewed_physical_page": 17
+        }
+      ],
+      "judged_point_ids": [
+        "65b0863b-0f40-54aa-b5d1-704beb5e098a",
+        "8c491b45-b5b6-5ef6-b688-c40967734676",
+        "3fff62e4-2b16-5edf-bcde-13384383538e",
+        "2ec3ad71-6601-5d9f-a795-4b667033339d",
+        "7b466c81-5646-5228-b4eb-987897c69b1e"
+      ],
+      "relevant_point_ids": [
+        "65b0863b-0f40-54aa-b5d1-704beb5e098a",
+        "8c491b45-b5b6-5ef6-b688-c40967734676",
+        "3fff62e4-2b16-5edf-bcde-13384383538e",
+        "2ec3ad71-6601-5d9f-a795-4b667033339d",
+        "7b466c81-5646-5228-b4eb-987897c69b1e"
+      ]
+    },
+    {
+      "id": "fresh-v3-007",
+      "nct_id": "NCT04672655",
+      "query": "What screening age range is allowed in NCT04672655?",
+      "reference_answer": "18 through 50 years.",
+      "reference_evidence": [
+        {
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT04672655/Prot_SAP_002.pdf",
+          "physical_page": 9,
+          "quote": "Age between 18 and 50 years at time of screening"
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "728382ba-f789-50aa-a181-6ea35f44fa77",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "44f0c5d0f17096e8bb0ce2ec8b2c40e2e9195315ee7b5f692f4dd7ab90e7cfc3",
+          "grade": 0,
+          "rationale": "Background survey demographics, not screening age range.",
+          "reviewed_physical_page": 4
+        },
+        {
+          "point_id": "aa639535-2017-5093-a7ea-1878bf2a332a",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "cbfed72df8e6ed53ac9dcca6ea96bbf0318a6e4811aef820f8a045fdcf12d899",
+          "grade": 2,
+          "rationale": "Formal screening age 18\u201350.",
+          "reviewed_physical_page": 9
+        },
+        {
+          "point_id": "dd338633-4ccd-5162-83d1-c6ab1ef16a37",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "193dc7556d981ed92ed2a6c42020459aac2ec448900dad9e879aa8b312b12a7e",
+          "grade": 0,
+          "rationale": "Power and duration, no screening age range.",
+          "reviewed_physical_page": 10
+        },
+        {
+          "point_id": "7eec3c9d-dab2-523e-bc81-92b44e078931",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "7845e3f6d024aa2e8abbd838fb9c1b645eded12e3e530db8cbe66a68af633bab",
+          "grade": 2,
+          "rationale": "Explicit eligible adults aged 18\u201350.",
+          "reviewed_physical_page": 6
+        },
+        {
+          "point_id": "1e573114-34bf-5d17-b1a1-149d86eb7718",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "568c91040f59e9ae0731d15ee75c34f5b1832b5b54b7c5ae4dfc3e49ddd4ddcd",
+          "grade": 0,
+          "rationale": "Sample-size assumptions, no screening age range.",
+          "reviewed_physical_page": 10
+        }
+      ],
+      "judged_point_ids": [
+        "728382ba-f789-50aa-a181-6ea35f44fa77",
+        "aa639535-2017-5093-a7ea-1878bf2a332a",
+        "dd338633-4ccd-5162-83d1-c6ab1ef16a37",
+        "7eec3c9d-dab2-523e-bc81-92b44e078931",
+        "1e573114-34bf-5d17-b1a1-149d86eb7718"
+      ],
+      "relevant_point_ids": [
+        "aa639535-2017-5093-a7ea-1878bf2a332a",
+        "7eec3c9d-dab2-523e-bc81-92b44e078931"
+      ]
+    },
+    {
+      "id": "fresh-v3-008",
+      "nct_id": "NCT04672655",
+      "query": "What are the glycemic and psychosocial primary endpoints in NCT04672655?",
+      "reference_answer": "A1c and diabetes distress, respectively.",
+      "reference_evidence": [
+        {
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT04672655/Prot_SAP_002.pdf",
+          "physical_page": 3,
+          "quote": "A1c is the identified primary endpoint."
+        },
+        {
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT04672655/Prot_SAP_002.pdf",
+          "physical_page": 3,
+          "quote": "diabetes distress as the primary endpoint."
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "7eec3c9d-dab2-523e-bc81-92b44e078931",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "7845e3f6d024aa2e8abbd838fb9c1b645eded12e3e530db8cbe66a68af633bab",
+          "grade": 0,
+          "rationale": "Follow-up and baseline assessments, no primary endpoint identification.",
+          "reviewed_physical_page": 6
+        },
+        {
+          "point_id": "fb6b5072-2c00-55b6-8dcd-9e2f0180121a",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "98dbdc43385a8e60c062bcffe1736117d5816c24458fca4b587bf0e79548b28e",
+          "grade": 0,
+          "rationale": "Background and follow-up, no identification of both primary endpoints.",
+          "reviewed_physical_page": 3
+        },
+        {
+          "point_id": "8e12f7a1-d86d-5a3b-94c3-2aac8cacc679",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "56cdf7b0f131a6ee55bfb81ad73c6ba1229cdaa0f24a7a94482ac30e94607775",
+          "grade": 0,
+          "rationale": "Assessment schedule does not identify glycemic/psychosocial primary endpoints.",
+          "reviewed_physical_page": 8
+        },
+        {
+          "point_id": "759b2280-da6c-5e2a-a37f-d0a84a77a683",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "9faa25fc8cc3a99c06d1c447339253dbf273e7f1436750ea58126c8d57f42fd4",
+          "grade": 2,
+          "rationale": "Explicit A1c and diabetes distress primary endpoints.",
+          "reviewed_physical_page": 6
+        },
+        {
+          "point_id": "9c09e242-b732-5e58-81bd-42610b38226e",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "40b4f6cb99cd2b05512beef4b1d98feb83f07eee06e2c728af4a52bccd0f6296",
+          "grade": 2,
+          "rationale": "Explicit glycemic A1c and psychosocial diabetes distress primary endpoints.",
+          "reviewed_physical_page": 3
+        }
+      ],
+      "judged_point_ids": [
+        "7eec3c9d-dab2-523e-bc81-92b44e078931",
+        "fb6b5072-2c00-55b6-8dcd-9e2f0180121a",
+        "8e12f7a1-d86d-5a3b-94c3-2aac8cacc679",
+        "759b2280-da6c-5e2a-a37f-d0a84a77a683",
+        "9c09e242-b732-5e58-81bd-42610b38226e"
+      ],
+      "relevant_point_ids": [
+        "759b2280-da6c-5e2a-a37f-d0a84a77a683",
+        "9c09e242-b732-5e58-81bd-42610b38226e"
+      ]
+    },
+    {
+      "id": "fresh-v3-009",
+      "nct_id": "NCT04672655",
+      "query": "After the initial three-month comparison, at which later months are outcomes followed in NCT04672655?",
+      "reference_answer": "6 and 12 months.",
+      "reference_evidence": [
+        {
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT04672655/Prot_SAP_002.pdf",
+          "physical_page": 3,
+          "quote": "outcomes at 6 and 12 months."
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "759b2280-da6c-5e2a-a37f-d0a84a77a683",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "9faa25fc8cc3a99c06d1c447339253dbf273e7f1436750ea58126c8d57f42fd4",
+          "grade": 0,
+          "rationale": "Later follow-up sentence is truncated before its timepoints.",
+          "reviewed_physical_page": 6
+        },
+        {
+          "point_id": "fb6b5072-2c00-55b6-8dcd-9e2f0180121a",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "98dbdc43385a8e60c062bcffe1736117d5816c24458fca4b587bf0e79548b28e",
+          "grade": 2,
+          "rationale": "Explicit later follow-up at six and twelve months.",
+          "reviewed_physical_page": 3
+        },
+        {
+          "point_id": "9c09e242-b732-5e58-81bd-42610b38226e",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "40b4f6cb99cd2b05512beef4b1d98feb83f07eee06e2c728af4a52bccd0f6296",
+          "grade": 1,
+          "rationale": "Follow-up sentence includes six months but truncates twelve months.",
+          "reviewed_physical_page": 3
+        },
+        {
+          "point_id": "48e840da-d98c-501d-baec-482e06ad8897",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "79ee2c12d1d4522b83864e3f2e5889f5e06b4639527f797758603179cf5ca012",
+          "grade": 2,
+          "rationale": "Analysis of outcomes at baseline, three, six and twelve months directly supports later six/twelve follow-up.",
+          "reviewed_physical_page": 9
+        },
+        {
+          "point_id": "7eec3c9d-dab2-523e-bc81-92b44e078931",
+          "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+          "content_sha256": "7845e3f6d024aa2e8abbd838fb9c1b645eded12e3e530db8cbe66a68af633bab",
+          "grade": 2,
+          "rationale": "Explicit later six/twelve-month follow-up.",
+          "reviewed_physical_page": 6
+        }
+      ],
+      "judged_point_ids": [
+        "759b2280-da6c-5e2a-a37f-d0a84a77a683",
+        "fb6b5072-2c00-55b6-8dcd-9e2f0180121a",
+        "9c09e242-b732-5e58-81bd-42610b38226e",
+        "48e840da-d98c-501d-baec-482e06ad8897",
+        "7eec3c9d-dab2-523e-bc81-92b44e078931"
+      ],
+      "relevant_point_ids": [
+        "fb6b5072-2c00-55b6-8dcd-9e2f0180121a",
+        "9c09e242-b732-5e58-81bd-42610b38226e",
+        "48e840da-d98c-501d-baec-482e06ad8897",
+        "7eec3c9d-dab2-523e-bc81-92b44e078931"
+      ]
+    },
+    {
+      "id": "fresh-v3-010",
+      "nct_id": "NCT03455985",
+      "query": "What participant age range is specified in Table 6 inclusion criteria for NCT03455985?",
+      "reference_answer": "25 through 75 years.",
+      "reference_evidence": [
+        {
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT03455985/Prot_SAP_000.pdf",
+          "physical_page": 8,
+          "quote": "Ages 25-75 years"
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "58e0c68c-4390-5ebe-80ed-f8553ad48f36",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "6531d0ee31eeeeeca981267d80ba52801e219b3dec0f3e7eb6776a43369b952e",
+          "grade": 2,
+          "rationale": "Formal Table 6 age range 25\u201375.",
+          "reviewed_physical_page": 8
+        },
+        {
+          "point_id": "ea329682-6951-56ff-b916-7fb8c60852ea",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "9d7c3f5f89c981c58ab9c4096fde431b85e998dfe5e5ae393996769a80fea512",
+          "grade": 0,
+          "rationale": "Exclusions without numeric age range.",
+          "reviewed_physical_page": 19
+        },
+        {
+          "point_id": "aecde4ff-ba79-5df0-a698-2c1a4dd45c31",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "3563c5c29d09f774fe57fd4bcd582ee8785c73b39b6342d67225bf1b0a97116c",
+          "grade": 0,
+          "rationale": "Background regression table, no inclusion age.",
+          "reviewed_physical_page": 6
+        },
+        {
+          "point_id": "ded9ce59-665a-5f36-b7d2-60c6a8606bed",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "de81dfcbf9fa38fb38b2304076f33dc6ae903eaa096e61da30d0d04a1b3bdc0a",
+          "grade": 0,
+          "rationale": "Population and HbA1c criteria but no ages.",
+          "reviewed_physical_page": 8
+        },
+        {
+          "point_id": "649220d0-22c1-5e91-b504-06809b8bf0a5",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "f7eea8c1b92d3a5c254ebee980a04172373bbfd3b2de48ac556595fdc7ba0a2d",
+          "grade": 2,
+          "rationale": "Explicit enrolled age range 25\u201375.",
+          "reviewed_physical_page": 19
+        }
+      ],
+      "judged_point_ids": [
+        "58e0c68c-4390-5ebe-80ed-f8553ad48f36",
+        "ea329682-6951-56ff-b916-7fb8c60852ea",
+        "aecde4ff-ba79-5df0-a698-2c1a4dd45c31",
+        "ded9ce59-665a-5f36-b7d2-60c6a8606bed",
+        "649220d0-22c1-5e91-b504-06809b8bf0a5"
+      ],
+      "relevant_point_ids": [
+        "58e0c68c-4390-5ebe-80ed-f8553ad48f36",
+        "649220d0-22c1-5e91-b504-06809b8bf0a5"
+      ]
+    },
+    {
+      "id": "fresh-v3-011",
+      "nct_id": "NCT03455985",
+      "query": "What HbA1c threshold is required in the inclusion criteria of NCT03455985?",
+      "reference_answer": "HbA1c greater than 8.5%.",
+      "reference_evidence": [
+        {
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT03455985/Prot_SAP_000.pdf",
+          "physical_page": 8,
+          "quote": "HbA1c >8.5%"
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "58e0c68c-4390-5ebe-80ed-f8553ad48f36",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "6531d0ee31eeeeeca981267d80ba52801e219b3dec0f3e7eb6776a43369b952e",
+          "grade": 2,
+          "rationale": "Explicit HbA1c >8.5% inclusion threshold.",
+          "reviewed_physical_page": 8
+        },
+        {
+          "point_id": "817a6326-0370-5661-9fac-f13affdf45ed",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "e1205e1bd6ee02471420e562bb90b964a117dfe1a1fcddcea4abaa78126b5f27",
+          "grade": 0,
+          "rationale": "Analysis covariates, no inclusion threshold.",
+          "reviewed_physical_page": 13
+        },
+        {
+          "point_id": "ded9ce59-665a-5f36-b7d2-60c6a8606bed",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "de81dfcbf9fa38fb38b2304076f33dc6ae903eaa096e61da30d0d04a1b3bdc0a",
+          "grade": 2,
+          "rationale": "Explicit HbA1c >8.5% study population criterion.",
+          "reviewed_physical_page": 8
+        },
+        {
+          "point_id": "ea329682-6951-56ff-b916-7fb8c60852ea",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "9d7c3f5f89c981c58ab9c4096fde431b85e998dfe5e5ae393996769a80fea512",
+          "grade": 0,
+          "rationale": "Exclusions without HbA1c inclusion threshold.",
+          "reviewed_physical_page": 19
+        },
+        {
+          "point_id": "3fb01bb2-b970-5411-971a-e1726081afde",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "d8f20735b0fb07101902d0e9d9ef3d959cc6497eb37e030a3d08b21951010244",
+          "grade": 0,
+          "rationale": "Historical sample results, no study HbA1c inclusion threshold.",
+          "reviewed_physical_page": 5
+        }
+      ],
+      "judged_point_ids": [
+        "58e0c68c-4390-5ebe-80ed-f8553ad48f36",
+        "817a6326-0370-5661-9fac-f13affdf45ed",
+        "ded9ce59-665a-5f36-b7d2-60c6a8606bed",
+        "ea329682-6951-56ff-b916-7fb8c60852ea",
+        "3fb01bb2-b970-5411-971a-e1726081afde"
+      ],
+      "relevant_point_ids": [
+        "58e0c68c-4390-5ebe-80ed-f8553ad48f36",
+        "ded9ce59-665a-5f36-b7d2-60c6a8606bed"
+      ]
+    },
+    {
+      "id": "fresh-v3-012",
+      "nct_id": "NCT03455985",
+      "query": "What primary glycemic endpoint and assessment time are specified in NCT03455985?",
+      "reference_answer": "Change in HbA1c from baseline to 24 weeks (\u00b12 weeks) after discharge.",
+      "reference_evidence": [
+        {
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT03455985/Prot_SAP_000.pdf",
+          "physical_page": 13,
+          "quote": "change in HbA1c from baseline to 24 weeks (+/-2 weeks) post-discharge"
+        }
+      ],
+      "split": "fresh-heldout",
+      "expected_answerable": true,
+      "judgments": [
+        {
+          "point_id": "3ad53cde-09b6-5d7f-830a-5e7b9feb9933",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "017585b2c0caba7cb06397a0609881242aacf989236ab8748f7cd24cf6b3b04a",
+          "grade": 0,
+          "rationale": "Measurement schedule does not identify the primary change endpoint.",
+          "reviewed_physical_page": 10
+        },
+        {
+          "point_id": "9cbccdd4-148f-5665-857f-629308eedf8f",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "9e77e5bd4bdea0440082adb8da68927224257f667a620aec599bce9439c5cef0",
+          "grade": 0,
+          "rationale": "Follow-up measurement schedule does not identify primary endpoint.",
+          "reviewed_physical_page": 11
+        },
+        {
+          "point_id": "1cc6ef81-0654-5fc1-9f06-3ea81a139c5e",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "e6a6b31e9f27dab70495146216b41872c88f86db27f8172f9f8725394bdc8b5f",
+          "grade": 2,
+          "rationale": "Explicit primary HbA1c change from baseline to 24\u00b12 weeks post-discharge.",
+          "reviewed_physical_page": 13
+        },
+        {
+          "point_id": "00ff0a7d-7628-5ca8-b093-c9ddd0725e87",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "603e9b25e1ff5d102a54cdd50af3f641acd21f205e94c1cc37a10c0667f123c5",
+          "grade": 0,
+          "rationale": "Secondary insulin/adherence outcomes, not primary glycemic endpoint.",
+          "reviewed_physical_page": 2
+        },
+        {
+          "point_id": "dad8386a-9686-50b9-82dd-dea1c601e7fe",
+          "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+          "content_sha256": "673777255f6bcf60d02b0043b2281d7eda3f288c0b0cd264546f2837114c4d52",
+          "grade": 2,
+          "rationale": "Primary aim explicitly tests HbA1c change at twenty-four weeks.",
+          "reviewed_physical_page": 13
+        }
+      ],
+      "judged_point_ids": [
+        "3ad53cde-09b6-5d7f-830a-5e7b9feb9933",
+        "9cbccdd4-148f-5665-857f-629308eedf8f",
+        "1cc6ef81-0654-5fc1-9f06-3ea81a139c5e",
+        "00ff0a7d-7628-5ca8-b093-c9ddd0725e87",
+        "dad8386a-9686-50b9-82dd-dea1c601e7fe"
+      ],
+      "relevant_point_ids": [
+        "1cc6ef81-0654-5fc1-9f06-3ea81a139c5e",
+        "dad8386a-9686-50b9-82dd-dea1c601e7fe"
+      ]
+    }
+  ],
+  "frozen_questions_sha256": "ef5671ee8fde0fbe1aebb27c2136825f33ad7c5bc46ec6eb0a3978125c0a2120"
+}

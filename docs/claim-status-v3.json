@@ -1,0 +1,47 @@
+{
+  "corpus_fingerprint": "af90508e0f81124afbfc1353c9bbadfc5e5ff0030b77f1fc11cae443bc4d12d2",
+  "claims": {
+    "three_agents": {
+      "verified": true,
+      "scope": "Three dependent LangGraph nodes; independent questions run concurrently."
+    },
+    "150_documents_500_pages": {
+      "verified": true,
+      "documents": 150,
+      "pages": 10775
+    },
+    "llamaparse_ingestion": {
+      "verified": true,
+      "scope": "Four historically completed capped cloud parses, 20 pages. Original cache and integration retained; v3 source evidence uses original-PDF local extraction."
+    },
+    "95_percent_retrieval_precision": {
+      "verified": false,
+      "precision_at_5": 0.5666666666666667,
+      "strict_precision_at_5": 0.48333333333333334,
+      "scope": "Twelve fresh trial-scoped questions; AI-reviewed labels."
+    },
+    "top_one_relevance": {
+      "measured": 1,
+      "questions": 12,
+      "scope": "All twelve first passages graded 2; not independent clinical validation or a general 95% precision claim."
+    },
+    "40_percent_latency_reduction": {
+      "verified": true,
+      "measured_percent": 40.676067966395124,
+      "scope": "Same 12 development questions, same original-PDF corpus and local machine; warmed models; result cache disabled. Baseline uses CPU dense20/original query; optimized uses MPS hybrid60/NCT-stripped and cached trial vectors."
+    },
+    "2x_processing": {
+      "verified": true,
+      "measured_speedup": 2.171003648879708,
+      "scope": "Median over three sequential/concurrent comparisons of four real workflows; all four answers passed the verifier in every batch."
+    },
+    "live_monitoring": {
+      "verified": true,
+      "scope": "Real TCP HTTP/WebSocket check plus frontend production build."
+    }
+  },
+  "all_original_numerical_claims_established": false,
+  "historical_warning": "New implementation and measurements do not establish the state at resume submission.",
+  "cloud_upload_budget": 0,
+  "ledger_pages_reserved": 20
+}

@@ -1,0 +1,1466 @@
+{
+  "provenance": {
+    "timestamp_utc": "2026-12-04T16:51:41.245592+00:00",
+    "python": "3.11.16",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "collection": "clinical_protocols_v2",
+    "points": 45925,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "llm_model": "llama3:latest",
+    "llm_endpoint": "http://localhost:11435/v1",
+    "versions": {
+      "langgraph": "1.2.25",
+      "qdrant-client": "1.20.0",
+      "sentence-transformers": "6.3.0"
+    }
+  },
+  "valid_for_resume": true,
+  "queries": [
+    "What eligibility criteria are described for adults with type 2 diabetes?",
+    "What HbA1c outcomes are measured in diabetes trials?",
+    "How are adverse events monitored in diabetes trials?",
+    "Which interventions are compared in diabetes protocols?"
+  ],
+  "rounds": 3,
+  "concurrency": 4,
+  "sequential_seconds": [
+    82.9175264579244,
+    106.08081625006162,
+    98.20903266698588
+  ],
+  "concurrent_seconds": [
+    68.02974887494929,
+    58.62702899996657,
+    38.464597832993604
+  ],
+  "batch_speedup": 1.675149403648646,
+  "targets": {
+    "2x_batch_processing": false
+  },
+  "limitations": [
+    "Same graph, queries, models and primed retrieval cache in both modes.",
+    "Concurrency overlaps independent questions, not dependent steps of a single question.",
+    "Local LLM server capacity can limit or reverse speedup.",
+    "Completed runs include explicit evidence-based abstentions."
+  ],
+  "samples": [
+    {
+      "mode": "sequential",
+      "seconds": 82.9175264579244,
+      "verified_answers": 2,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "e182caa0-c157-4d9a-812a-70c53840f983",
+          "content": "Insufficient verified evidence to answer this question. The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.14287501107901335,
+            "analysis": 14765.608499990776,
+            "verification": 2667.8098749835044
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "113a7c3e-1ce4-46ca-ad69-57530d140e3c",
+          "content": "Based on the provided evidence, the HbA1c outcomes measured in diabetes trials are:\n\n* [1] NCT04233229: HbA1c is mentioned as an outcome measurement, but the specific outcome is not specified.\n* [2] NCT03268005: HbA1c is the primary endpoint, and the trial aims to confirm that administration of faster aspart gives overall glycaemic control non-inferior to NovoRapid and to confirm that faster aspart is capable of demonstrating superior control of postprandial glucose regulation and excursions as well as a greater reduction in HbA1c.\n* [3] NCT06494722: The trial aims to evaluate the effect of T1DES on diabetes outcomes, including changes in HbA1c, diabetes distress, and self-management.\n* [4] NCT03406897: HbA1c is measured every four months to evaluate the participant's diabetes control.\n* [5] NCT05367024: The study protocol does not mention HbA1c as an outcome measurement.\n\nTherefore, the HbA1c outcomes measured in diabetes trials are:\n\n* Primary endpoint: [2] NCT03268005\n* Secondary outcomes: [1] NCT04233229, [3] NCT06494722\n* Tertiary outcome: [4] NCT03406897\n\nInsufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+          "verification": {
+            "supported": true,
+            "reason": "The draft accurately reflects the HbA1c outcomes measured in the provided evidence. The primary endpoint is confirmed in [2] NCT03268005, and secondary outcomes are mentioned in [1] NCT04233229 and [3] NCT06494722. Tertiary outcome is mentioned in [4] NCT03406897. Insufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.2312499564141035,
+            "analysis": 15464.819207903929,
+            "verification": 6150.512667023577
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "1d66ae3e-003d-4572-a67e-1cbae8432b28",
+          "content": "Based on the provided evidence, here is how adverse events are monitored in diabetes trials:\n\n* In [1] NCT03760640, adverse events are monitored by investigators who are responsible for alerting the sponsor of any unusual event, even if it is considered an unanticipated benefit to the patient. The investigator must document their review of each laboratory safety report and follow up on serious or medically important adverse events that are related to the investigational product, medical device, or study procedures.\n* In [2] NCT04672655, adverse events are monitored by the principal investigator who notifies all participating investigators of any serious and unexpected adverse device event within 10 days of becoming aware of the event. The PI is also responsible for informing their IRB of serious study-related adverse events and abiding by any other reporting requirements specific to their IRB.\n* In [3] NCT02299050, adverse events are monitored by the study coordinator who reviews diaries with subjects at every visit and conducts AE monitoring at all study visits and titration contacts.\n* In [4] NCT03165110, adverse events are monitored by completing the Adverse Event Form, which documents the nature of each event, date of onset, outcome, course, maximum intensity, and action taken with respect to treatment. Investigators follow up on the status of subjects experiencing an ongoing adverse event until the event has been resolved or the condition has stabilized.\n* In [5] NCT04008836, adverse events are monitored by classifying them as either serious or non-serious. Serious adverse events are those that lead to death, a serious deterioration in health, or a life-threatening illness. Non-serious adverse events are those that do not meet the criteria for serious adverse events.\n\nOverall, the evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+          "verification": {
+            "supported": true,
+            "reason": "The evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.6897919811308384,
+            "analysis": 21172.26408305578,
+            "verification": 3168.1880420073867
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "390a2721-c647-416f-94d9-11f401a96ac3",
+          "content": "Insufficient verified evidence to answer this question. The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. The other protocols provide specific information about the interventions being compared.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. The other protocols provide specific information about the interventions being compared.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.6576249143108726,
+            "analysis": 13966.370124951936,
+            "verification": 5539.132166071795
+          }
+        }
+      ]
+    },
+    {
+      "mode": "concurrent",
+      "seconds": 68.02974887494929,
+      "verified_answers": 2,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "84df852a-0330-45a3-8f67-20f450904efc",
+          "content": "Insufficient verified evidence to answer this question. The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.9712079772725701,
+            "analysis": 47551.3728329679,
+            "verification": 13299.673125031404
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "4d36e733-bf28-4e65-b945-41029ef9d7ee",
+          "content": "Based on the provided evidence, the HbA1c outcomes measured in diabetes trials are:\n\n* [1] NCT04233229: HbA1c is mentioned as an outcome measurement, but the specific outcome is not specified.\n* [2] NCT03268005: HbA1c is the primary endpoint, and the trial aims to confirm that administration of faster aspart gives overall glycaemic control non-inferior to NovoRapid and to confirm that faster aspart is capable of demonstrating superior control of postprandial glucose regulation and excursions as well as a greater reduction in HbA1c.\n* [3] NCT06494722: The trial aims to evaluate the effect of T1DES on diabetes outcomes, including changes in HbA1c, diabetes distress, and self-management.\n* [4] NCT03406897: HbA1c is measured every four months to evaluate the participant's diabetes control.\n* [5] NCT05367024: The study protocol does not mention HbA1c as an outcome measurement.\n\nTherefore, the HbA1c outcomes measured in diabetes trials are:\n\n* Primary endpoint: [2] NCT03268005\n* Secondary outcomes: [1] NCT04233229, [3] NCT06494722\n* Tertiary outcome: [4] NCT03406897\n\nInsufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+          "verification": {
+            "supported": true,
+            "reason": "The draft accurately reflects the HbA1c outcomes measured in the provided evidence. The primary endpoint is confirmed in [2] NCT03268005, and secondary outcomes are mentioned in [1] NCT04233229 and [3] NCT06494722. Tertiary outcome is mentioned in [4] NCT03406897. Insufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.9517919970676303,
+            "analysis": 48695.96470799297,
+            "verification": 19327.361917006783
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "93a360ac-911d-4ecf-8396-c79b1755cc34",
+          "content": "Based on the provided evidence, here is how adverse events are monitored in diabetes trials:\n\n* In [1] NCT03760640, adverse events are monitored by investigators who are responsible for alerting the sponsor of any unusual event, even if it is considered an unanticipated benefit to the patient. The investigator must document their review of each laboratory safety report and follow up on serious or medically important adverse events that are related to the investigational product, medical device, or study procedures.\n* In [2] NCT04672655, adverse events are monitored by the principal investigator who notifies all participating investigators of any serious and unexpected adverse device event within 10 days of becoming aware of the event. The PI is also responsible for informing their IRB of serious study-related adverse events and abiding by any other reporting requirements specific to their IRB.\n* In [3] NCT02299050, adverse events are monitored by the study coordinator who reviews diaries with subjects at every visit and conducts AE monitoring at all study visits and titration contacts.\n* In [4] NCT03165110, adverse events are monitored by completing the Adverse Event Form, which documents the nature of each event, date of onset, outcome, course, maximum intensity, and action taken with respect to treatment. Investigators follow up on the status of subjects experiencing an ongoing adverse event until the event has been resolved or the condition has stabilized.\n* In [5] NCT04008836, adverse events are monitored by classifying them as either serious or non-serious. Serious adverse events are those that lead to death, a serious deterioration in health, or a life-threatening illness. Non-serious adverse events are those that do not meet the criteria for serious adverse events.\n\nOverall, the evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+          "verification": {
+            "supported": true,
+            "reason": "The evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.37462497130036354,
+            "analysis": 62471.12337499857,
+            "verification": 5482.450582901947
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "864df81d-9a73-40f2-9388-5a635b42e276",
+          "content": "Insufficient verified evidence to answer this question. The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. Additionally, [5] NCT03004664 does not provide information on the specific interventions being compared, only mentioning program options for Latinos with diabetes.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. Additionally, [5] NCT03004664 does not provide information on the specific interventions being compared, only mentioning program options for Latinos with diabetes.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.36270800046622753,
+            "analysis": 29872.193042072468,
+            "verification": 12615.681542083621
+          }
+        }
+      ]
+    },
+    {
+      "mode": "concurrent",
+      "seconds": 58.62702899996657,
+      "verified_answers": 2,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "3cadaeb7-4b11-4c67-a626-e3fc737e4e14",
+          "content": "Insufficient verified evidence to answer this question. The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.43416593689471483,
+            "analysis": 44487.36700008158,
+            "verification": 7263.298875070177
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "39234f8f-7e65-4a10-8664-17b84ce03de4",
+          "content": "Based on the provided evidence, the HbA1c outcomes measured in diabetes trials are:\n\n* [1] NCT04233229: HbA1c is mentioned as an outcome measurement, but the specific outcome is not specified.\n* [2] NCT03268005: HbA1c is the primary endpoint, and the trial aims to confirm that administration of faster aspart gives overall glycaemic control non-inferior to NovoRapid and to confirm that faster aspart is capable of demonstrating superior control of postprandial glucose regulation and excursions as well as a greater reduction in HbA1c.\n* [3] NCT06494722: The trial aims to evaluate the effect of T1DES on diabetes outcomes, including changes in HbA1c, diabetes distress, and self-management.\n* [4] NCT03406897: HbA1c is measured every four months to evaluate the participant's diabetes control.\n* [5] NCT05367024: The study protocol does not mention HbA1c as an outcome measurement.\n\nTherefore, the HbA1c outcomes measured in diabetes trials are:\n\n* Primary endpoint: [2] NCT03268005\n* Secondary outcomes: [1] NCT04233229, [3] NCT06494722\n* Tertiary outcome: [4] NCT03406897\n\nInsufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+          "verification": {
+            "supported": true,
+            "reason": "The draft accurately reflects the HbA1c outcomes measured in the provided evidence. The primary endpoint is confirmed in [2] NCT03268005, and secondary outcomes are mentioned in [1] NCT04233229 and [3] NCT06494722. Tertiary outcome is mentioned in [4] NCT03406897. Insufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.4213339416310191,
+            "analysis": 44975.96183407586,
+            "verification": 13647.59112498723
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "2ed2df8e-54a2-4760-a968-95a980dd3dfb",
+          "content": "Based on the provided evidence, here is how adverse events are monitored in diabetes trials:\n\n* In [1] NCT03760640, adverse events are monitored by investigators who are responsible for alerting the sponsor of any unusual event, even if it is considered an unanticipated benefit to the patient. The investigator must document their review of each laboratory safety report and follow up on serious or medically important adverse events that are related to the investigational product, medical device, or study procedures.\n* In [2] NCT04672655, adverse events are monitored by the principal investigator who notifies all participating investigators of any serious and unexpected adverse device event within 10 days of becoming aware of the event. The PI is also responsible for informing their IRB of serious study-related adverse events and abiding by any other reporting requirements specific to their IRB.\n* In [3] NCT02299050, adverse events are monitored by the study coordinator who reviews diaries with subjects at every visit and conducts AE monitoring at all study visits and titration contacts.\n* In [4] NCT03165110, adverse events are monitored by completing the Adverse Event Form, which documents the nature of each event, date of onset, outcome, course, maximum intensity, and action taken with respect to treatment. Investigators follow up on the status of subjects experiencing an ongoing adverse event until the event has been resolved or the condition has stabilized.\n* In [5] NCT04008836, adverse events are monitored by classifying them as either serious or non-serious. Serious adverse events are those that lead to death, a serious deterioration in health, or a life-threatening illness. Non-serious adverse events are those that do not meet the criteria for serious adverse events.\n\nOverall, the evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+          "verification": {
+            "supported": true,
+            "reason": "The evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.4145839484408498,
+            "analysis": 53136.70495792758,
+            "verification": 5423.2281249715015
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "303eb629-b08a-4097-a98b-48b1761f48ac",
+          "content": "Insufficient verified evidence to answer this question. The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. Additionally, [5] NCT03004664 does not provide information on the specific interventions being compared, only mentioning program options for Latinos with diabetes.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. Additionally, [5] NCT03004664 does not provide information on the specific interventions being compared, only mentioning program options for Latinos with diabetes.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.41033304296433926,
+            "analysis": 27511.475207982585,
+            "verification": 10408.239250071347
+          }
+        }
+      ]
+    },
+    {
+      "mode": "sequential",
+      "seconds": 106.08081625006162,
+      "verified_answers": 2,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "f9862f7b-4a44-4c05-bfd9-ddf561cad176",
+          "content": "Insufficient verified evidence to answer this question. The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.16854202840477228,
+            "analysis": 22166.244124993682,
+            "verification": 4157.291707932018
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "92568c26-c372-44db-967a-4b2a716629ae",
+          "content": "Based on the provided evidence, the HbA1c outcomes measured in diabetes trials are:\n\n* [1] NCT04233229: HbA1c is mentioned as an outcome measurement, but the specific outcome is not specified.\n* [2] NCT03268005: HbA1c is the primary endpoint, and the trial aims to confirm that administration of faster aspart gives overall glycaemic control non-inferior to NovoRapid and to confirm that faster aspart is capable of demonstrating superior control of postprandial glucose regulation and excursions as well as a greater reduction in HbA1c.\n* [3] NCT06494722: The trial aims to evaluate the effect of T1DES on diabetes outcomes, including changes in HbA1c, diabetes distress, and self-management.\n* [4] NCT03406897: HbA1c is measured every four months to evaluate the participant's diabetes control.\n* [5] NCT05367024: The study protocol does not mention HbA1c as an outcome measurement.\n\nTherefore, the HbA1c outcomes measured in diabetes trials are:\n\n* Primary endpoint: [2] NCT03268005\n* Secondary outcomes: [1] NCT04233229, [3] NCT06494722\n* Tertiary outcome: [4] NCT03406897\n\nInsufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+          "verification": {
+            "supported": true,
+            "reason": "The draft accurately reflects the HbA1c outcomes measured in the provided evidence. The primary endpoint is confirmed in [2] NCT03268005, and secondary outcomes are mentioned in [1] NCT04233229 and [3] NCT06494722. Tertiary outcome is mentioned in [4] NCT03406897. Insufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.6640419596806169,
+            "analysis": 21640.43412497267,
+            "verification": 7488.128082943149
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "4ec0cfb6-6cf6-4f3f-a6a2-6fb88996c4b6",
+          "content": "Based on the provided evidence, here is how adverse events are monitored in diabetes trials:\n\n* In [1] NCT03760640, adverse events are monitored by investigators who are responsible for alerting the sponsor of any unusual event, even if it is considered an unanticipated benefit to the patient. The investigator must document their review of each laboratory safety report and follow up on serious or medically important adverse events that are related to the investigational product, medical device, or study procedures.\n* In [2] NCT04672655, adverse events are monitored by the principal investigator who notifies all participating investigators of any serious and unexpected adverse device event within 10 days of becoming aware of the event. The PI is also responsible for informing their IRB of serious study-related adverse events and abiding by any other reporting requirements specific to their IRB.\n* In [3] NCT02299050, adverse events are monitored by the study coordinator who reviews diaries with subjects at every visit and conducts AE monitoring at all study visits and titration contacts.\n* In [4] NCT03165110, adverse events are monitored by completing the Adverse Event Form, which documents the nature of each event, date of onset, outcome, course, maximum intensity, and action taken with respect to treatment. Investigators follow up on the status of subjects experiencing an ongoing adverse event until the event has been resolved or the condition has stabilized.\n* In [5] NCT04008836, adverse events are monitored by classifying them as either serious or non-serious. Serious adverse events are those that lead to death, a serious deterioration in health, or a life-threatening illness. Non-serious adverse events are those that do not meet the criteria for serious adverse events.\n\nOverall, the evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+          "verification": {
+            "supported": true,
+            "reason": "The evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.9110829560086131,
+            "analysis": 25977.686290978454,
+            "verification": 3146.16595802363
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "c3e3c158-7d3b-4264-bd60-ffe6ef6b8b70",
+          "content": "Insufficient verified evidence to answer this question. The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. The other protocols provide specific information about the interventions being compared.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. The other protocols provide specific information about the interventions being compared.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 2617.6802499685436,
+            "analysis": 13881.69687509071,
+            "verification": 4970.791416009888
+          }
+        }
+      ]
+    },
+    {
+      "mode": "sequential",
+      "seconds": 98.20903266698588,
+      "verified_answers": 2,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "068eb6a8-e695-4d38-897f-1dc675486408",
+          "content": "Insufficient verified evidence to answer this question. The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 1189.256291021593,
+            "analysis": 21070.088499924168,
+            "verification": 4617.574709001929
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "40058b25-0e4f-4595-a748-42ba54a4c241",
+          "content": "Based on the provided evidence, the HbA1c outcomes measured in diabetes trials are:\n\n* [1] NCT04233229: HbA1c is mentioned as an outcome measurement, but the specific outcome is not specified.\n* [2] NCT03268005: HbA1c is the primary endpoint, and the trial aims to confirm that administration of faster aspart gives overall glycaemic control non-inferior to NovoRapid and to confirm that faster aspart is capable of demonstrating superior control of postprandial glucose regulation and excursions as well as a greater reduction in HbA1c.\n* [3] NCT06494722: The trial aims to evaluate the effect of T1DES on diabetes outcomes, including changes in HbA1c, diabetes distress, and self-management.\n* [4] NCT03406897: HbA1c is measured every four months to evaluate the participant's diabetes control.\n* [5] NCT05367024: The study protocol does not mention HbA1c as an outcome measurement.\n\nTherefore, the HbA1c outcomes measured in diabetes trials are:\n\n* Primary endpoint: [2] NCT03268005\n* Secondary outcomes: [1] NCT04233229, [3] NCT06494722\n* Tertiary outcome: [4] NCT03406897\n\nInsufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+          "verification": {
+            "supported": true,
+            "reason": "The draft accurately reflects the HbA1c outcomes measured in the provided evidence. The primary endpoint is confirmed in [2] NCT03268005, and secondary outcomes are mentioned in [1] NCT04233229 and [3] NCT06494722. Tertiary outcome is mentioned in [4] NCT03406897. Insufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 494.2117090104148,
+            "analysis": 20150.401332997717,
+            "verification": 7286.119875032455
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "adc1dbfa-d9f8-414a-b3e9-d9a75874f9b5",
+          "content": "Based on the provided evidence, here is how adverse events are monitored in diabetes trials:\n\n* In [1] NCT03760640, adverse events are monitored by investigators who are responsible for alerting the sponsor of any unusual event, even if it is considered an unanticipated benefit to the patient. The investigator must document their review of each laboratory safety report and follow up on serious or medically important adverse events that are related to the investigational product, medical device, or study procedures.\n* In [2] NCT04672655, adverse events are monitored by the principal investigator who notifies all participating investigators of any serious and unexpected adverse device event within 10 days of becoming aware of the event. The PI is also responsible for informing their IRB of serious study-related adverse events and abiding by any other reporting requirements specific to their IRB.\n* In [3] NCT02299050, adverse events are monitored by the study coordinator who reviews diaries with subjects at every visit and conducts AE monitoring at all study visits and titration contacts.\n* In [4] NCT03165110, adverse events are monitored by completing the Adverse Event Form, which documents the nature of each event, date of onset, outcome, course, maximum intensity, and action taken with respect to treatment. Investigators follow up on the status of subjects experiencing an ongoing adverse event until the event has been resolved or the condition has stabilized.\n* In [5] NCT04008836, adverse events are monitored by classifying them as either serious or non-serious. Serious adverse events are those that lead to death, a serious deterioration in health, or a life-threatening illness. Non-serious adverse events are those that do not meet the criteria for serious adverse events.\n\nOverall, the evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+          "verification": {
+            "supported": true,
+            "reason": "The evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 621.7732499353588,
+            "analysis": 24350.023292005062,
+            "verification": 3290.25854205247
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "8a0b13b2-dfdf-48bc-9e3b-6962068aef33",
+          "content": "Insufficient verified evidence to answer this question. The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. The other protocols provide specific information about the interventions being compared.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. The other protocols provide specific information about the interventions being compared.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 1.6804999904707074,
+            "analysis": 10761.75787509419,
+            "verification": 4326.5107499901205
+          }
+        }
+      ]
+    },
+    {
+      "mode": "concurrent",
+      "seconds": 38.464597832993604,
+      "verified_answers": 2,
+      "results": [
+        {
+          "type": "answer",
+          "request_id": "f2125ea1-f75d-4f7f-a6ef-042d8573e59d",
+          "content": "Insufficient verified evidence to answer this question. The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft eligibility criteria for adults with type 2 diabetes do not match the provided evidence. The evidence suggests that the eligibility criteria are different for each study, and the draft does not accurately represent the criteria described in the evidence.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 9",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+              "title": "NCT07325838",
+              "nct_id": "NCT07325838",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT07325838"
+            },
+            {
+              "citation": 3,
+              "source_id": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+              "title": "NCT02752880",
+              "nct_id": "NCT02752880",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT02752880"
+            },
+            {
+              "citation": 4,
+              "source_id": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+              "title": "NCT05860413",
+              "nct_id": "NCT05860413",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT05860413"
+            },
+            {
+              "citation": 5,
+              "source_id": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+              "title": "NCT02788903",
+              "nct_id": "NCT02788903",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT02788903"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.6154999136924744,
+            "analysis": 27246.036250027828,
+            "verification": 6921.239209012128
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "14faf09f-2dd8-4df5-9c8b-5f64cae29796",
+          "content": "Based on the provided evidence, the HbA1c outcomes measured in diabetes trials are:\n\n* [1] NCT04233229: HbA1c is mentioned as an outcome measurement, but the specific outcome is not specified.\n* [2] NCT03268005: HbA1c is the primary endpoint, and the trial aims to confirm that administration of faster aspart gives overall glycaemic control non-inferior to NovoRapid and to confirm that faster aspart is capable of demonstrating superior control of postprandial glucose regulation and excursions as well as a greater reduction in HbA1c.\n* [3] NCT06494722: The trial aims to evaluate the effect of T1DES on diabetes outcomes, including changes in HbA1c, diabetes distress, and self-management.\n* [4] NCT03406897: HbA1c is measured every four months to evaluate the participant's diabetes control.\n* [5] NCT05367024: The study protocol does not mention HbA1c as an outcome measurement.\n\nTherefore, the HbA1c outcomes measured in diabetes trials are:\n\n* Primary endpoint: [2] NCT03268005\n* Secondary outcomes: [1] NCT04233229, [3] NCT06494722\n* Tertiary outcome: [4] NCT03406897\n\nInsufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+          "verification": {
+            "supported": true,
+            "reason": "The draft accurately reflects the HbA1c outcomes measured in the provided evidence. The primary endpoint is confirmed in [2] NCT03268005, and secondary outcomes are mentioned in [1] NCT04233229 and [3] NCT06494722. Tertiary outcome is mentioned in [4] NCT03406897. Insufficient evidence is available to determine the specific HbA1c outcomes measured in [5] NCT05367024.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+              "title": "NCT04233229",
+              "nct_id": "NCT04233229",
+              "section": "Page 43",
+              "url": "https://clinicaltrials.gov/study/NCT04233229"
+            },
+            {
+              "citation": 2,
+              "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+              "title": "NCT03268005",
+              "nct_id": "NCT03268005",
+              "section": "Page 132",
+              "url": "https://clinicaltrials.gov/study/NCT03268005"
+            },
+            {
+              "citation": 3,
+              "source_id": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+              "title": "NCT06494722",
+              "nct_id": "NCT06494722",
+              "section": "Page 14",
+              "url": "https://clinicaltrials.gov/study/NCT06494722"
+            },
+            {
+              "citation": 4,
+              "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+              "title": "NCT03406897",
+              "nct_id": "NCT03406897",
+              "section": "Page 35",
+              "url": "https://clinicaltrials.gov/study/NCT03406897"
+            },
+            {
+              "citation": 5,
+              "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+              "title": "NCT05367024",
+              "nct_id": "NCT05367024",
+              "section": "Page 8",
+              "url": "https://clinicaltrials.gov/study/NCT05367024"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.5961250280961394,
+            "analysis": 27637.62775005307,
+            "verification": 10821.764375083148
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "d960f398-7b72-4167-8005-e306e83f4a7e",
+          "content": "Based on the provided evidence, here is how adverse events are monitored in diabetes trials:\n\n* In [1] NCT03760640, adverse events are monitored by investigators who are responsible for alerting the sponsor of any unusual event, even if it is considered an unanticipated benefit to the patient. The investigator must document their review of each laboratory safety report and follow up on serious or medically important adverse events that are related to the investigational product, medical device, or study procedures.\n* In [2] NCT04672655, adverse events are monitored by the principal investigator who notifies all participating investigators of any serious and unexpected adverse device event within 10 days of becoming aware of the event. The PI is also responsible for informing their IRB of serious study-related adverse events and abiding by any other reporting requirements specific to their IRB.\n* In [3] NCT02299050, adverse events are monitored by the study coordinator who reviews diaries with subjects at every visit and conducts AE monitoring at all study visits and titration contacts.\n* In [4] NCT03165110, adverse events are monitored by completing the Adverse Event Form, which documents the nature of each event, date of onset, outcome, course, maximum intensity, and action taken with respect to treatment. Investigators follow up on the status of subjects experiencing an ongoing adverse event until the event has been resolved or the condition has stabilized.\n* In [5] NCT04008836, adverse events are monitored by classifying them as either serious or non-serious. Serious adverse events are those that lead to death, a serious deterioration in health, or a life-threatening illness. Non-serious adverse events are those that do not meet the criteria for serious adverse events.\n\nOverall, the evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+          "verification": {
+            "supported": true,
+            "reason": "The evidence suggests that adverse events are monitored through various means, including investigator reporting, online serious adverse event forms, and completion of adverse event forms.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+              "title": "NCT03760640",
+              "nct_id": "NCT03760640",
+              "section": "Page 40",
+              "url": "https://clinicaltrials.gov/study/NCT03760640"
+            },
+            {
+              "citation": 2,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 12",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 3,
+              "source_id": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+              "title": "NCT02299050",
+              "nct_id": "NCT02299050",
+              "section": "Page 29",
+              "url": "https://clinicaltrials.gov/study/NCT02299050"
+            },
+            {
+              "citation": 4,
+              "source_id": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+              "title": "NCT03165110",
+              "nct_id": "NCT03165110",
+              "section": "Page 16",
+              "url": "https://clinicaltrials.gov/study/NCT03165110"
+            },
+            {
+              "citation": 5,
+              "source_id": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+              "title": "NCT04008836",
+              "nct_id": "NCT04008836",
+              "section": "Page 24",
+              "url": "https://clinicaltrials.gov/study/NCT04008836"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.5892089102417231,
+            "analysis": 35143.93583300989,
+            "verification": 3276.692667044699
+          }
+        },
+        {
+          "type": "answer",
+          "request_id": "4d3f71d1-1acf-41a2-af49-fad90f3ec239",
+          "content": "Insufficient verified evidence to answer this question. The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. Additionally, [5] NCT03004664 does not provide information on the specific interventions being compared, only mentioning program options for Latinos with diabetes.",
+          "verification": {
+            "supported": false,
+            "reason": "The draft does not accurately reflect the evidence provided. The interventions compared in the diabetes protocols are not specified in [4] NCT04738591, and the protocol only mentions the feasibility study. Additionally, [5] NCT03004664 does not provide information on the specific interventions being compared, only mentioning program options for Latinos with diabetes.",
+            "response_valid": true
+          },
+          "sources": [
+            {
+              "citation": 1,
+              "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+              "title": "NCT04672655",
+              "nct_id": "NCT04672655",
+              "section": "Page 6",
+              "url": "https://clinicaltrials.gov/study/NCT04672655"
+            },
+            {
+              "citation": 2,
+              "source_id": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+              "title": "NCT03077360",
+              "nct_id": "NCT03077360",
+              "section": "Page 5",
+              "url": "https://clinicaltrials.gov/study/NCT03077360"
+            },
+            {
+              "citation": 3,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 4,
+              "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+              "title": "NCT04738591",
+              "nct_id": "NCT04738591",
+              "section": "Page 2",
+              "url": "https://clinicaltrials.gov/study/NCT04738591"
+            },
+            {
+              "citation": 5,
+              "source_id": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+              "title": "NCT03004664",
+              "nct_id": "NCT03004664",
+              "section": "Page 73",
+              "url": "https://clinicaltrials.gov/study/NCT03004664"
+            }
+          ],
+          "timings_ms": {
+            "retrieval": 0.5844580009579659,
+            "analysis": 17284.89754209295,
+            "verification": 6926.225041970611
+          }
+        }
+      ]
+    }
+  ],
+  "execution_profile": {
+    "llm_endpoint": "http://localhost:11435/v1",
+    "ollama_num_parallel": 4,
+    "context_tokens_per_slot": 4096,
+    "ollama_version": "0.40.16",
+    "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1"
+  }
+}

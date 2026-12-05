@@ -1,0 +1,769 @@
+{
+  "reviews": [
+    {
+      "question_id": "clinical-013",
+      "point_id": "a080d6ad-1a62-5ecf-abcc-e33e98f6aea9",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "364df2ca668bb433e612c32bb6476f49b06531610b13fc7e1e4a67684265a700",
+      "grade": 2,
+      "rationale": "Formal inclusion explicitly requires age greater than or equal to eighteen.",
+      "reviewed_physical_pages": [
+        16,
+        17
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-021",
+      "point_id": "ce502276-cbab-5f16-a8ce-b9b95d0a4ac5",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "83b74653c97fe03c00845ce3f61a94373ee9d4e3999ac573157f54b8f0c3f34b",
+      "grade": 0,
+      "rationale": "Administrative assignment/submission dates; no sample-size change.",
+      "reviewed_physical_pages": [
+        46
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "ef967491-4a3e-5708-a0ef-98327969ed0f",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "e2a035a73bd6ae7547e6ad4003a07994116f261a8f463474623452730bf97d76",
+      "grade": 0,
+      "rationale": "Protocol title; no ABI interval.",
+      "reviewed_physical_pages": [
+        3
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-021",
+      "point_id": "5131e8c2-8c6d-597e-b84d-98ef57081229",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "4024c264f7ad7a3902838ea168407ce9219004b4412b9bc4f68bbbef69a170b0",
+      "grade": 2,
+      "rationale": "Explicit amendment increases sample size from four hundred to seven hundred fifty.",
+      "reviewed_physical_pages": [
+        7
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-021",
+      "point_id": "57a9cf12-9b1c-52a5-9e5c-041b7909b2c1",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "44ed88c7656a61a3cdd2cb1eca8ed59710316051018356319b0531a7bb0d8949",
+      "grade": 0,
+      "rationale": "Administrative event history without sample-size figures.",
+      "reviewed_physical_pages": [
+        46
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-013",
+      "point_id": "8daa11f8-173c-517d-93f2-53147131092e",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "a2e8ebad649ab80312105db76c7f192bc615737d67e2a8b0964cee23abfb2213",
+      "grade": 0,
+      "rationale": "Children excluded without a numeric minimum age.",
+      "reviewed_physical_pages": [
+        33
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-014",
+      "point_id": "922c8c4b-e8ab-5389-ba21-5a99f5484666",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "9034dc58522086c32d7a2d898abfe71e9d48c3ad787974a759ca6e97030c2e85",
+      "grade": 0,
+      "rationale": "Exclusion diagnoses, no neoplasm size limit.",
+      "reviewed_physical_pages": [
+        17
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-007",
+      "point_id": "e7f06a44-0d7e-50f5-9ac7-f2db1b40afb5",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "7a0936cf53b2f06f3a49ca57f99b7e87945d2c3f18b6803f3b6cd8d1b36a75df",
+      "grade": 0,
+      "rationale": "Different donor-site study with three applications, not this protocol.",
+      "reviewed_physical_pages": [
+        18
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-009",
+      "point_id": "a7f5be9f-72e0-5d90-bfc2-9538708d5755",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "ff14830de618127ddf73efa1777b8c9b13ed05d17fdbfffc578ed151ac4a4d50",
+      "grade": 0,
+      "rationale": "AE reporting without whole-study stopping threshold.",
+      "reviewed_physical_pages": [
+        44
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-009",
+      "point_id": "3b005afd-781e-50da-8b39-5798ed2e19a3",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "a50e7b0b963a208eea47e411983f22848aa9cc686691c3e395ebb91326005d1b",
+      "grade": 0,
+      "rationale": "Safety analysis counting, not stopping threshold.",
+      "reviewed_physical_pages": [
+        47
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-013",
+      "point_id": "a0fbaa66-5176-5132-bc83-4bdc1ad6889a",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "288ec4a4bc361d2a9357c3d3ac799bf13af3fa3ae28899ad7cce72a9c21baabc",
+      "grade": 2,
+      "rationale": "Eligibility explicitly requires age at least eighteen.",
+      "reviewed_physical_pages": [
+        4
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-008",
+      "point_id": "34550bd5-2312-557e-92c3-217ca498f135",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "3f79a2acba052962ccafd046bf76c0cf3ed26a4fe15471bff354a3c3568e5d2c",
+      "grade": 2,
+      "rationale": "Explicit primary endpoint is incidence of AEs and SAEs.",
+      "reviewed_physical_pages": [
+        7
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "974bdc86-1c0b-5325-9bc5-4abc160530b8",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "a3e5d45305d513cafa655beb62cc8d207d719c2d5b1560a9c3b0c92024007f45",
+      "grade": 0,
+      "rationale": "Age matching without numeric range.",
+      "reviewed_physical_pages": [
+        4
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "9a438975-8c48-507c-81ae-119ac069b44f",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "724a4d80ad5eea6792c5a4b6b9267a74fac6aee026717244022ff9f386d87355",
+      "grade": 0,
+      "rationale": "Lipid background without HbA1c exclusion.",
+      "reviewed_physical_pages": [
+        2,
+        3
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "985531c1-23e7-53c0-8520-d3977d7d03ba",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "17554e925a10b55774ea634e650245eedd93e1c5462d4e66e97f01545b217790",
+      "grade": 0,
+      "rationale": "Body composition methods without age criteria.",
+      "reviewed_physical_pages": [
+        6
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "c8fc322f-b242-51a7-9d6d-9295eb260f12",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "cd35331c427d5ca2fb7ec3644f2ef741b2ac0bd6187bb84c0a660642e3374e2a",
+      "grade": 0,
+      "rationale": "Radiation dose, no HbA1c exclusion.",
+      "reviewed_physical_pages": [
+        7
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "0902d592-2b99-5798-92ea-789f4a77e25c",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "102a4b4b81fa41c5674a2af8b81c553f6ad71944a1434c6758a52b5497ef23c5",
+      "grade": 0,
+      "rationale": "Control intervention schedule without numeric ages.",
+      "reviewed_physical_pages": [
+        5
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-008",
+      "point_id": "b7043eb5-3077-5feb-af48-32962b5a4deb",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "475e54e866ac7218d4ef4ba65f37cb6b3785dc97d0dcc5207e6d588cd6cb5112",
+      "grade": 0,
+      "rationale": "Study suspension conditions, not incidence-of-AEs/SAEs primary endpoint.",
+      "reviewed_physical_pages": [
+        50
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "254adc08-e0fd-5a74-8308-3681ba5faf32",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "d878761e44752808d1789ff029a99f02a5c072edc21a4d0ce5151a241722ccac",
+      "grade": 0,
+      "rationale": "Title without ABI interval.",
+      "reviewed_physical_pages": [
+        6
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-015",
+      "point_id": "aec16160-56d3-5cf4-9acf-3ff767c23971",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "067420d09ee4a449896619b7f392e781786b6f6948d85fcf8117554f11aaa4bb",
+      "grade": 2,
+      "rationale": "Both overnight dexamethasone tests use cortisol suppression threshold three micrograms/dL.",
+      "reviewed_physical_pages": [
+        20
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "974bdc86-1c0b-5325-9bc5-4abc160530b8",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "a3e5d45305d513cafa655beb62cc8d207d719c2d5b1560a9c3b0c92024007f45",
+      "grade": 2,
+      "rationale": "Explicit twenty-four patients and twelve controls.",
+      "reviewed_physical_pages": [
+        4
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-008",
+      "point_id": "214b7422-3eff-5360-86e0-5afb59a074d6",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "39406992e68f776d7835d8dd8ca1ab720f9af7bc1e24ef1a9833d3effb7d1b73",
+      "grade": 0,
+      "rationale": "Table column headings only; primary endpoint value absent.",
+      "reviewed_physical_pages": [
+        20
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "6f07aaa4-73e7-5e3f-95bd-f14c1b3bbfd9",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "30731862ff3dc3436a3bedc86a8fc88384f4aff97f2d28c5e8ba94777d42caf8",
+      "grade": 0,
+      "rationale": "Rationale/radiation restriction, no HbA1c exclusion.",
+      "reviewed_physical_pages": [
+        8
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-009",
+      "point_id": "51ae561b-eb28-5d83-ac5c-67e70df7c9b4",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "2d30531f4cd52ce47a8fdb279614f82ed7247f4693b96a6e131a9e05a39ded44",
+      "grade": 2,
+      "rationale": "Explicit entire-study stopping rule: at least three subjects with grade 3+ AEs, independent of attribution.",
+      "reviewed_physical_pages": [
+        21,
+        22
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "63dd4144-2955-5832-a3fd-c983bfd78a2c",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "3a25fc3385b13a63fc02d4165dd179b47d0f222bd6a48cf279d7f143fb8bb84e",
+      "grade": 2,
+      "rationale": "Analysis explicitly defines mild/moderate ABI interval 0.4\u20130.9.",
+      "reviewed_physical_pages": [
+        23
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-009",
+      "point_id": "2c971b77-fad0-5a27-8194-9d8ca923f964",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "c41c525e95f7bd447bd692513a322d3b1a37d62192bd5a52e1eecc4d972860fa",
+      "grade": 0,
+      "rationale": "MedDRA reporting, no whole-study stopping threshold.",
+      "reviewed_physical_pages": [
+        47
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-007",
+      "point_id": "c70a28a4-0029-5e7e-9d03-dd6b69729e0a",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "afee6f840f5e56a233e368079e5abf48383f5e05e96bb49300f24faf605e4c02",
+      "grade": 2,
+      "rationale": "Synopsis specifies weekly applications up to twelve.",
+      "reviewed_physical_pages": [
+        7
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-020",
+      "point_id": "992da8f3-32f7-56b3-88ae-88966fe5a8dd",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "dbeeb88bd5168113bec1251505ef47e0bfdb6a0e84685352e1041c5d9ccba4de",
+      "grade": 2,
+      "rationale": "Primary aim explicitly identifies gold-standard angiography.",
+      "reviewed_physical_pages": [
+        21
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "ad4fb18b-b177-5879-a0ee-e5b36520f686",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "7ba419797d95bae80374454d1c824a87678b5f61bd034835f7635b4ea70017da",
+      "grade": 0,
+      "rationale": "Prior disease severity counts without numeric ABI interval.",
+      "reviewed_physical_pages": [
+        7
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-014",
+      "point_id": "fb3adba3-79ee-5a5b-9639-916eedd973d4",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "ec3cc8c86cd5cfaf7fffb6322fce786aea1fda21456adad4ec849b5a319685ec",
+      "grade": 0,
+      "rationale": "Historical malignancy-size cutoffs, not this trial eligibility limit.",
+      "reviewed_physical_pages": [
+        9,
+        10
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-015",
+      "point_id": "d9174636-81fd-53d2-93ce-0d6e7bcf0029",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "4d6ef115694dda9de36b6c8102469f6e24f8ba0420133429a4bb352929bd3673",
+      "grade": 0,
+      "rationale": "Background guideline cutoffs differ from this trial overnight threshold.",
+      "reviewed_physical_pages": [
+        12
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-013",
+      "point_id": "ab691dab-ad9c-5b98-8eab-e3599c20314b",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "706d67e4c82af656e1a71f1c041be44a03efdcd51fabe9563398343dbf23dc3e",
+      "grade": 0,
+      "rationale": "Accrual size and duration without minimum age.",
+      "reviewed_physical_pages": [
+        33
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-009",
+      "point_id": "3a4f2039-8441-5b4e-a59a-1dce953c6ce6",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "65a8b940b28d38bd5697de943e090f77ad2a4479b798076494ef0a0330255af5",
+      "grade": 2,
+      "rationale": "Complete whole-study stopping threshold: at least three subjects with grade 3+ AEs, independent of attribution.",
+      "reviewed_physical_pages": [
+        7
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-014",
+      "point_id": "6bbb8688-bc36-5002-8042-4b76a4f31cc4",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "17d6fe5f63048ed03426e7720d27703252a5e9b5ab03a178b1b012446d8c55da",
+      "grade": 1,
+      "rationale": "This trial rationale names five-cm upper size threshold; strict less-than eligibility operator is not stated here.",
+      "reviewed_physical_pages": [
+        9,
+        10
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "0215172e-7438-51c2-b4e7-543a68561eb4",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "d8bffff177ba589ad5601168dce6c6d5a55b061cd7c91a6a50ce6ffd9fbb9cab",
+      "grade": 1,
+      "rationale": "Patients older than fifty, but no upper bound or control age range.",
+      "reviewed_physical_pages": [
+        5
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "dc5b8929-536e-519e-b647-d8f055d46827",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "f3f6d4f93a43cb25330fff8640d382e04ede8947297c10d7ffdf327502c62f96",
+      "grade": 0,
+      "rationale": "Introduction without planned group counts.",
+      "reviewed_physical_pages": [
+        2
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-013",
+      "point_id": "d6f70403-be4d-5ae1-83b7-da74a74cd601",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "335fa9bed2708a1c1428a720c79ef5f57389d079768477c65553b6a54b769adc",
+      "grade": 0,
+      "rationale": "Background cohort mean age, not participant minimum.",
+      "reviewed_physical_pages": [
+        14
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-014",
+      "point_id": "fdd01171-446a-5e46-826c-5a844225bfc8",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "93e5d7c75417b272a6d346dde70ee040b66d4ff198037cdace6c4f987ace3513",
+      "grade": 2,
+      "rationale": "Formal inclusion requires adrenal neoplasm less than five cm.",
+      "reviewed_physical_pages": [
+        16
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-007",
+      "point_id": "3acc93e3-9424-5742-80e3-ae8d897af879",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "81bb2e4fa4ad9076f89aad7796b27792adf21df9cc8fd25179090a2f70ea6701",
+      "grade": 2,
+      "rationale": "Weekly TWB-103 up to twelve applications in dosing section.",
+      "reviewed_physical_pages": [
+        26
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-015",
+      "point_id": "d43f8323-4612-5603-a8dd-3bdceeca7d94",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "607ff8c4bccbbbc1b99e8991539626ffb316091459400bb5b1489191ca0c375a",
+      "grade": 1,
+      "rationale": "This study screening DST uses three micrograms/dL; overnight/repeat-test details absent.",
+      "reviewed_physical_pages": [
+        12
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-015",
+      "point_id": "ce509d91-f322-5737-9f78-48c100534960",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "8500be18785c389ee552e73ae85a7366449f473b460e889cbb65d247f04128d5",
+      "grade": 2,
+      "rationale": "Explicit cortisol threshold three micrograms/dL for overnight low-dose tests.",
+      "reviewed_physical_pages": [
+        18
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-021",
+      "point_id": "24ec9628-e3fc-5c53-9e74-74146eaaf7bd",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "a886b24e36ba3d624318940609ad2366f1cac94b7d1142d3875cd995dace6e21",
+      "grade": 0,
+      "rationale": "Event dates without requested sample-size change.",
+      "reviewed_physical_pages": [
+        47
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-008",
+      "point_id": "2c971b77-fad0-5a27-8194-9d8ca923f964",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "c41c525e95f7bd447bd692513a322d3b1a37d62192bd5a52e1eecc4d972860fa",
+      "grade": 1,
+      "rationale": "Primary-endpoint analysis identifies AEs but does not explicitly include SAEs/incidence definition.",
+      "reviewed_physical_pages": [
+        47
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-020",
+      "point_id": "c18c9a7a-ddab-5720-a8cb-777690734906",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "ea228a357827215fcb828092509c5706bd0d0897bede8b92496a41599d3f88f9",
+      "grade": 0,
+      "rationale": "Angiography mentioned as ordinary care, not identified as comparison gold standard.",
+      "reviewed_physical_pages": [
+        24
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-008",
+      "point_id": "ff7749db-424c-516e-bd82-1d6dfb67af11",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "f061b7cce8e85c3ecd476cbf79d51df9d88fe1a47e8b0fdc5e6045520536e689",
+      "grade": 2,
+      "rationale": "Safety objective/endpoint table gives incidence of AEs and SAEs.",
+      "reviewed_physical_pages": [
+        20
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-009",
+      "point_id": "8917c4e7-2193-5876-82d3-d56eadc8ed2f",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "47da2bc5d9b7da9c1a67b814b84e519b47c16988cf275d79d28bed15651e8318",
+      "grade": 0,
+      "rationale": "SAE reporting deadline, not whole-study stopping threshold.",
+      "reviewed_physical_pages": [
+        44
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-019",
+      "point_id": "b52bf894-14a6-5748-ab1f-afafdf8752c6",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "fd61bc2cf731a9c21dbf6a0478e4e1e332a076998612693b6b74f6ccfc1e7c11",
+      "grade": 0,
+      "rationale": "Administrative study-status prompts, no ABI interval.",
+      "reviewed_physical_pages": [
+        4
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "1f92b015-48d2-50b5-a05a-f84df7fd8260",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "850bf088ad27fe2787ba56fbb482a4cb5b6b7aaee8208da1354b98b853738c40",
+      "grade": 0,
+      "rationale": "Inclusion criteria do not contain HbA1c exclusion.",
+      "reviewed_physical_pages": [
+        5
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-009",
+      "point_id": "702318f6-bc44-58fe-ba43-19dc2c950e42",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "55dd7983cb42477f244cbe06ed48ddaea07c76625256db724eed93270d36b370",
+      "grade": 0,
+      "rationale": "AE severity grading alone, no three-subject study-stopping threshold.",
+      "reviewed_physical_pages": [
+        38
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-002",
+      "point_id": "6c46813e-747f-5d56-aaff-0c71fcd1193d",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "9f06d82475d7cb5cdb4275b3d5892e4c61f5f4501edd7e70e686197d0c9c81b8",
+      "grade": 2,
+      "rationale": "Explicit patient exclusion HbA1C>8.5%.",
+      "reviewed_physical_pages": [
+        5
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "c318f5f9-2640-58a6-8ede-0ecf3de833e0",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "3f323fd5e7f3585deea5dbe1f66b6742e3317e721b92391ad240ca6c770fd118",
+      "grade": 0,
+      "rationale": "Study purposes without planned group counts.",
+      "reviewed_physical_pages": [
+        2
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-014",
+      "point_id": "a0fbaa66-5176-5132-bc83-4bdc1ad6889a",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "288ec4a4bc361d2a9357c3d3ac799bf13af3fa3ae28899ad7cce72a9c21baabc",
+      "grade": 2,
+      "rationale": "Eligibility explicitly says neoplasm less than five cm.",
+      "reviewed_physical_pages": [
+        4
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-021",
+      "point_id": "68c7ec8c-7bc4-56ef-ad31-232a044aec55",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "081ed1a4009ba9b03e2796cc15ff68079b57d28ee2fd4187d88beadce2d2c6b7",
+      "grade": 0,
+      "rationale": "Form history without requested sample-size change.",
+      "reviewed_physical_pages": [
+        46
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-001",
+      "point_id": "1f92b015-48d2-50b5-a05a-f84df7fd8260",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "850bf088ad27fe2787ba56fbb482a4cb5b6b7aaee8208da1354b98b853738c40",
+      "grade": 2,
+      "rationale": "Adjacent patient and healthy-control inclusion subsections both explicitly require age 50\u201370.",
+      "reviewed_physical_pages": [
+        5
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-020",
+      "point_id": "ad4fb18b-b177-5879-a0ee-e5b36520f686",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "7ba419797d95bae80374454d1c824a87678b5f61bd034835f7635b4ea70017da",
+      "grade": 0,
+      "rationale": "Previous results and unspecified confirmatory imaging, no gold-standard procedure.",
+      "reviewed_physical_pages": [
+        7
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-008",
+      "point_id": "07d6a858-7f88-5544-acfe-33a7a1274a40",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "a96eb6af61d9d0b09a6a0cd64c75c7f42b17a8dce0183169a15f6801c202717a",
+      "grade": 0,
+      "rationale": "Analysis populations without primary safety endpoint definition.",
+      "reviewed_physical_pages": [
+        46
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "1f92b015-48d2-50b5-a05a-f84df7fd8260",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "850bf088ad27fe2787ba56fbb482a4cb5b6b7aaee8208da1354b98b853738c40",
+      "grade": 0,
+      "rationale": "Inclusion list without planned group counts.",
+      "reviewed_physical_pages": [
+        5
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-020",
+      "point_id": "56fe7c93-f8b4-5ae9-9472-64b369a36615",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "62b9374fd960a49c0e8c771b411ccd411a23d201599a503e60e13eaa5d9dc05e",
+      "grade": 2,
+      "rationale": "Summary explicitly uses gold-standard angiography as reference.",
+      "reviewed_physical_pages": [
+        21
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-015",
+      "point_id": "7f12a7d6-0715-5a74-8f9f-2c01ef837ae7",
+      "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "content_sha256": "d62f966c47f4e03df1e169f04e8e4688dfa12c91d34979fdee22d2c7b5b9ff96",
+      "grade": 0,
+      "rationale": "Historical cohorts with other cortisol cutoffs, not the study overnight threshold.",
+      "reviewed_physical_pages": [
+        11
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-020",
+      "point_id": "63dd4144-2955-5832-a3fd-c983bfd78a2c",
+      "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "content_sha256": "3a25fc3385b13a63fc02d4165dd179b47d0f222bd6a48cf279d7f143fb8bb84e",
+      "grade": 2,
+      "rationale": "Analysis explicitly compares ABI to gold-standard angiography.",
+      "reviewed_physical_pages": [
+        23
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-003",
+      "point_id": "0215172e-7438-51c2-b4e7-543a68561eb4",
+      "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "content_sha256": "d8bffff177ba589ad5601168dce6c6d5a55b061cd7c91a6a50ce6ffd9fbb9cab",
+      "grade": 2,
+      "rationale": "Explicit twenty-four patients and twelve controls.",
+      "reviewed_physical_pages": [
+        5
+      ],
+      "review_origin": "new shuffled original-PDF review"
+    },
+    {
+      "question_id": "clinical-007",
+      "point_id": "c90008a3-6997-5eb0-bd09-1148f51103dc",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "afcbda1e394e3551f82cf0fd47d5ce10ca61c2542d99883750631bd4bf9fe01f",
+      "grade": 2,
+      "rationale": "Overall design explicitly specifies weekly application up to twelve.",
+      "reviewed_physical_pages": [
+        21
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    },
+    {
+      "question_id": "clinical-007",
+      "point_id": "bf76a3ff-3110-51c2-a80a-3179535021dd",
+      "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "content_sha256": "314dbd68668ff4229d6919b20d40cbad434294b1fc03695f9ea175a711d791fa",
+      "grade": 2,
+      "rationale": "This protocol specifies weekly TWB-103 up to twelve applications.",
+      "reviewed_physical_pages": [
+        22
+      ],
+      "review_origin": "v4 judgment reused only for identical question/source/content/page provenance"
+    }
+  ],
+  "new_reviews": 38,
+  "unchanged_reviews_reused": 25,
+  "reviewer_type": "AI",
+  "clinician_validated": false
+}

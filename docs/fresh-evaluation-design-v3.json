@@ -1,0 +1,25 @@
+{
+  "frozen_questions_sha256": "ef5671ee8fde0fbe1aebb27c2136825f33ad7c5bc46ec6eb0a3978125c0a2120",
+  "sampling_seed": 2028,
+  "trials": [
+    "NCT03387735",
+    "NCT05470842",
+    "NCT04672655",
+    "NCT03455985"
+  ],
+  "questions": 12,
+  "procedure": "Four trials sampled before retrieval, excluding the previous eight evaluated trials; facts and questions from original PDFs before scored retrieval.",
+  "metrics": [
+    "P@5 grades1/2",
+    "strict P@5 grade2",
+    "hit@1",
+    "hit@5",
+    "MRR@5"
+  ],
+  "reviewer": "AI (Codex); not independent human/clinician",
+  "limitations": [
+    "Trial-scoped retrieval only.",
+    "Small sample; corpus sources were already indexed.",
+    "No hard semantic negative controls in this fresh set."
+  ]
+}

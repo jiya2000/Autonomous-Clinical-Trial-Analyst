@@ -1,0 +1,396 @@
+{
+  "status": "PASS",
+  "health": {
+    "status": "ok",
+    "agents": 3,
+    "workflow_concurrency": 4
+  },
+  "websocket_queries": 2,
+  "real_llm": "llama3:latest",
+  "events": [
+    {
+      "type": "status",
+      "status": "queued",
+      "request_id": "live-v3-0"
+    },
+    {
+      "type": "status",
+      "status": "running",
+      "request_id": "live-v3-0"
+    },
+    {
+      "type": "status",
+      "status": "queued",
+      "request_id": "live-v3-1"
+    },
+    {
+      "type": "status",
+      "status": "running",
+      "request_id": "live-v3-1"
+    },
+    {
+      "type": "thought",
+      "agent": "RetrievalAgent",
+      "status": "started",
+      "content": "Searching protocols and reranking candidates.",
+      "timestamp": 1796489512.54983,
+      "request_id": "live-v3-0"
+    },
+    {
+      "type": "thought",
+      "agent": "RetrievalAgent",
+      "status": "started",
+      "content": "Searching protocols and reranking candidates.",
+      "timestamp": 1796489512.5499468,
+      "request_id": "live-v3-1"
+    },
+    {
+      "type": "thought",
+      "agent": "RetrievalAgent",
+      "status": "completed",
+      "content": "Retrieved 5 evidence chunks.",
+      "timestamp": 1796489518.277038,
+      "duration_ms": 5727.105792029761,
+      "request_id": "live-v3-0"
+    },
+    {
+      "type": "thought",
+      "agent": "AnalysisAgent",
+      "status": "started",
+      "content": "Analyzing retrieved evidence.",
+      "timestamp": 1796489518.280225,
+      "request_id": "live-v3-0"
+    },
+    {
+      "type": "thought",
+      "agent": "RetrievalAgent",
+      "status": "completed",
+      "content": "Retrieved 5 evidence chunks.",
+      "timestamp": 1796489518.631305,
+      "duration_ms": 6081.265792017803,
+      "request_id": "live-v3-1"
+    },
+    {
+      "type": "thought",
+      "agent": "AnalysisAgent",
+      "status": "started",
+      "content": "Analyzing retrieved evidence.",
+      "timestamp": 1796489518.6343849,
+      "request_id": "live-v3-1"
+    },
+    {
+      "type": "thought",
+      "agent": "AnalysisAgent",
+      "status": "completed",
+      "content": "Draft ready for verification.",
+      "timestamp": 1796489528.851671,
+      "duration_ms": 10570.709291030653,
+      "request_id": "live-v3-0"
+    },
+    {
+      "type": "thought",
+      "agent": "VerificationAgent",
+      "status": "started",
+      "content": "Checking the draft against source evidence.",
+      "timestamp": 1796489528.857743,
+      "request_id": "live-v3-0"
+    },
+    {
+      "type": "thought",
+      "agent": "AnalysisAgent",
+      "status": "completed",
+      "content": "Draft ready for verification.",
+      "timestamp": 1796489533.7284591,
+      "duration_ms": 15093.90470793005,
+      "request_id": "live-v3-1"
+    },
+    {
+      "type": "thought",
+      "agent": "VerificationAgent",
+      "status": "started",
+      "content": "Checking the draft against source evidence.",
+      "timestamp": 1796489533.729596,
+      "request_id": "live-v3-1"
+    },
+    {
+      "type": "thought",
+      "agent": "VerificationAgent",
+      "status": "completed",
+      "content": "The draft accurately states the age range specified for patients and healthy controls in NCT01729156, which is 50-70 years.",
+      "timestamp": 1796489535.724354,
+      "duration_ms": 6866.52604106348,
+      "supported": true,
+      "request_id": "live-v3-0"
+    },
+    {
+      "type": "answer",
+      "request_id": "live-v3-0",
+      "content": "50-70 [1] [2]",
+      "verification": {
+        "supported": true,
+        "reason": "The draft accurately states the age range specified for patients and healthy controls in NCT01729156, which is 50-70 years.",
+        "response_valid": true
+      },
+      "sources": [
+        {
+          "citation": 1,
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "point_id": "4bcde341-a729-5571-80f8-12130c011f1d",
+          "title": "NCT01729156",
+          "nct_id": "NCT01729156",
+          "section": "Page 5",
+          "physical_page": 5,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf#page=5",
+          "excerpt": "Page 5\nIntervention healthy controls: Treatment with metformin or metformin placebo: 500 mg twice daily for 2 to 4 weeks followed by 1000 mg daily for the remaining 8-\u00ad\u201012 weeks. Treatment will be initiated after day 0 for a total of 90 days. In this patient cohort, the study is not blinded \u2013subjects serve as their own controls (before and after treatment). Study subjects: 24 newly diagnosed T2D patients >50 years will be recruited by physicians in the endocrine outpatient unit (MEA, Aarhus University Hospital). 12 healthy controls will be recruited by advertisements in local papers. Inclusion criteria patients: \u2022 Newly diagnosed (>3 and <12 m\u00e5neder) Type 2 diabetes \u2022 Age 50-70 year \u2022 BMI<40 Inclusion criteria healthy controls: \u2022 Age 50-\u00ad\u201070 year \u2022 Sex and BMI matched with included patients Exclusion crtiteria patients \u2022 Metformin treatment >6 months \u2022 Liver disease in the form of NASH (non-alkoholic steatohepatitis) \u2022 Cancer \u2022 Anaemia \u2022 HbA1C>8.5 % \u2022 Other clinically relevant abnormal biochemical",
+          "evidence_type": "local_pdf_text"
+        },
+        {
+          "citation": 2,
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "point_id": "04819cc4-4011-595e-9fd0-00bc158ec420",
+          "title": "NCT01729156",
+          "nct_id": "NCT01729156",
+          "section": "Page 4",
+          "physical_page": 4,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf#page=4",
+          "excerpt": "Page 4\npatients and 12 age, sex and BMI matched healthy controls. Patients and controls will be studied before intervention and after 3 months treatment with either metformin (2 x 1000 mg) or placebo (T2D patients). Healthy controls will be studied after 3 months metformin treatment (see figure 3). Intervention T2D patients: Treatment with metformin or metformin placebo: 500 mg twice daily for 2 to 4 weeks followed by 1000 mg daily for the remaining 8-\u00ad\u201012 weeks. Dose will be reduced in patients with moderate renal insufficiency (eGFR 50-\u00ad\u201080 ml/min. = 25-\u00ad\u201050%, eGFR 30-\u00ad\u201050 ml/min. = 50-\u00ad\u201075%). Treatment will be initiated after day 0 for a total of 90 days. In this patient cohort, the study is double-\u00ad\u2010blinded and randomized.",
+          "evidence_type": "local_pdf_text"
+        },
+        {
+          "citation": 3,
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "point_id": "e7ebe43b-2178-5674-bb95-04e1c3b47252",
+          "title": "NCT01729156",
+          "nct_id": "NCT01729156",
+          "section": "Page 2",
+          "physical_page": 2,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf#page=2",
+          "excerpt": "Page 2\nand after 3 months treatment. An age-\u00ad\u2010 and BMI matched group treated with metformin for 3 months will serve as healthy controls. \u2022 By whole body [1-\u00ad\u201014C]VLDL-\u00ad\u2010TG to quantitate hepatic production and secretion of VLDL-\u00ad\u2010TG before and after metformin treatment. \u2022 By 14CO2-\u00ad\u2010breath collection to quantitate the effect of metformin on whole body oxidation of VLDL derived fatty acids \u2022 By [3-\u00ad\u20103H]glucose infusion to quantitate the impact of metformin on whole body glucose disposal as well as endogenous glucose production and to correlate any changes with changes in lipid metabolism \u2022 By dual X-\u00ad\u2010ray absorptiometry to determine the impact of metformin treatment on body composition It is our hypothesis that T2D hypertriglyceridemia is primarily caused by defective hepatic oxidation of fatty acids with subsequent increased resecretion as VLDL-\u00ad\u2010TG. We also hypothesize that treatment for 3 months with metformin will normalize hepatic fatty acid oxidation resulting in diminished reesterification and resecretion as triglycerides. Background: The prevalence of diabetes in general and",
+          "evidence_type": "local_pdf_text"
+        },
+        {
+          "citation": 4,
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "point_id": "07bd44de-9430-5cf1-9d75-3005e7e5942e",
+          "title": "NCT01729156",
+          "nct_id": "NCT01729156",
+          "section": "Page 7",
+          "physical_page": 7,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf#page=7",
+          "excerpt": "Page 7\nmSv per year). For persons aged 60 this corresponds to an additional risk of dying from cancer of about 0.0005 (0.05 %) which is comparable to smoking 9 packets of cigarettes or driving 6000 kilometers in a car (http://www.xrayrisk.com/ (24)). Ethics: The study is performed according to the principles of the Helsinki declaration II and has been approved by the local Ethical Committee, the Danish Medicines Agency and the Data",
+          "evidence_type": "local_pdf_text"
+        },
+        {
+          "citation": 5,
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "point_id": "6954d967-d5b2-5d97-aa91-458b519b6fa3",
+          "title": "NCT01729156",
+          "nct_id": "NCT01729156",
+          "section": "Page 8",
+          "physical_page": 8,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf#page=8",
+          "excerpt": "Page 8\nhinges on improved or \u201dnormalized\u201d hepatic fatty acid oxidation. If that is the case, future lipid lowering treatment strategies in patients with T2D should include drugs with a different mode of action, e.g. statins or liraglutide rather than fibrates. This study is therefore directly designed to modify treatment of a large group of patients and the risk of using ionizing radiation (category 2B) is in our opinion acceptable. To further minimize radiation related risks, the study is restricted to patients >50 years. Publication: Lars Gormsen, S\u00f8ren Nielsen and other associated researchers will cooperate in gathering data, interpretating results and writing the papers. All results, both negative and positive, will be reported. The Vancouver Criteria will be adhered to. Reference list 1. Wild S, Roglic G, Green A, Sicree R, King H. Global prevalence of diabetes: estimates for the year 2000 and projections for 2030. Diabetes care 2004;27(5):1047-\u00ad\u201053. 2. Goldberg IJ. Diabetic Dyslipidemia: Causes and Consequences. Journal of Clinical Endocrinology &",
+          "evidence_type": "local_pdf_text"
+        }
+      ],
+      "timings_ms": {
+        "retrieval": 5727.105792029761,
+        "analysis": 10570.709291030653,
+        "verification": 6866.52604106348
+      }
+    },
+    {
+      "type": "done",
+      "request_id": "live-v3-0",
+      "duration_ms": 23178.94808400888
+    },
+    {
+      "type": "thought",
+      "agent": "VerificationAgent",
+      "status": "completed",
+      "content": "The draft accurately reflects the evidence provided, citing multiple sources and describing the application frequency and maximum number of applications in the NCT03624023 study.",
+      "timestamp": 1796489538.359207,
+      "duration_ms": 4629.552333033644,
+      "supported": true,
+      "request_id": "live-v3-1"
+    },
+    {
+      "type": "answer",
+      "request_id": "live-v3-1",
+      "content": "TWB-103 is applied once a week by the investigator at the study site, starting from Day 1, until wound closure is confirmed or up to 12 weekly applications. [1] [3] [4] [5]",
+      "verification": {
+        "supported": true,
+        "reason": "The draft accurately reflects the evidence provided, citing multiple sources and describing the application frequency and maximum number of applications in the NCT03624023 study.",
+        "response_valid": true
+      },
+      "sources": [
+        {
+          "citation": 1,
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "point_id": "6aef42cb-8c87-54f7-9154-6867f8f69b0b",
+          "title": "NCT03624023",
+          "nct_id": "NCT03624023",
+          "section": "Page 21",
+          "physical_page": 21,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf#page=21",
+          "excerpt": "Page 21\ncare will be performed at the investigator\u2019s discretion based on the condition of each subject. Any subject whose study ulcer size decreases by 30% or more after this standard of care will be excluded from the study. TWB-103 is applied once a week by the investigator at the study site, starting from Day 1, until wound closure is confirmed or up to 12 weekly applications. An ulcer is considered healed only after closure is confirmed at the visit 2 weeks later. Therefore, a wound closure should be observed at three consecutive visits (i.e. a duration of 2 weeks) for an ulcer to be deemed as healed. For wound closure which is first observed at Week 11 or Week 12, and has a confirmation at Week 13 or Week 14, respectively, will be considered as a healed wound closure within 12 weeks. If any subject has confirmed wound closure before week 12, he/she will stop TWB-103 application and complete assessments of",
+          "evidence_type": "extracted_protocol_text"
+        },
+        {
+          "citation": 2,
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "point_id": "34f48ade-61ea-5342-b214-cc751694a65e",
+          "title": "NCT03624023",
+          "nct_id": "NCT03624023",
+          "section": "Page 22",
+          "physical_page": 22,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf#page=22",
+          "excerpt": "Page 22\n~ -80\u00baC, it will be applied to the wound only at the study site by the investigator. Based on the expectation that diabetic ulcers usually heal slowly even under advanced therapeutic regimen, subjects are scheduled to receive TWB-103 treatment once a week for up to 12 applications. A 24-week follow-up is also required to observe long-term safety and to further evaluate the wound healing status. 4.3 JUSTIFICATION FOR DOSE The current cell density in each mL of prepared TWB-103 is 600,000 cells/mL. In the nude rate study, 0.2 mL of TWB-103 which contained 120,000 cells was applied to each excision wound of 12 mm in diameter (~106,200 cells/cm2). This dosage was considered as safe because no significant abnormality was observed. In the hyperglycemia porcine wound study, full thickness excision wounds were treated with TWB-103 at 45,000 cells/cm2 and 90,000 cells/cm2 wound area. No adverse effect was detected. In the ongoing clinical trial donor site wounds have been treated with 0.05",
+          "evidence_type": "extracted_protocol_text"
+        },
+        {
+          "citation": 3,
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "point_id": "f451f9e5-6f17-54fe-9d4d-2f51b674b6a4",
+          "title": "NCT03624023",
+          "nct_id": "NCT03624023",
+          "section": "Page 26",
+          "physical_page": 26,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf#page=26",
+          "excerpt": "Page 26\n6.1.2 DOSING AND ADMINISTRATION Dosing Each subject will receive TWB-103 weekly up to 12 applications or till confirmed wound closure, whichever comes first. TWB-103 is applied to the ulcer at appropriate amount based on the ulcer area. The dosage of TWB-103 used in this study is 0.15 ml TWB-103/cm2 of ulcer area. Detailed protocol of preparing TWB-103 for clinical application will be provided by study sponsor. Before Administration (1) Before TWB-103 Treatment starts, the wound dressing and topical drugs used during screen period should be removed first. Attention should be paid to viscous substances such as gel or ointment and anti-microbial substances because they may interfere with the subsequent TWB-103 treatment by conferring physical barrier or cytotoxicity to cells in TWB-103. If such substance has been applied previously, the substance should be thoroughly washed off by flushing with sterile saline or wiping off with saline-saturated cotton swabs. (2) Wound debridement may be performed based on Investigator\u2019s judgment. Epinephrine is allowed",
+          "evidence_type": "extracted_protocol_text"
+        },
+        {
+          "citation": 4,
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "point_id": "6739e31f-b256-5d34-acdb-4a466113f9ed",
+          "title": "NCT03624023",
+          "nct_id": "NCT03624023",
+          "section": "Page 7",
+          "physical_page": 7,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf#page=7",
+          "excerpt": "Page 7\nTranswell Biotech Co., Ltd Protocol Version 3.0 CONFIDENTIAL 18-FDF-C002 25MAR2019 7 of 58 1 PROTOCOL SUMMARY 1.1 SYNOPSIS Title: A Pilot Phase I/II Study to Evaluate the Safety and Efficacy of TWB-103 in Treating Lower Limb Ulcers on Patients with Diabetes Mellitus Study Description: This study is designed in a Phase I/II, single-arm manner. This study plans to enroll 10 subjects (for 8 evaluable, per-protocol subjects) with diabetic lower limb ulcers for treating with up to 12 weekly applications of TWB-103 and evaluating the safety and efficacy of TWB-103. TWB-103 will be applied to the target ulcer wound once a week by the investigator, starting from Day 1, until wound closure is confirmed or up to 12 weekly applications. An ulcer wound is considered healed only after closure is confirmed at the visit 2 weeks later. Therefore, a wound closure should be observed at three consecutive visits (i.e. a duration of 2 weeks) for an ulcer to be deemed as",
+          "evidence_type": "extracted_protocol_text"
+        },
+        {
+          "citation": 5,
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "point_id": "0111d40b-13d1-511e-870e-3624697b28bb",
+          "title": "NCT03624023",
+          "nct_id": "NCT03624023",
+          "section": "Page 21",
+          "physical_page": 21,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf#page=21",
+          "excerpt": "Page 21\nTranswell Biotech Co., Ltd Protocol Version 3.0 CONFIDENTIAL 18-FDF-C002 25MAR2019 21 of 58 4 STUDY DESIGN 4.1 OVERALL DESIGN This study is to evaluate if applying TWB-103 on diabetic ulcer wound can speed up the wound healing in subjects with diabetic lower limb ulcer which has not shown healing for at least 4-week duration. This study is designed in a Phase I/II, single-arm manner. This study plans to enroll 10 subjects (including 8 evaluable per-protocol subjects) with diabetic lower limb ulcers for treating with up to 12 weekly applications of TWB-103 and evaluating the safety and efficacy. Eligibility will be checked during screening and at Day 1 Visit. The potential subjects with diabetic lower limb ulcer will be arranged to receive standard of care only for at least 2 weeks during screening period. The standard of care will be performed at the investigator\u2019s discretion based on the condition of each subject. Any subject whose study ulcer size decreases by 30%",
+          "evidence_type": "extracted_protocol_text"
+        }
+      ],
+      "timings_ms": {
+        "retrieval": 6081.265792017803,
+        "analysis": 15093.90470793005,
+        "verification": 4629.552333033644
+      }
+    },
+    {
+      "type": "done",
+      "request_id": "live-v3-1",
+      "duration_ms": 25812.527375062928
+    }
+  ],
+  "batch_response": {
+    "results": [
+      {
+        "type": "answer",
+        "request_id": "edd5dd40-7bb1-4e62-9fa3-ae4b3b3c6bce",
+        "content": "Less than 5 cm in size [2] [1]",
+        "verification": {
+          "supported": true,
+          "reason": "The evidence confirms that the eligibility criteria for NCT02001051 includes an adrenal neoplasm less than 5 cm in size.",
+          "response_valid": true
+        },
+        "sources": [
+          {
+            "citation": 1,
+            "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+            "point_id": "533b7e2a-3dbe-53ec-98e4-8de8fac889b0",
+            "title": "NCT02001051",
+            "nct_id": "NCT02001051",
+            "section": "Page 16",
+            "physical_page": 16,
+            "url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf#page=16",
+            "excerpt": "Page 16\nthe two glands. In all surgical patients hypercortisolism was resolved. Fifty-eight percent of patients had clinical improvement of their diabetes, hypertension, and obesity. This study indicates that patients with bilateral adrenal incidentalomas and subclinical hypercortisolism can be treated by removing the larger of the two adrenal masses with a unilateral adrenalectomy (35) 2 ELIGIBILITY ASSESSMENT AND ENROLLMENT 2.1 ELIGIBILITY CRITERIA 2.1.1 Inclusion Criteria 2.1.1.1 An individual with an adrenal neoplasm less than 5 cm in size with biochemically confirmed evidence of hypercortisolism (2 out of 3: DST >3 mcg/dL, elevated urine",
+            "evidence_type": "extracted_protocol_text"
+          },
+          {
+            "citation": 2,
+            "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+            "point_id": "d58eac27-c917-51e7-a8f6-7d5439f98fcd",
+            "title": "NCT02001051",
+            "nct_id": "NCT02001051",
+            "section": "Page 4",
+            "physical_page": 4,
+            "url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf#page=4",
+            "excerpt": "Page 4\nby increase in bone formation markers indicative of increased bone formation, hypercholesterolemia as assessed by a reduction or elimination of pharmacotherapy and/or reduction in LDL levels to risk-stratified goal levels as defined by ATP III, and/or overweight or obesity as assessed by a 10 percent reduction in weight at 6 months. Eligibility: \u2022 An individual with an adrenal neoplasm less than 5 cm in size with biochemically confirmed evidence of hypercortisolism (2 out of 3: dexamethasone suppression test (DST) >3 mcgl/dL, elevated urine free cortisol, and/or morning ACTH <2.2 pmol/l) without overt clinical signs and symptoms. \u2022 Age greater than or equal to 18 years. \u2022 Adults must be able to understand and sign the informed consent document.",
+            "evidence_type": "extracted_protocol_text"
+          },
+          {
+            "citation": 3,
+            "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+            "point_id": "c1254136-f7b1-5870-8d70-ff407ddc433b",
+            "title": "NCT02001051",
+            "nct_id": "NCT02001051",
+            "section": "Page 33",
+            "physical_page": 33,
+            "url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf#page=33",
+            "excerpt": "Page 33\n32 Abbreviated Title: Subclinical Hypercortisolism Version Date: 12/19/2016 Confidential It is expected that 15-20 eligible patients may be able to enroll on this trial per year. In order to enroll 62 evaluable patients, it is anticipated that 3-4 years would be required. In order to allow for a small number of inevaluable patients, the accrual ceiling will be set at 66 patients. 8 HUMAN SUBJECTS PROTECTIONS 8.1 RATIONALE FOR SUBJECT SELECTION Subjects from both gender groups and all racial/ethnic groups are eligible for this study if they meet the eligibility criteria. Efforts will be made to extend accrual to a representative population. 8.2 PARTICIPATION OF CHILDREN Because adrenal neoplasms are exceedingly rare in children and when present are more likely to be malignant, children will not be enrolled in this study. 8.3 PARTICIPATION OF SUBJECTS UNABLE TO GIVE CONSENT Adults unable to give consent are excluded from enrolling in the protocol. However re-consent may be necessary and there is a",
+            "evidence_type": "extracted_protocol_text"
+          },
+          {
+            "citation": 4,
+            "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+            "point_id": "f234c99c-b8c4-5569-b656-532e5ac20ba9",
+            "title": "NCT02001051",
+            "nct_id": "NCT02001051",
+            "section": "Page 10",
+            "physical_page": 10,
+            "url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf#page=10",
+            "excerpt": "Page 10\na higher prevalence of type 2 diabetes, coronary heart disease, osteoporosis, and fractures when compared to patients with nonfunctioning adrenal neoplasms. Over a ten year period, 348 eligible patients with an adrenal incidentaloma were included and divided into four groups consisting of patients with nonfunctional adenomas",
+            "evidence_type": "extracted_protocol_text"
+          },
+          {
+            "citation": 5,
+            "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+            "point_id": "082347ca-e142-5e79-8988-6e164f6db6a6",
+            "title": "NCT02001051",
+            "nct_id": "NCT02001051",
+            "section": "Page 5",
+            "physical_page": 5,
+            "url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf#page=5",
+            "excerpt": "Page 5\nin a computerized database. \u2022 Patients will have biochemical testing to determine if their adrenal neoplasm is functioning or nonfunctioning. \u2022 Projected accrual will be 15 to 20 patients per year for a total of 5 years. Thus, we anticipate accruing 62 patients on this protocol.",
+            "evidence_type": "extracted_protocol_text"
+          }
+        ],
+        "timings_ms": {
+          "retrieval": 1430.9962081024423,
+          "analysis": 2906.3961670035496,
+          "verification": 3663.2330829743296
+        }
+      }
+    ]
+  },
+  "invalid_request_status": 422,
+  "seconds": 33.840165792033076,
+  "cloud_uploads": 0,
+  "transport": "Real TCP HTTP and WebSocket through uvicorn on 127.0.0.1:8001",
+  "retrieval_settings": {
+    "candidates": 60,
+    "hybrid": true,
+    "noise": true,
+    "local_exact": true,
+    "strip_nct": true
+  },
+  "agent_implementation_sha256": "8d032a212e7a72d389ce7010a0e8761f097c185ed0eb025e5e608236804714df",
+  "structured_analysis": true,
+  "llm_max_tokens": 256,
+  "settings_freeze_sha256": "0e71f30b6b8d34f0e98352bd81a14fd2c887c9513a7ce02d48b553a9f6a9fc20"
+}

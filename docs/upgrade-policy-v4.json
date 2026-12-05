@@ -1,0 +1,51 @@
+{
+  "planning": "compact",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "section-aware-chunks",
+    "versioned-corpus",
+    "development-only-comparison"
+  ],
+  "allowed_write_scope": [
+    "backend/app/ingestion/sections.py",
+    "backend/app/ingestion/clinical_ingest.py",
+    "backend/app/citations.py",
+    "backend/tests",
+    "backend/evaluation/sections_v4.py",
+    "backend/evaluation/datasets/*v4*",
+    "docs/*v4*",
+    "data/*v4*",
+    ".handoff/source-before-v4.tar.gz",
+    "PROJECT_HANDOFF.md"
+  ],
+  "constraints": {
+    "cloud_upload_budget": 0,
+    "preserve_all_previous_indexes_and_reports": true,
+    "no_heldout_retrieval": true,
+    "reindex_only_development_pdfs": true
+  },
+  "predefined_chunking": {
+    "soft_words": 160,
+    "hard_words": 280,
+    "overlap": 0,
+    "page_bounded": true,
+    "heading_context_carried_between_pages": true
+  },
+  "comparison": {
+    "settings": "unchanged frozen v3 retrieval configuration; CPU for both timing arms",
+    "rounds": 3,
+    "k": 5,
+    "primary": "P@5 grades 1/2",
+    "secondary": [
+      "strict P@5",
+      "Hit@1",
+      "strict Hit@1",
+      "Hit@5",
+      "MRR@5",
+      "uncached latency"
+    ],
+    "promotion": "No production promotion in this task; a new untouched evaluation is required first."
+  }
+}

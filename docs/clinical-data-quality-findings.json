@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "status": "OPEN",
+      "nct_id": "NCT01729156",
+      "category": "parsed-content-contradiction",
+      "original_pdf_evidence": [
+        {
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+          "physical_page": 5,
+          "quote": "Age 50-70 year"
+        }
+      ],
+      "contradictory_parsed_passages": [
+        {
+          "point_id": "2a3c54cd-0305-5a4b-996c-1f91dc38170a",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "parser": "llamaparse",
+          "section": "Eligibility Criteria",
+          "claim": "Age eligibility 18\u201375 years, conflicting with original formal inclusion criteria 50\u201370."
+        },
+        {
+          "point_id": "5c361fae-1ba6-5da8-aaf6-f7fa5526b7de",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "parser": "llamaparse",
+          "section": "Eligibility Criteria",
+          "claim": "Age eligibility 18\u201375 years, conflicting with original formal inclusion criteria 50\u201370."
+        }
+      ],
+      "evaluation_action": "Grade 0 for the formal age-range question; retain baseline corpus unchanged for reproducibility.",
+      "recommended_next_action": "Reparse or replace unsupported generated sections from the original PDF, reindex and revalidate affected labels. Do not assume every parsed section is verbatim source text."
+    }
+  ]
+}

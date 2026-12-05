@@ -9,6 +9,8 @@ COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
+COPY evaluation ./evaluation
+COPY demo_ingest_and_search.py ./
 
 EXPOSE 8000
 

@@ -1,0 +1,1141 @@
+{
+  "schema_version": 1,
+  "dataset_id": "clinical-trial-passages-v4-development",
+  "kind": "clinical-question-relevance",
+  "k": 5,
+  "relevance_unit": "chunk",
+  "labels_reviewed": true,
+  "annotation": {
+    "reviewer_type": "AI",
+    "reviewer": "Codex",
+    "clinician_validated": false,
+    "independent_human_review": false,
+    "judgment_scope": "pooled",
+    "method": "Original PDF facts authored first; exact-evidence anchors plus baseline top-5 passages reviewed without displayed ranks or scores. Explicit graded relevance; all scored candidates judged.",
+    "grade_definitions": {
+      "0": "No requested fact, a conflicting fact, or wrong contextual scope.",
+      "1": "Correct partial answer or supporting protocol-specific evidence.",
+      "2": "Direct, substantially complete answer to the requested protocol fact(s)."
+    },
+    "known_limitations": [
+      "Only eight trials and NCT-scoped queries; not a benchmark of global trial discovery.",
+      "Judgments are pooled, not exhaustive. New unjudged results require review before scoring.",
+      "Missing-trial controls test explicit source filtering, not difficult semantic abstention.",
+      "One formal-criteria question was clarified before freezing because the source flowchart uses inconsistent age-boundary wording.",
+      "No retrieval code or ranking parameters were tuned on these questions."
+    ],
+    "revision": "v2: original-PDF local repair; 49 new shuffled question/passage reviews; unchanged v1 labels retained",
+    "v3_revision": "Two shuffled new development negatives reviewed against original PDF pages; all other v2 development judgments unchanged.",
+    "v4_revision": "All development judgments replaced for new section point IDs; 64 shuffled question/passage pairs explicitly AI-reviewed against original PDF spans. No heldout retrieval."
+  },
+  "selection": {
+    "seed": 2027,
+    "trials": 8,
+    "forced_cloud_trial": "NCT01729156",
+    "remaining_selection": "Unique trials sampled from 15\u201390-page PDFs, without looking at query scores.",
+    "split_policy": "Alternate selected trials into development/heldout; no trial crosses splits."
+  },
+  "frozen_questions_sha256": "0c754f680fae3a5631bff0e203f90a98845f160be112fb9ebf2295aa79140c0b",
+  "examples": [
+    {
+      "id": "clinical-001",
+      "nct_id": "NCT01729156",
+      "split": "development",
+      "category": "eligibility",
+      "query": "What age range is specified for patients and healthy controls in NCT01729156?",
+      "reference_answer": "Both groups must be aged 50\u201370 years.",
+      "reference_evidence": [
+        {
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+          "physical_page": 5,
+          "quote": "Age 50-70 year"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "97f7a82f-8bc5-563f-84e6-cb7b4eb9d771",
+        "b5366a5f-e8d5-5029-9344-e79be7b4130a",
+        "2732a4ae-7431-52c8-bf40-6673d65e754b"
+      ],
+      "judged_point_ids": [
+        "40d0444c-f74c-5a9d-85e2-4ef200c044f0",
+        "25edab42-8ae4-50fd-b0a0-c63d36960c18",
+        "97f7a82f-8bc5-563f-84e6-cb7b4eb9d771",
+        "b5366a5f-e8d5-5029-9344-e79be7b4130a",
+        "2732a4ae-7431-52c8-bf40-6673d65e754b"
+      ],
+      "judgments": [
+        {
+          "point_id": "40d0444c-f74c-5a9d-85e2-4ef200c044f0",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "40e28b5fce9e5101e41583f3e887cbe4f764b267a4b95ddd49b22ed58c607ee7",
+          "grade": 0,
+          "rationale": "Age matching without numeric age range.",
+          "reviewed_physical_pages": [
+            4
+          ]
+        },
+        {
+          "point_id": "25edab42-8ae4-50fd-b0a0-c63d36960c18",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "25686eb4e6c7937e3c23090f8a28f12afcc26e50824a758e0eb4944bf014db17",
+          "grade": 0,
+          "rationale": "Study purposes and age matching without numeric age range.",
+          "reviewed_physical_pages": [
+            2
+          ]
+        },
+        {
+          "point_id": "97f7a82f-8bc5-563f-84e6-cb7b4eb9d771",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "82048c8b251d4f25419ddb5344e031caa04097c7281b138d66dad46f5376854c",
+          "grade": 1,
+          "rationale": "Patient inclusion specifies 50\u201370 years; healthy-control age absent from this passage.",
+          "reviewed_physical_pages": [
+            5
+          ]
+        },
+        {
+          "point_id": "b5366a5f-e8d5-5029-9344-e79be7b4130a",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "7e70b1e031293b11fa29867cb5baa076c900da2eaa28e3227fe71cf47690273b",
+          "grade": 1,
+          "rationale": "Patients are older than fifty; upper bound and numeric control ages absent.",
+          "reviewed_physical_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "point_id": "2732a4ae-7431-52c8-bf40-6673d65e754b",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "8d6a3aa19c49b8da66fa2e054fbe9e061999809a5c5fcd1b747a5ee7adf519ad",
+          "grade": 1,
+          "rationale": "Healthy-control inclusion specifies 50\u201370 years; patient age range is not in this passage.",
+          "reviewed_physical_pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-002",
+      "nct_id": "NCT01729156",
+      "split": "development",
+      "category": "exclusion",
+      "query": "In NCT01729156, what HbA1c value excludes a patient?",
+      "reference_answer": "HbA1c greater than 8.5% is an exclusion criterion.",
+      "reference_evidence": [
+        {
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+          "physical_page": 5,
+          "quote": "HbA1C>8.5 %"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "1e639ab8-7220-5d73-8b21-4202c59feb35"
+      ],
+      "judged_point_ids": [
+        "97f7a82f-8bc5-563f-84e6-cb7b4eb9d771",
+        "0c104406-4b06-51af-b137-ad83ad3e5224",
+        "d395a07f-91b1-54e5-b6bf-841783960130",
+        "bf02ab8f-59bb-5850-887b-8642df4c6619",
+        "1e639ab8-7220-5d73-8b21-4202c59feb35"
+      ],
+      "judgments": [
+        {
+          "point_id": "97f7a82f-8bc5-563f-84e6-cb7b4eb9d771",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "82048c8b251d4f25419ddb5344e031caa04097c7281b138d66dad46f5376854c",
+          "grade": 0,
+          "rationale": "Inclusion list does not contain HbA1c exclusion.",
+          "reviewed_physical_pages": [
+            5
+          ]
+        },
+        {
+          "point_id": "0c104406-4b06-51af-b137-ad83ad3e5224",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "9c0eb08e5090bbac9344b77ad90f84243b403a4e2a82411241209560fedcf4b7",
+          "grade": 0,
+          "rationale": "Laboratory methods and data handling, no HbA1c exclusion; inherited heading does not supply missing evidence.",
+          "reviewed_physical_pages": [
+            5,
+            7
+          ]
+        },
+        {
+          "point_id": "d395a07f-91b1-54e5-b6bf-841783960130",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "520a099afa19476a67b429996b70be4087069322bccd6b6776e3fee2903b2bfa",
+          "grade": 0,
+          "rationale": "Metabolic assessment methods, no HbA1c exclusion.",
+          "reviewed_physical_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "point_id": "bf02ab8f-59bb-5850-887b-8642df4c6619",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "83873fd988770f674109c55c3f57e6c9a22a337dab1a6148eaf16b1b6d97ad69",
+          "grade": 0,
+          "rationale": "PET/tracer methods without HbA1c exclusion.",
+          "reviewed_physical_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "point_id": "1e639ab8-7220-5d73-8b21-4202c59feb35",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "c0c1aa30931c66422e57138f1d8843fcbfff00a0d9dc80da47cacb0e4b19bfaf",
+          "grade": 2,
+          "rationale": "Patient exclusion explicitly states HbA1C>8.5%.",
+          "reviewed_physical_pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-003",
+      "nct_id": "NCT01729156",
+      "split": "development",
+      "category": "enrollment",
+      "query": "How many patients with newly diagnosed type 2 diabetes and healthy controls are planned for NCT01729156?",
+      "reference_answer": "The protocol plans 24 patients with newly diagnosed type 2 diabetes and 12 healthy controls.",
+      "reference_evidence": [
+        {
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+          "physical_page": 4,
+          "quote": "24 newly diagnosed"
+        },
+        {
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+          "physical_page": 5,
+          "quote": "24 newly diagnosed"
+        },
+        {
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+          "physical_page": 5,
+          "quote": "12 healthy controls"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "40d0444c-f74c-5a9d-85e2-4ef200c044f0",
+        "b5366a5f-e8d5-5029-9344-e79be7b4130a"
+      ],
+      "judged_point_ids": [
+        "40d0444c-f74c-5a9d-85e2-4ef200c044f0",
+        "f4958e1f-740c-5194-8878-1154eabb32a0",
+        "25edab42-8ae4-50fd-b0a0-c63d36960c18",
+        "97f7a82f-8bc5-563f-84e6-cb7b4eb9d771",
+        "b5366a5f-e8d5-5029-9344-e79be7b4130a"
+      ],
+      "judgments": [
+        {
+          "point_id": "40d0444c-f74c-5a9d-85e2-4ef200c044f0",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "40e28b5fce9e5101e41583f3e887cbe4f764b267a4b95ddd49b22ed58c607ee7",
+          "grade": 2,
+          "rationale": "Methods specify twenty-four patients and twelve controls.",
+          "reviewed_physical_pages": [
+            4
+          ]
+        },
+        {
+          "point_id": "f4958e1f-740c-5194-8878-1154eabb32a0",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "f3f6d4f93a43cb25330fff8640d382e04ede8947297c10d7ffdf327502c62f96",
+          "grade": 0,
+          "rationale": "Introduction without planned group counts.",
+          "reviewed_physical_pages": [
+            2
+          ]
+        },
+        {
+          "point_id": "25edab42-8ae4-50fd-b0a0-c63d36960c18",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "25686eb4e6c7937e3c23090f8a28f12afcc26e50824a758e0eb4944bf014db17",
+          "grade": 0,
+          "rationale": "Study purposes without numeric patient/control group counts.",
+          "reviewed_physical_pages": [
+            2
+          ]
+        },
+        {
+          "point_id": "97f7a82f-8bc5-563f-84e6-cb7b4eb9d771",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "82048c8b251d4f25419ddb5344e031caa04097c7281b138d66dad46f5376854c",
+          "grade": 0,
+          "rationale": "Inclusion list does not provide planned patient/control counts.",
+          "reviewed_physical_pages": [
+            5
+          ]
+        },
+        {
+          "point_id": "b5366a5f-e8d5-5029-9344-e79be7b4130a",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "content_sha256": "7e70b1e031293b11fa29867cb5baa076c900da2eaa28e3227fe71cf47690273b",
+          "grade": 2,
+          "rationale": "Study subjects explicitly twenty-four patients and twelve controls.",
+          "reviewed_physical_pages": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-007",
+      "nct_id": "NCT03624023",
+      "split": "development",
+      "category": "intervention",
+      "query": "How often is TWB-103 applied and what is the maximum number of applications in NCT03624023?",
+      "reference_answer": "TWB-103 is applied once weekly, up to 12 weekly applications.",
+      "reference_evidence": [
+        {
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+          "physical_page": 7,
+          "quote": "up to 12 weekly applications"
+        },
+        {
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+          "physical_page": 21,
+          "quote": "up to 12 weekly applications"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "68cbfc98-3440-59b7-b0bd-35044a00064b",
+        "a08b6fc8-1b9f-59ca-8839-2f1e1170c839",
+        "2b22ed21-a988-5306-9500-25524756ea04",
+        "d2dcd743-b53e-52ca-95b4-3f23546ef45a"
+      ],
+      "judged_point_ids": [
+        "68cbfc98-3440-59b7-b0bd-35044a00064b",
+        "d2619bb4-532e-5992-bad0-788006d9d627",
+        "a08b6fc8-1b9f-59ca-8839-2f1e1170c839",
+        "2b22ed21-a988-5306-9500-25524756ea04",
+        "d2dcd743-b53e-52ca-95b4-3f23546ef45a"
+      ],
+      "judgments": [
+        {
+          "point_id": "68cbfc98-3440-59b7-b0bd-35044a00064b",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "314dbd68668ff4229d6919b20d40cbad434294b1fc03695f9ea175a711d791fa",
+          "grade": 2,
+          "rationale": "This protocol specifies weekly TWB-103 up to twelve applications.",
+          "reviewed_physical_pages": [
+            22
+          ]
+        },
+        {
+          "point_id": "d2619bb4-532e-5992-bad0-788006d9d627",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "caf4bb88fccca38bdc2e9a7c063ea57d7bf35d5b7588fd2cd510beb96fd74ac2",
+          "grade": 0,
+          "rationale": "Different donor-site study with three applications, not this protocol schedule.",
+          "reviewed_physical_pages": [
+            15,
+            18
+          ]
+        },
+        {
+          "point_id": "a08b6fc8-1b9f-59ca-8839-2f1e1170c839",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "f761950f25a321b00b5a85dc3ceef5cd1586a357e33f2fb01353bd7990ece982",
+          "grade": 2,
+          "rationale": "Synopsis specifies once-weekly application up to twelve.",
+          "reviewed_physical_pages": [
+            7
+          ]
+        },
+        {
+          "point_id": "2b22ed21-a988-5306-9500-25524756ea04",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "81bb2e4fa4ad9076f89aad7796b27792adf21df9cc8fd25179090a2f70ea6701",
+          "grade": 2,
+          "rationale": "Weekly TWB-103 up to twelve applications in dosing section.",
+          "reviewed_physical_pages": [
+            26
+          ]
+        },
+        {
+          "point_id": "d2dcd743-b53e-52ca-95b4-3f23546ef45a",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "afcbda1e394e3551f82cf0fd47d5ce10ca61c2542d99883750631bd4bf9fe01f",
+          "grade": 2,
+          "rationale": "Overall design explicitly specifies weekly application up to twelve.",
+          "reviewed_physical_pages": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-008",
+      "nct_id": "NCT03624023",
+      "split": "development",
+      "category": "outcome",
+      "query": "What is the primary safety endpoint in NCT03624023?",
+      "reference_answer": "The incidence of adverse events and serious adverse events is the primary endpoint.",
+      "reference_evidence": [
+        {
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+          "physical_page": 7,
+          "quote": "Incidence of adverse events (AEs) and serious adverse events (SAEs)"
+        },
+        {
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+          "physical_page": 20,
+          "quote": "Incidence of adverse events (AEs) and serious adverse events (SAEs)"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "b8e6f4d0-fa18-5153-98e8-e8f509f7b80f",
+        "aa146f04-cd76-536e-abd0-7a9d8cac3c8e",
+        "d64ae8b2-e262-53cd-80a9-85ad7e14522c"
+      ],
+      "judged_point_ids": [
+        "b8e6f4d0-fa18-5153-98e8-e8f509f7b80f",
+        "463430e2-da76-5c73-bd1c-cd110c2ba495",
+        "7575af4a-a81e-546b-9b3f-0da0f0841c82",
+        "aa146f04-cd76-536e-abd0-7a9d8cac3c8e",
+        "d64ae8b2-e262-53cd-80a9-85ad7e14522c",
+        "8a8038ce-23bd-5c24-bc1f-6702d43681e3"
+      ],
+      "judgments": [
+        {
+          "point_id": "b8e6f4d0-fa18-5153-98e8-e8f509f7b80f",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "d9bc940d5d65fe808037309dedc4abdcd67729c7ee1538010a29334991c737a5",
+          "grade": 2,
+          "rationale": "Primary endpoint explicitly incidence of AEs and SAEs.",
+          "reviewed_physical_pages": [
+            7
+          ]
+        },
+        {
+          "point_id": "463430e2-da76-5c73-bd1c-cd110c2ba495",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "0d43cf732044748c3755bbe0f5d08c29967d69892b33def7aef4a38911915ade",
+          "grade": 0,
+          "rationale": "Secondary efficacy analysis rather than primary safety endpoint.",
+          "reviewed_physical_pages": [
+            47
+          ]
+        },
+        {
+          "point_id": "7575af4a-a81e-546b-9b3f-0da0f0841c82",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "475e54e866ac7218d4ef4ba65f37cb6b3785dc97d0dcc5207e6d588cd6cb5112",
+          "grade": 0,
+          "rationale": "Study suspension conditions, not incidence-of-AEs/SAEs primary endpoint.",
+          "reviewed_physical_pages": [
+            50
+          ]
+        },
+        {
+          "point_id": "aa146f04-cd76-536e-abd0-7a9d8cac3c8e",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "c41c525e95f7bd447bd692513a322d3b1a37d62192bd5a52e1eecc4d972860fa",
+          "grade": 1,
+          "rationale": "Primary-endpoint analysis identifies AEs but does not explicitly include SAEs/incidence definition.",
+          "reviewed_physical_pages": [
+            47
+          ]
+        },
+        {
+          "point_id": "d64ae8b2-e262-53cd-80a9-85ad7e14522c",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "f061b7cce8e85c3ecd476cbf79d51df9d88fe1a47e8b0fdc5e6045520536e689",
+          "grade": 2,
+          "rationale": "Safety objective/endpoint table gives incidence of AEs and SAEs.",
+          "reviewed_physical_pages": [
+            20
+          ]
+        },
+        {
+          "point_id": "8a8038ce-23bd-5c24-bc1f-6702d43681e3",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "a96eb6af61d9d0b09a6a0cd64c75c7f42b17a8dce0183169a15f6801c202717a",
+          "grade": 0,
+          "rationale": "Analysis populations without primary safety endpoint definition.",
+          "reviewed_physical_pages": [
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-009",
+      "nct_id": "NCT03624023",
+      "split": "development",
+      "category": "safety",
+      "query": "What adverse-event threshold triggers stopping the entire study in NCT03624023?",
+      "reference_answer": "The study is stopped when at least three treated subjects develop grade 3 or higher adverse events, independent of attribution.",
+      "reference_evidence": [
+        {
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+          "physical_page": 7,
+          "quote": "study will be stopped when \uf0b3 3 subjects received TWB-103 have developed grade 3 or above"
+        },
+        {
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+          "physical_page": 22,
+          "quote": "study will be stopped when \uf0b3 3 subjects received TWB-103 have developed grade 3 or above"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "6286a4c2-46b4-57e7-a0a0-583bc9bdb199",
+        "0bfdf77b-82b1-5904-b982-de918ed536d3"
+      ],
+      "judged_point_ids": [
+        "14866df9-e81a-558c-80dc-8552d6a6f209",
+        "5ce323e9-e287-5b3f-b13f-d9749a8a86bb",
+        "6286a4c2-46b4-57e7-a0a0-583bc9bdb199",
+        "aa146f04-cd76-536e-abd0-7a9d8cac3c8e",
+        "0bfdf77b-82b1-5904-b982-de918ed536d3",
+        "12361b31-4352-5000-8498-24537c3713b7",
+        "c9364136-fa42-5466-a83e-cb986e296670"
+      ],
+      "judgments": [
+        {
+          "point_id": "14866df9-e81a-558c-80dc-8552d6a6f209",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "ff14830de618127ddf73efa1777b8c9b13ed05d17fdbfffc578ed151ac4a4d50",
+          "grade": 0,
+          "rationale": "AE reporting without whole-study stopping threshold.",
+          "reviewed_physical_pages": [
+            44
+          ]
+        },
+        {
+          "point_id": "5ce323e9-e287-5b3f-b13f-d9749a8a86bb",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "a50e7b0b963a208eea47e411983f22848aa9cc686691c3e395ebb91326005d1b",
+          "grade": 0,
+          "rationale": "Safety analysis counting, not stopping threshold.",
+          "reviewed_physical_pages": [
+            47
+          ]
+        },
+        {
+          "point_id": "6286a4c2-46b4-57e7-a0a0-583bc9bdb199",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "2d30531f4cd52ce47a8fdb279614f82ed7247f4693b96a6e131a9e05a39ded44",
+          "grade": 2,
+          "rationale": "Explicit entire-study stopping rule: at least three subjects with grade 3+ AEs, independent of attribution.",
+          "reviewed_physical_pages": [
+            21,
+            22
+          ]
+        },
+        {
+          "point_id": "aa146f04-cd76-536e-abd0-7a9d8cac3c8e",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "c41c525e95f7bd447bd692513a322d3b1a37d62192bd5a52e1eecc4d972860fa",
+          "grade": 0,
+          "rationale": "MedDRA reporting, no whole-study stopping threshold.",
+          "reviewed_physical_pages": [
+            47
+          ]
+        },
+        {
+          "point_id": "0bfdf77b-82b1-5904-b982-de918ed536d3",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "3b17a67f4fd12740d5bbc76e405b79634f8ac04a4ff19e75a8450931e3953b85",
+          "grade": 2,
+          "rationale": "Synopsis includes complete entire-study AE stopping rule.",
+          "reviewed_physical_pages": [
+            7
+          ]
+        },
+        {
+          "point_id": "12361b31-4352-5000-8498-24537c3713b7",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "47da2bc5d9b7da9c1a67b814b84e519b47c16988cf275d79d28bed15651e8318",
+          "grade": 0,
+          "rationale": "SAE reporting deadline, not whole-study stopping threshold.",
+          "reviewed_physical_pages": [
+            44
+          ]
+        },
+        {
+          "point_id": "c9364136-fa42-5466-a83e-cb986e296670",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "content_sha256": "55dd7983cb42477f244cbe06ed48ddaea07c76625256db724eed93270d36b370",
+          "grade": 0,
+          "rationale": "AE severity grading alone, no three-subject study-stopping threshold.",
+          "reviewed_physical_pages": [
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-013",
+      "nct_id": "NCT02001051",
+      "split": "development",
+      "category": "eligibility",
+      "query": "What is the minimum participant age in NCT02001051?",
+      "reference_answer": "Participants must be at least 18 years old.",
+      "reference_evidence": [
+        {
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+          "physical_page": 4,
+          "quote": "Age greater than or equal to 18 years"
+        },
+        {
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+          "physical_page": 17,
+          "quote": "Age greater than or equal to 18 years"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "e968094e-2041-539d-9c59-ad13d75149ce",
+        "6fa96037-0a6e-5310-a298-c541b1d7169e"
+      ],
+      "judged_point_ids": [
+        "3e7ca34b-c7a6-5103-a478-ccd736780af2",
+        "e968094e-2041-539d-9c59-ad13d75149ce",
+        "c055f3f3-0701-5e8a-84cd-48f27958aa5d",
+        "ddfcfae2-da57-50ae-90c8-c06493bfb37e",
+        "6fa96037-0a6e-5310-a298-c541b1d7169e"
+      ],
+      "judgments": [
+        {
+          "point_id": "3e7ca34b-c7a6-5103-a478-ccd736780af2",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "a2e8ebad649ab80312105db76c7f192bc615737d67e2a8b0964cee23abfb2213",
+          "grade": 0,
+          "rationale": "Children excluded without a numeric minimum age.",
+          "reviewed_physical_pages": [
+            33
+          ]
+        },
+        {
+          "point_id": "e968094e-2041-539d-9c59-ad13d75149ce",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "288ec4a4bc361d2a9357c3d3ac799bf13af3fa3ae28899ad7cce72a9c21baabc",
+          "grade": 2,
+          "rationale": "Eligibility explicitly requires age at least eighteen.",
+          "reviewed_physical_pages": [
+            4
+          ]
+        },
+        {
+          "point_id": "c055f3f3-0701-5e8a-84cd-48f27958aa5d",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "6aecf9c8b55046965c60bb2708076ad40de9366e0df62db989cc20154937544f",
+          "grade": 0,
+          "rationale": "Background cohort mean age, not participant minimum.",
+          "reviewed_physical_pages": [
+            9,
+            14
+          ]
+        },
+        {
+          "point_id": "ddfcfae2-da57-50ae-90c8-c06493bfb37e",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "6d79093d1ac5aa18750ac771147662c01051b084acdd9a766decb476ddee4d65",
+          "grade": 0,
+          "rationale": "Accrual counts/duration rather than minimum age.",
+          "reviewed_physical_pages": [
+            32,
+            33
+          ]
+        },
+        {
+          "point_id": "6fa96037-0a6e-5310-a298-c541b1d7169e",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "364df2ca668bb433e612c32bb6476f49b06531610b13fc7e1e4a67684265a700",
+          "grade": 2,
+          "rationale": "Formal inclusion explicitly requires age greater than or equal to eighteen.",
+          "reviewed_physical_pages": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-014",
+      "nct_id": "NCT02001051",
+      "split": "development",
+      "category": "eligibility",
+      "query": "What adrenal-neoplasm size limit is stated in the eligibility criteria of NCT02001051?",
+      "reference_answer": "The adrenal neoplasm must be less than 5 cm in size.",
+      "reference_evidence": [
+        {
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+          "physical_page": 4,
+          "quote": "adrenal neoplasm less than 5 cm"
+        },
+        {
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+          "physical_page": 16,
+          "quote": "adrenal neoplasm less than 5 cm"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "1494b254-83d8-51c9-b857-5bc175f0c78a",
+        "c3317493-b1e4-5375-9bd6-db336033441b",
+        "e968094e-2041-539d-9c59-ad13d75149ce"
+      ],
+      "judged_point_ids": [
+        "c1e9df1e-543d-554b-8582-0634cfdeeb7a",
+        "d2fe878f-fd23-5b17-b888-bac4364e1297",
+        "1494b254-83d8-51c9-b857-5bc175f0c78a",
+        "c3317493-b1e4-5375-9bd6-db336033441b",
+        "e968094e-2041-539d-9c59-ad13d75149ce"
+      ],
+      "judgments": [
+        {
+          "point_id": "c1e9df1e-543d-554b-8582-0634cfdeeb7a",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "9034dc58522086c32d7a2d898abfe71e9d48c3ad787974a759ca6e97030c2e85",
+          "grade": 0,
+          "rationale": "Exclusion diagnoses, no neoplasm size limit.",
+          "reviewed_physical_pages": [
+            17
+          ]
+        },
+        {
+          "point_id": "d2fe878f-fd23-5b17-b888-bac4364e1297",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "ec3cc8c86cd5cfaf7fffb6322fce786aea1fda21456adad4ec849b5a319685ec",
+          "grade": 0,
+          "rationale": "Historical malignancy-size cutoffs, not this trial eligibility limit.",
+          "reviewed_physical_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "point_id": "1494b254-83d8-51c9-b857-5bc175f0c78a",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "17d6fe5f63048ed03426e7720d27703252a5e9b5ab03a178b1b012446d8c55da",
+          "grade": 1,
+          "rationale": "This trial rationale names five-cm upper size threshold; strict less-than eligibility operator is not stated here.",
+          "reviewed_physical_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "point_id": "c3317493-b1e4-5375-9bd6-db336033441b",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "93e5d7c75417b272a6d346dde70ee040b66d4ff198037cdace6c4f987ace3513",
+          "grade": 2,
+          "rationale": "Formal inclusion requires adrenal neoplasm less than five cm.",
+          "reviewed_physical_pages": [
+            16
+          ]
+        },
+        {
+          "point_id": "e968094e-2041-539d-9c59-ad13d75149ce",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "288ec4a4bc361d2a9357c3d3ac799bf13af3fa3ae28899ad7cce72a9c21baabc",
+          "grade": 2,
+          "rationale": "Eligibility explicitly says neoplasm less than five cm.",
+          "reviewed_physical_pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-015",
+      "nct_id": "NCT02001051",
+      "split": "development",
+      "category": "assessment",
+      "query": "What cortisol suppression threshold is set for the overnight low-dose dexamethasone tests in NCT02001051?",
+      "reference_answer": "The cortisol suppression threshold is 3 micrograms per decilitre.",
+      "reference_evidence": [
+        {
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+          "physical_page": 18,
+          "quote": "cortisol suppression threshold set at 3 \u03bcg/dL"
+        },
+        {
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+          "physical_page": 20,
+          "quote": "cortisol suppression threshold set at 3 \u03bcg/dL"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "a2d742cb-3abb-549c-8310-cbc30d583130",
+        "59fb6863-4478-5c44-95d4-594519666c09",
+        "c6cc81b5-6245-54f2-8151-debec4689ad9",
+        "e968094e-2041-539d-9c59-ad13d75149ce"
+      ],
+      "judged_point_ids": [
+        "a2d742cb-3abb-549c-8310-cbc30d583130",
+        "5db97081-51d9-5519-8ff1-b5575f431479",
+        "59fb6863-4478-5c44-95d4-594519666c09",
+        "c6cc81b5-6245-54f2-8151-debec4689ad9",
+        "e968094e-2041-539d-9c59-ad13d75149ce"
+      ],
+      "judgments": [
+        {
+          "point_id": "a2d742cb-3abb-549c-8310-cbc30d583130",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "067420d09ee4a449896619b7f392e781786b6f6948d85fcf8117554f11aaa4bb",
+          "grade": 2,
+          "rationale": "Both overnight dexamethasone tests use cortisol suppression threshold three micrograms/dL.",
+          "reviewed_physical_pages": [
+            20
+          ]
+        },
+        {
+          "point_id": "5db97081-51d9-5519-8ff1-b5575f431479",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "ba6510335bbe05429c26b1c97dd6298f4854f6238d9c2fe81915a32f14a4185e",
+          "grade": 0,
+          "rationale": "Background guidelines use other cortisol cutoffs, not the protocol overnight threshold.",
+          "reviewed_physical_pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "point_id": "59fb6863-4478-5c44-95d4-594519666c09",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "e1375e3dd32c1f5e1c533f0d8974379608ba767096af548d4c35790de5f2b19c",
+          "grade": 1,
+          "rationale": "Study-specific screening DST cutoff is three micrograms/dL; overnight repeat-test details absent.",
+          "reviewed_physical_pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "point_id": "c6cc81b5-6245-54f2-8151-debec4689ad9",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "8500be18785c389ee552e73ae85a7366449f473b460e889cbb65d247f04128d5",
+          "grade": 2,
+          "rationale": "Explicit cortisol threshold three micrograms/dL for overnight low-dose tests.",
+          "reviewed_physical_pages": [
+            18
+          ]
+        },
+        {
+          "point_id": "e968094e-2041-539d-9c59-ad13d75149ce",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "content_sha256": "288ec4a4bc361d2a9357c3d3ac799bf13af3fa3ae28899ad7cce72a9c21baabc",
+          "grade": 1,
+          "rationale": "Study eligibility uses a DST threshold of three micrograms/dL; overnight testing schedule/context absent.",
+          "reviewed_physical_pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-019",
+      "nct_id": "NCT03161327",
+      "split": "development",
+      "category": "assessment",
+      "query": "What ABI interval is classified as mild to moderate disease in the analysis plan of NCT03161327?",
+      "reference_answer": "The stated interval is 0.4\u20130.9.",
+      "reference_evidence": [
+        {
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03161327/Prot_SAP_000.pdf",
+          "physical_page": 23,
+          "quote": "Mild to moderate disease (0.4-0.9)"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "8076891b-2eb5-52db-8fca-3f18053d99dd"
+      ],
+      "judged_point_ids": [
+        "2b311848-0cc5-5238-8562-79677eb560df",
+        "10022001-76ba-5e07-b046-f5d9e9769e04",
+        "8076891b-2eb5-52db-8fca-3f18053d99dd",
+        "20d8c1ca-9aea-5a57-b2bf-8cb42dc25768",
+        "e79ffa80-b7ed-5f22-8aac-9d5aeea49c5d"
+      ],
+      "judgments": [
+        {
+          "point_id": "2b311848-0cc5-5238-8562-79677eb560df",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "36c956ccdc0ae0f8acc56c2658d5a31d09423fc92008794d6411075cb660ece0",
+          "grade": 0,
+          "rationale": "Protocol title only; no ABI interval.",
+          "reviewed_physical_pages": [
+            6
+          ]
+        },
+        {
+          "point_id": "10022001-76ba-5e07-b046-f5d9e9769e04",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "d38811e8310e1fc67bdcecd4a020ecf49b58b9616a72d6ceeda8c42b872dfd32",
+          "grade": 0,
+          "rationale": "Follow-up and risk template, no ABI interval.",
+          "reviewed_physical_pages": [
+            31
+          ]
+        },
+        {
+          "point_id": "8076891b-2eb5-52db-8fca-3f18053d99dd",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "98f025660154005e77d6a369382b2d96652c363f9e67962826a4415aacb33bad",
+          "grade": 2,
+          "rationale": "Analysis categorizes mild/moderate ABI as 0.4\u20130.9.",
+          "reviewed_physical_pages": [
+            23
+          ]
+        },
+        {
+          "point_id": "20d8c1ca-9aea-5a57-b2bf-8cb42dc25768",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "ba46e31003392182d98cff560c2d31517c08747e5e014d52d5fecdba902bfb8f",
+          "grade": 0,
+          "rationale": "Administrative enrollment counts, no ABI classification interval.",
+          "reviewed_physical_pages": [
+            4
+          ]
+        },
+        {
+          "point_id": "e79ffa80-b7ed-5f22-8aac-9d5aeea49c5d",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "1aa3e6244e4f23d405be8146337192fd7168aac47e183692da0e1ec34723c663",
+          "grade": 0,
+          "rationale": "Prior counts of mild/moderate cases without ABI interval.",
+          "reviewed_physical_pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-020",
+      "nct_id": "NCT03161327",
+      "split": "development",
+      "category": "assessment",
+      "query": "What gold-standard procedure is used to confirm a positive ABI in NCT03161327?",
+      "reference_answer": "Angiography is the comparison gold standard.",
+      "reference_evidence": [
+        {
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03161327/Prot_SAP_000.pdf",
+          "physical_page": 23,
+          "quote": "compared to gold standard \u2018angiography"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "279ba797-9c22-56f8-9b20-bf02d70998e2",
+        "09bdbf55-9628-5cc5-960a-31761f50dccb",
+        "8076891b-2eb5-52db-8fca-3f18053d99dd"
+      ],
+      "judged_point_ids": [
+        "279ba797-9c22-56f8-9b20-bf02d70998e2",
+        "e79ffa80-b7ed-5f22-8aac-9d5aeea49c5d",
+        "76affb58-165b-525b-9ca7-46637edb1459",
+        "09bdbf55-9628-5cc5-960a-31761f50dccb",
+        "8076891b-2eb5-52db-8fca-3f18053d99dd"
+      ],
+      "judgments": [
+        {
+          "point_id": "279ba797-9c22-56f8-9b20-bf02d70998e2",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "dbeeb88bd5168113bec1251505ef47e0bfdb6a0e84685352e1041c5d9ccba4de",
+          "grade": 2,
+          "rationale": "Primary aim explicitly identifies gold-standard angiography.",
+          "reviewed_physical_pages": [
+            21
+          ]
+        },
+        {
+          "point_id": "e79ffa80-b7ed-5f22-8aac-9d5aeea49c5d",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "1aa3e6244e4f23d405be8146337192fd7168aac47e183692da0e1ec34723c663",
+          "grade": 0,
+          "rationale": "Prior positive predictive values and unspecified follow-up imaging, not gold-standard angiography.",
+          "reviewed_physical_pages": [
+            7
+          ]
+        },
+        {
+          "point_id": "76affb58-165b-525b-9ca7-46637edb1459",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "c90dcbf2ff2924efcdd163691674fdc83cc7ab9b5b4fdadd96fc0a30d7258c7f",
+          "grade": 0,
+          "rationale": "Standard-care description names Doppler but not gold-standard angiography.",
+          "reviewed_physical_pages": [
+            24
+          ]
+        },
+        {
+          "point_id": "09bdbf55-9628-5cc5-960a-31761f50dccb",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "af1e2926b3e36b96038061b00d8613453a3556fe42a6abb196b46e1cbf790989",
+          "grade": 2,
+          "rationale": "Study summary explicitly uses gold-standard angiography as reference.",
+          "reviewed_physical_pages": [
+            21
+          ]
+        },
+        {
+          "point_id": "8076891b-2eb5-52db-8fca-3f18053d99dd",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "98f025660154005e77d6a369382b2d96652c363f9e67962826a4415aacb33bad",
+          "grade": 2,
+          "rationale": "Analysis explicitly compares positive ABI to gold-standard angiography.",
+          "reviewed_physical_pages": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-021",
+      "nct_id": "NCT03161327",
+      "split": "development",
+      "category": "enrollment",
+      "query": "What increase in sample size was requested in the amendment included with NCT03161327?",
+      "reference_answer": "The amendment requests an increase from 400 to 750 participants.",
+      "reference_evidence": [
+        {
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03161327/Prot_SAP_000.pdf",
+          "physical_page": 7,
+          "quote": "increase the sample size from 400 to 750"
+        }
+      ],
+      "expected_answerable": true,
+      "relevant_point_ids": [
+        "db632ef6-5645-50fe-85b6-7c9ce33ae08c"
+      ],
+      "judged_point_ids": [
+        "db632ef6-5645-50fe-85b6-7c9ce33ae08c",
+        "acc8cde9-da4b-51f8-ad1a-1e431d32fff8",
+        "3f3a3c7d-5dcb-596f-8418-a2c48bfaabf6",
+        "9432e443-14c9-53d8-bc39-82102943c10b",
+        "5ea6c6e1-6d8d-50ae-a52c-d761be82b240",
+        "2305b2e6-6e8a-546d-904f-a381724f9136"
+      ],
+      "judgments": [
+        {
+          "point_id": "db632ef6-5645-50fe-85b6-7c9ce33ae08c",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "9613f3ee998361c79346bc6ca5948dcf136fa37c3e127357f9e55ec9914157f4",
+          "grade": 2,
+          "rationale": "Explicit amendment requests increase from 400 to 750.",
+          "reviewed_physical_pages": [
+            7
+          ]
+        },
+        {
+          "point_id": "acc8cde9-da4b-51f8-ad1a-1e431d32fff8",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "b1395a54be02b4a38307c107e3cea5a55b886176a82d1df1b11596d9ea75f85f",
+          "grade": 0,
+          "rationale": "Submission date only; no sample-size change.",
+          "reviewed_physical_pages": [
+            46
+          ]
+        },
+        {
+          "point_id": "3f3a3c7d-5dcb-596f-8418-a2c48bfaabf6",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "f1faf0605fb4c1938e5c8e099aedfab08f58708e4e596860c2c57c5fc3fbc3b0",
+          "grade": 0,
+          "rationale": "Approval date only; no sample-size change.",
+          "reviewed_physical_pages": [
+            46
+          ]
+        },
+        {
+          "point_id": "9432e443-14c9-53d8-bc39-82102943c10b",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "d63d2260070e5a89134de4c3298d024544f931c88d1d85e8b0e819aef68409e2",
+          "grade": 0,
+          "rationale": "Amendment submission date only.",
+          "reviewed_physical_pages": [
+            47
+          ]
+        },
+        {
+          "point_id": "5ea6c6e1-6d8d-50ae-a52c-d761be82b240",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "071d0ed6bb5b9445e3935b9cfba6cf1fcd53818c5523a34d03b79d3704e20a5b",
+          "grade": 0,
+          "rationale": "Amendment submission date only.",
+          "reviewed_physical_pages": [
+            47
+          ]
+        },
+        {
+          "point_id": "2305b2e6-6e8a-546d-904f-a381724f9136",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "content_sha256": "14d1c73a422750e561638cebb651ec4be28d577666d91685ffe4ef1f2509e48c",
+          "grade": 0,
+          "rationale": "Amendment submission date only.",
+          "reviewed_physical_pages": [
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing-trial-001",
+      "nct_id": "NCT00000000",
+      "split": "development",
+      "category": "missing_trial_control",
+      "query": "What inclusion criteria are available in the indexed corpus for NCT00000000?",
+      "expected_answerable": false,
+      "reference_answer": "No evidence: this trial is absent from the indexed corpus.",
+      "reference_evidence": [],
+      "relevant_point_ids": [],
+      "judged_point_ids": [],
+      "judgments": [],
+      "negative_control_type": "missing_trial_in_index"
+    },
+    {
+      "id": "missing-trial-003",
+      "nct_id": "NCT00000001",
+      "split": "development",
+      "category": "missing_trial_control",
+      "query": "What inclusion criteria are available in the indexed corpus for NCT00000001?",
+      "expected_answerable": false,
+      "reference_answer": "No evidence: this trial is absent from the indexed corpus.",
+      "reference_evidence": [],
+      "relevant_point_ids": [],
+      "judged_point_ids": [],
+      "judgments": [],
+      "negative_control_type": "missing_trial_in_index"
+    }
+  ],
+  "corpus_version": "local-source-repair-v2"
+}

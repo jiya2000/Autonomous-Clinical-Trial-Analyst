@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "preserved_files": [
+    "backend/evaluation/datasets/clinical-questions-frozen.json",
+    "backend/evaluation/datasets/clinical-trial-passages-v1.json",
+    "data/llamaparse-usage.sqlite3",
+    "data/qdrant/collection/clinical_protocols_v2/storage.sqlite",
+    "data/qdrant/meta.json",
+    "docs/clinical-data-quality-findings.json",
+    "docs/clinical-dataset-validation.json",
+    "docs/clinical-retrieval-benchmark.json",
+    "docs/clinical-retrieval-failures.json"
+  ],
+  "reserved_cloud_pages": 20,
+  "cloud_documents": 4,
+  "cloud_upload_budget": 0,
+  "repaired_chunks_verified_against_original": 29,
+  "quarantined_chunks_removed": 51,
+  "v2_indexed_dataset": {
+    "status": "PASS",
+    "questions": 28,
+    "answerable_questions": 24,
+    "missing_trial_controls": 4,
+    "original_pdfs_verified": 8,
+    "pdf_reference_spans_verified": 40,
+    "unique_judged_passages_verified": 152,
+    "question_passage_judgments": 174,
+    "reviewer_type": "AI",
+    "clinician_validated": false,
+    "cloud_requests_made": 0
+  },
+  "heldout_pooled_dataset": {
+    "status": "PASS",
+    "questions": 28,
+    "answerable_questions": 24,
+    "missing_trial_controls": 4,
+    "original_pdfs_verified": 8,
+    "pdf_reference_spans_verified": 40,
+    "unique_judged_passages_verified": 158,
+    "question_passage_judgments": 182,
+    "reviewer_type": "AI",
+    "clinician_validated": false,
+    "cloud_requests_made": 0
+  },
+  "new_review_passages_checked_against_pdf": 57
+}

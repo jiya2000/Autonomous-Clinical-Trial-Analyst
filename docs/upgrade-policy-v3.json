@@ -1,0 +1,40 @@
+{
+  "planning": "deep",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "retrieval-quality",
+    "source-quality",
+    "runtime-benchmark",
+    "baseline-preservation"
+  ],
+  "allowed_write_scope": [
+    "backend/app",
+    "backend/evaluation",
+    "backend/tests",
+    "backend/scripts",
+    "frontend/src",
+    "docs/*v3*",
+    "PROJECT_HANDOFF.md",
+    "README.md",
+    "backend/.env.example",
+    "frontend/webpack.config.js",
+    "data/*v3*",
+    ".handoff/source-before-v3.tar.gz",
+    "frontend/dist"
+  ],
+  "constraints": {
+    "cloud_upload_budget": 0,
+    "no_billing_activation": true,
+    "preserve_v1_v2": true,
+    "no_heldout_tuning": true
+  },
+  "acceptance": [
+    "audited remaining cloud sources with originals and quarantined unsupported text",
+    "hybrid retrieval and trial-local acceleration with filter/citation tests",
+    "development-only selection and fresh frozen evaluation",
+    "real sequential/concurrent workflow and live WebSocket checks",
+    "report exact achieved metrics without substituting metric definitions"
+  ]
+}

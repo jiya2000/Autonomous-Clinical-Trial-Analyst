@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "archive_sha256_verified": true,
+  "baseline_artifacts_verified": [
+    "backend/evaluation/datasets/clinical-questions-frozen.json",
+    "backend/evaluation/datasets/clinical-trial-passages-v1.json",
+    "data/llamaparse-usage.sqlite3",
+    "data/qdrant/collection/clinical_protocols_v2/storage.sqlite",
+    "data/qdrant/meta.json",
+    "docs/clinical-data-quality-findings.json",
+    "docs/clinical-dataset-validation.json",
+    "docs/clinical-retrieval-benchmark.json",
+    "docs/clinical-retrieval-failures.json"
+  ],
+  "documentation_changed": [
+    "backend/evaluation/datasets/README.md"
+  ],
+  "cloud_ledger_byte_identical": true,
+  "cloud_upload_budget": 0
+}

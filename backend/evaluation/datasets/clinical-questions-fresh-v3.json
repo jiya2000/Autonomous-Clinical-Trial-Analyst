@@ -1,0 +1,200 @@
+[
+  {
+    "id": "fresh-v3-001",
+    "nct_id": "NCT03387735",
+    "query": "What minimum participant age is required in NCT03387735?",
+    "reference_answer": "At least 65 years.",
+    "reference_evidence": [
+      {
+        "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/35/NCT03387735/Prot_SAP_001.pdf",
+        "physical_page": 9,
+        "quote": "are \u226565 years old"
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-002",
+    "nct_id": "NCT03387735",
+    "query": "How many patients does NCT03387735 plan to recruit?",
+    "reference_answer": "330 patients.",
+    "reference_evidence": [
+      {
+        "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/35/NCT03387735/Prot_SAP_001.pdf",
+        "physical_page": 9,
+        "quote": "We will recruit 330 patients"
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-003",
+    "nct_id": "NCT03387735",
+    "query": "How long are participants tracked in NCT03387735, and how is intervention access divided from follow-up?",
+    "reference_answer": "18 months total: 12 months of intervention access and 6 months follow-up.",
+    "reference_evidence": [
+      {
+        "source_id": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/35/NCT03387735/Prot_SAP_001.pdf",
+        "physical_page": 5,
+        "quote": "18 months--12 with access to the interventions and 6 months for follow up"
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-004",
+    "nct_id": "NCT05470842",
+    "query": "What minimum age is required in the inclusion criteria of NCT05470842?",
+    "reference_answer": "75 years and older.",
+    "reference_evidence": [
+      {
+        "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT05470842/Prot_SAP_000.pdf",
+        "physical_page": 16,
+        "quote": "75 years and older"
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-005",
+    "nct_id": "NCT05470842",
+    "query": "What is the planned recruitment target in NCT05470842?",
+    "reference_answer": "Up to 30 participants.",
+    "reference_evidence": [
+      {
+        "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT05470842/Prot_SAP_000.pdf",
+        "physical_page": 20,
+        "quote": "We aim to recruit up to 30 participants."
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-006",
+    "nct_id": "NCT05470842",
+    "query": "For how long are participants asked to wear the Dexcom G6 sensor in NCT05470842?",
+    "reference_answer": "Up to 10 days.",
+    "reference_evidence": [
+      {
+        "source_id": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT05470842/Prot_SAP_000.pdf",
+        "physical_page": 17,
+        "quote": "wear for up to 10 days"
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-007",
+    "nct_id": "NCT04672655",
+    "query": "What screening age range is allowed in NCT04672655?",
+    "reference_answer": "18 through 50 years.",
+    "reference_evidence": [
+      {
+        "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT04672655/Prot_SAP_002.pdf",
+        "physical_page": 9,
+        "quote": "Age between 18 and 50 years at time of screening"
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-008",
+    "nct_id": "NCT04672655",
+    "query": "What are the glycemic and psychosocial primary endpoints in NCT04672655?",
+    "reference_answer": "A1c and diabetes distress, respectively.",
+    "reference_evidence": [
+      {
+        "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT04672655/Prot_SAP_002.pdf",
+        "physical_page": 3,
+        "quote": "A1c is the identified primary endpoint."
+      },
+      {
+        "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT04672655/Prot_SAP_002.pdf",
+        "physical_page": 3,
+        "quote": "diabetes distress as the primary endpoint."
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-009",
+    "nct_id": "NCT04672655",
+    "query": "After the initial three-month comparison, at which later months are outcomes followed in NCT04672655?",
+    "reference_answer": "6 and 12 months.",
+    "reference_evidence": [
+      {
+        "source_id": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT04672655/Prot_SAP_002.pdf",
+        "physical_page": 3,
+        "quote": "outcomes at 6 and 12 months."
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-010",
+    "nct_id": "NCT03455985",
+    "query": "What participant age range is specified in Table 6 inclusion criteria for NCT03455985?",
+    "reference_answer": "25 through 75 years.",
+    "reference_evidence": [
+      {
+        "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT03455985/Prot_SAP_000.pdf",
+        "physical_page": 8,
+        "quote": "Ages 25-75 years"
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-011",
+    "nct_id": "NCT03455985",
+    "query": "What HbA1c threshold is required in the inclusion criteria of NCT03455985?",
+    "reference_answer": "HbA1c greater than 8.5%.",
+    "reference_evidence": [
+      {
+        "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT03455985/Prot_SAP_000.pdf",
+        "physical_page": 8,
+        "quote": "HbA1c >8.5%"
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  },
+  {
+    "id": "fresh-v3-012",
+    "nct_id": "NCT03455985",
+    "query": "What primary glycemic endpoint and assessment time are specified in NCT03455985?",
+    "reference_answer": "Change in HbA1c from baseline to 24 weeks (\u00b12 weeks) after discharge.",
+    "reference_evidence": [
+      {
+        "source_id": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT03455985/Prot_SAP_000.pdf",
+        "physical_page": 13,
+        "quote": "change in HbA1c from baseline to 24 weeks (+/-2 weeks) post-discharge"
+      }
+    ],
+    "split": "fresh-heldout",
+    "expected_answerable": true
+  }
+]

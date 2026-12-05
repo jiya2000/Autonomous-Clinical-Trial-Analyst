@@ -1,0 +1,78 @@
+{
+  "procedure": "Shuffled passages reviewed without scores/ranks/config labels; original PDF page and hash checked; settings frozen before review.",
+  "reviews": [
+    {
+      "question_id": "clinical-017",
+      "point_id": "eb3eb542-5572-5968-833c-9b717674a296",
+      "source_id": "aa59452faafcb4dd2a8f336aad5a2697ced11ae32141c8fd235d44ecfb41913d",
+      "content_sha256": "dd2c890a0645d0836ae163549a055f7cdd29449a1f3cd6a79adaaa0fe7e57a8f",
+      "grade": 0,
+      "rationale": "Skeletal muscle work efficiency is a different physiological outcome, not the requested primary total energy expenditure outcome.",
+      "reviewed_physical_page": 13
+    },
+    {
+      "question_id": "clinical-005",
+      "point_id": "d59b8a06-afac-596d-9813-23b48caa2321",
+      "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+      "content_sha256": "8d6af6006dfc850de1343ed7154a441690626f20e6a7c1f1f195ad986e4f7a4d",
+      "grade": 0,
+      "rationale": "Background guideline diagnostic threshold, not the study minimum eligibility score.",
+      "reviewed_physical_page": 8
+    },
+    {
+      "question_id": "clinical-005",
+      "point_id": "5a8dfc97-1c4d-5724-b4a4-93ab5de14f87",
+      "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+      "content_sha256": "99336aa4d66ef0ad8d0614ed66d08f6170d08ea057ddb0b562a52082d95db0a7",
+      "grade": 0,
+      "rationale": "Safety monitoring without a FINDRISC score threshold.",
+      "reviewed_physical_page": 6
+    },
+    {
+      "question_id": "clinical-016",
+      "point_id": "a794d60f-4c84-5520-8459-188e302aefd0",
+      "source_id": "aa59452faafcb4dd2a8f336aad5a2697ced11ae32141c8fd235d44ecfb41913d",
+      "content_sha256": "8ec0650bffe69234f9837dc49e9a9e41cc25482462a0bd73fa9c178d7c7d0852",
+      "grade": 0,
+      "rationale": "Diet overview omits the carbohydrate/fat/protein percentages.",
+      "reviewed_physical_page": 6
+    },
+    {
+      "question_id": "clinical-004",
+      "point_id": "3f85fb15-7f5e-52e8-ae47-c1e127b37bca",
+      "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+      "content_sha256": "deb74b3f421baec3faec21bd2443d8cc930cfd43fc6a03345ee674b4ae10d96a",
+      "grade": 1,
+      "rationale": "Formal criteria give the lower bound of 18; upper bound is truncated outside this chunk.",
+      "reviewed_physical_page": 11
+    },
+    {
+      "question_id": "clinical-022",
+      "point_id": "ed03fafa-2833-5873-9f51-6281cd5b71de",
+      "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+      "content_sha256": "b2e06c7b8934330c9572ab3ad25437e69f53dd7565c9e51e162563f47a90c944",
+      "grade": 1,
+      "rationale": "Names the combination versus vitamin D alone and all subjects vitamin D, but arm labels are outside chunk.",
+      "reviewed_physical_page": 19
+    },
+    {
+      "question_id": "clinical-023",
+      "point_id": "c9dbfbd1-127d-53b2-8bc4-fc526c75c12a",
+      "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+      "content_sha256": "48ea18e4b022d7c8d013a2555cb7c70f755cb689078210adc106b0a241e6ae0d",
+      "grade": 2,
+      "rationale": "Explicit 90-minute stimulated MMTT C-peptide at one year primary outcome.",
+      "reviewed_physical_page": 9
+    },
+    {
+      "question_id": "clinical-022",
+      "point_id": "8da79d21-c157-5fe0-9f1b-49255b09c0d4",
+      "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+      "content_sha256": "681d8b453e789f25ba51ba6897f631e7791a5958426f3ea8706e6090fb78a775",
+      "grade": 0,
+      "rationale": "Study groups and demographics, no arm-specific supplement allocation.",
+      "reviewed_physical_page": 7
+    }
+  ],
+  "clinician_validated": false
+}

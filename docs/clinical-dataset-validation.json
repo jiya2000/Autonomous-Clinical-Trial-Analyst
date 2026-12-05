@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "questions": 28,
+  "answerable_questions": 24,
+  "missing_trial_controls": 4,
+  "original_pdfs_verified": 8,
+  "pdf_reference_spans_verified": 40,
+  "unique_judged_passages_verified": 123,
+  "question_passage_judgments": 141,
+  "reviewer_type": "AI",
+  "clinician_validated": false,
+  "cloud_requests_made": 0
+}

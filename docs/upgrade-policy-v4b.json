@@ -1,0 +1,25 @@
+{
+  "planning": "replan",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "development-hit-at-one-regression",
+    "inherited-heading-noise",
+    "soft-target-packing"
+  ],
+  "parent": "docs/upgrade-policy-v4.json",
+  "refinement": [
+    "Do not interpret isolated names/status words as headings",
+    "Recognize short inline field headings",
+    "Carry a heading across pages only into likely continuation text",
+    "Pack adjacent blocks to the soft target, keeping a single larger atomic block intact",
+    "Combine short adjacent sibling subsections with a shared textual heading prefix"
+  ],
+  "parameters_unchanged": {
+    "soft_words": 160,
+    "hard_words": 280,
+    "overlap": 0
+  },
+  "scope": "One extra development-only variant; preserve original v4 and v3; no heldout retrieval or production promotion"
+}

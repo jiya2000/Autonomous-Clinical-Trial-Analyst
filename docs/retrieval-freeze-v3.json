@@ -1,0 +1,30 @@
+{
+  "settings": {
+    "candidates": 60,
+    "hybrid": true,
+    "noise": true,
+    "local_exact": true,
+    "strip_nct": true
+  },
+  "selection_rule": "P@5, hit@1, strict P@5, MRR@5, lower uncached median latency",
+  "dataset_sha256": "883e86e2402109b436b24ad4db981ef6f8cb67296d16b9f82018dbd1c6e4e9e0",
+  "metrics": {
+    "questions": 14,
+    "answerable_questions": 12,
+    "negative_controls": 2,
+    "mean_precision_at_k": 0.4166666666666667,
+    "hit_rate_at_1": 0.8333333333333334,
+    "hit_rate_at_k": 0.9166666666666666,
+    "mean_reciprocal_rank_at_k": 0.875,
+    "missing_trial_no_evidence_rate": 1,
+    "mean_strict_precision_at_k": 0.3666666666666667
+  },
+  "latency_ms": {
+    "uncached_p50": 623.0139170074835,
+    "uncached_p95": 811.4691670052707,
+    "cold_cache_p50": 807.1308745420538,
+    "warm_cache_p50": 0.033770978916436434,
+    "warm_cache_p95": 0.039082951843738556
+  },
+  "heldout_used_for_selection": false
+}

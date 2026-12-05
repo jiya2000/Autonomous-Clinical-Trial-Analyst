@@ -18,3 +18,13 @@ backend/diabetes_trials.json
 # OS / editor
 .DS_Store
 .vscode/
+
+# Runtime models, downloaded public documents and embedded databases
+.cache/
+data/
+backend/venv/
+.pytest_cache/
+!backend/.env.example
+
+# Local project checkpoint archives
+.handoff/

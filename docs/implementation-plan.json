@@ -1,0 +1,30 @@
+{
+  "planning": "compact",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "source-grounded-clinical-evaluation",
+    "pooled-relevance-judgments",
+    "source-separated-evaluation-splits"
+  ],
+  "allowed_write_scope": [
+    "backend",
+    "frontend",
+    "docs",
+    "README.md",
+    "docker-compose.yml",
+    ".gitignore"
+  ],
+  "acceptance": [
+    "Exactly three LangGraph agents; bounded concurrent workflows",
+    "Live WebSocket lifecycle events",
+    "Unified PDF and JSON vector schema; collision-free IDs",
+    "Distinct successfully indexed files and physical page counts",
+    "Reproducible precision, latency and batch benchmarks; no invented metrics",
+    "Hybrid parsing uses a persistent capped cloud reservation ledger, blocks duplicate upload retries, and reuses indexed local results",
+    "Reference answers verified against original PDF pages, not generated parse summaries",
+    "AI label provenance, trial-scoped coverage and pooled judgment limitations disclosed",
+    "No 95% claim fabricated; report measured ranking results and missing-evidence controls"
+  ]
+}

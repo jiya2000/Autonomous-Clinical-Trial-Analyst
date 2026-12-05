@@ -1,0 +1,103 @@
+{
+  "corpus": {
+    "distinct_pdfs": 150,
+    "physical_pages": 10775,
+    "chunks": 45968,
+    "parser": "hybrid",
+    "llamaparse_documents": 4,
+    "llamaparse_pages": 20,
+    "local_documents": 146
+  },
+  "retrieval": {
+    "kind": "known-document-title-lookup",
+    "precision_at_5": 0.78,
+    "uncached_p50_ms": 276.17133350577205,
+    "warm_cache_p50_ms": 0.028292008209973574,
+    "warm_cache_latency_reduction_percent": 99.98975563182071,
+    "relevance_unit": "source"
+  },
+  "not_yet_verified": [
+    "95% clinical passage precision target not met: baseline precision@5 is 40% on the AI-reviewed starter set",
+    "2x processing target: not met; measured median speedup was 1.675x"
+  ],
+  "measurement_scope": "Engine-level retrieval timings after model warmup; warm-cache gain is for repeated queries only.",
+  "default_server_workflow": {
+    "batch_speedup": 0.8298565239566514,
+    "target_2x_met": false,
+    "valid_for_resume": false
+  },
+  "workflow": {
+    "rounds": 3,
+    "batch_speedup": 1.675149403648646,
+    "sequential_seconds": [
+      82.9175264579244,
+      106.08081625006162,
+      98.20903266698588
+    ],
+    "concurrent_seconds": [
+      68.02974887494929,
+      58.62702899996657,
+      38.464597832993604
+    ],
+    "targets": {
+      "2x_batch_processing": false
+    },
+    "verified_answers_per_batch": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "corpus_matches_current": false,
+    "note": "Historical local-corpus run; not rerun after capped cloud ingestion."
+  },
+  "llamaparse": {
+    "documents": 4,
+    "pages": 20,
+    "estimated_parsing_credits": 60,
+    "actual_account_billing_queried": false,
+    "further_uploads_enabled": false
+  },
+  "clinical_retrieval": {
+    "dataset_id": "clinical-trial-passages-v1",
+    "metrics": {
+      "questions": 28,
+      "answerable_questions": 24,
+      "negative_controls": 4,
+      "mean_precision_at_k": 0.4,
+      "hit_rate_at_1": 0.8333333333333334,
+      "hit_rate_at_k": 0.9166666666666666,
+      "mean_reciprocal_rank_at_k": 0.875,
+      "missing_trial_no_evidence_rate": 1,
+      "mean_strict_precision_at_k": 0.2916666666666667
+    },
+    "by_split": {
+      "development": {
+        "questions": 14,
+        "answerable_questions": 12,
+        "negative_controls": 2,
+        "mean_precision_at_k": 0.2833333333333333,
+        "hit_rate_at_1": 0.6666666666666666,
+        "hit_rate_at_k": 0.8333333333333334,
+        "mean_reciprocal_rank_at_k": 0.75,
+        "missing_trial_no_evidence_rate": 1,
+        "mean_strict_precision_at_k": 0.26666666666666666
+      },
+      "heldout": {
+        "questions": 14,
+        "answerable_questions": 12,
+        "negative_controls": 2,
+        "mean_precision_at_k": 0.5166666666666667,
+        "hit_rate_at_1": 1,
+        "hit_rate_at_k": 1,
+        "mean_reciprocal_rank_at_k": 1.0,
+        "missing_trial_no_evidence_rate": 1,
+        "mean_strict_precision_at_k": 0.31666666666666665
+      }
+    },
+    "labels": "AI-reviewed; not independently human- or clinician-validated",
+    "scope": "Trial-scoped questions; pooled judgments"
+  }
+}

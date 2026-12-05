@@ -1,0 +1,18 @@
+{
+  "corpus_version": "local-source-repair-v2",
+  "index_path": "../data/qdrant-repaired-v2",
+  "baseline_preserved": true,
+  "original_pdf_sha256": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+  "physical_pages": 10,
+  "removed_cloud_chunks": 51,
+  "local_chunks": 29,
+  "quarantine_path": "data/source-quarantine-v2.json",
+  "quarantine_sha256": "4051cd1b48c53e68a06076169e2e4ff7c5a39354db9fd217f38f77ed1d2aa516",
+  "raw_cloud_cache_preserved": true,
+  "cloud_requests": 0,
+  "annotation_status": "v1 labels for replaced source invalid; blind review required",
+  "limitations": [
+    "Local extraction lacks OCR and may retain layout noise.",
+    "Other cloud sources not yet audited."
+  ]
+}

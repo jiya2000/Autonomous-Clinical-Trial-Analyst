@@ -1,0 +1,916 @@
+{
+  "provenance": {
+    "timestamp_utc": "2026-12-05T17:50:31.149880+00:00",
+    "python": "3.11.16",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "collection": "clinical_protocols_v2",
+    "points": 46164,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "retrieval_candidates": 60,
+    "retrieval_strip_nct": true,
+    "retrieval_hybrid": true,
+    "retrieval_local_exact": true,
+    "retrieval_filter_noise": true,
+    "inference_device": "cpu",
+    "structured_analysis": false,
+    "llm_model": "tinyllama",
+    "llm_endpoint": "http://localhost:11434/v1",
+    "versions": {
+      "langgraph": "1.2.25",
+      "qdrant-client": "1.20.0",
+      "sentence-transformers": "6.3.0"
+    }
+  },
+  "evaluation_kind": "clinical-question-relevance",
+  "dataset_id": "clinical-trial-passages-v4b-development",
+  "annotation": {
+    "reviewer_type": "AI",
+    "reviewer": "Codex",
+    "clinician_validated": false,
+    "independent_human_review": false,
+    "judgment_scope": "pooled",
+    "method": "Original PDF facts authored first; exact-evidence anchors plus baseline top-5 passages reviewed without displayed ranks or scores. Explicit graded relevance; all scored candidates judged.",
+    "grade_definitions": {
+      "0": "No requested fact, a conflicting fact, or wrong contextual scope.",
+      "1": "Correct partial answer or supporting protocol-specific evidence.",
+      "2": "Direct, substantially complete answer to the requested protocol fact(s)."
+    },
+    "known_limitations": [
+      "Only eight trials and NCT-scoped queries; not a benchmark of global trial discovery.",
+      "Judgments are pooled, not exhaustive. New unjudged results require review before scoring.",
+      "Missing-trial controls test explicit source filtering, not difficult semantic abstention.",
+      "One formal-criteria question was clarified before freezing because the source flowchart uses inconsistent age-boundary wording.",
+      "No retrieval code or ranking parameters were tuned on these questions."
+    ],
+    "revision": "v2: original-PDF local repair; 49 new shuffled question/passage reviews; unchanged v1 labels retained",
+    "v3_revision": "Two shuffled new development negatives reviewed against original PDF pages; all other v2 development judgments unchanged.",
+    "v4b_revision": "38 new shuffled reviews against original PDF spans and 25 exact question/source/content/page-provenance label reuses. No heldout retrieval. AI review, not independent human/clinician validation."
+  },
+  "metrics": {
+    "questions": 14,
+    "answerable_questions": 12,
+    "negative_controls": 2,
+    "mean_precision_at_k": 0.4,
+    "hit_rate_at_1": 0.75,
+    "hit_rate_at_k": 0.9166666666666666,
+    "mean_reciprocal_rank_at_k": 0.8333333333333334,
+    "missing_trial_no_evidence_rate": 1,
+    "mean_strict_precision_at_k": 0.33333333333333337,
+    "strict_hit_rate_at_1": 0.75
+  },
+  "by_split": {
+    "development": {
+      "questions": 14,
+      "answerable_questions": 12,
+      "negative_controls": 2,
+      "mean_precision_at_k": 0.4,
+      "hit_rate_at_1": 0.75,
+      "hit_rate_at_k": 0.9166666666666666,
+      "mean_reciprocal_rank_at_k": 0.8333333333333334,
+      "missing_trial_no_evidence_rate": 1,
+      "mean_strict_precision_at_k": 0.33333333333333337
+    }
+  },
+  "labels_reviewed": true,
+  "dataset_sha256": "01dbadb1855ed1049153eb2b23230c99fe0beb058d283c11b686795569177a0e",
+  "queries": 14,
+  "rounds": 3,
+  "k": 5,
+  "relevance_unit": "chunk",
+  "mean_precision_at_k": 0.4,
+  "latency_ms": {
+    "uncached_p50": 580.1511250319891,
+    "uncached_p95": 737.0066250441596,
+    "cold_cache_p50": 775.6642494932748,
+    "warm_cache_p50": 0.060395977925509214,
+    "warm_cache_p95": 0.06933300755918026
+  },
+  "warm_cache_latency_reduction_percent": 99.9895896128923,
+  "targets": {
+    "95_percent_clinical_precision": false,
+    "40_percent_warm_cache_latency_reduction": true
+  },
+  "limitations": [
+    "Precision applies only to this labeled set and k; no clinical safety claim.",
+    "AI-reviewed labels are not independently human- or clinician-validated.",
+    "Trial-scoped queries do not measure corpus-wide discovery; missing-trial controls are easy explicit-filter tests.",
+    "Pooled judgments are incomplete outside reviewed candidates. New unjudged or changed results are rejected.",
+    "Warm-cache gains apply only to repeated queries within TTL."
+  ],
+  "samples": {
+    "uncached_ms": [
+      574.5131250005215,
+      574.7885409509763,
+      573.1739159673452,
+      581.0242498992011,
+      571.8475000467151,
+      571.1644580587745,
+      571.6112919617444,
+      572.677707998082,
+      572.537082945928,
+      580.8075000531971,
+      579.494750010781,
+      582.0716670714319,
+      561.4748339867219,
+      562.9411250120029,
+      563.533041975461,
+      820.4308330314234,
+      817.4482090398669,
+      814.2745420336723,
+      523.8521660212427,
+      524.9699170235544,
+      523.0098749743775,
+      680.0842910306528,
+      678.3062909962609,
+      679.6375410631299,
+      691.4078750414774,
+      694.0124590182677,
+      693.8494580099359,
+      729.5920830219984,
+      728.0110419960693,
+      728.8910000352189,
+      736.0585000133142,
+      737.0066250441596,
+      735.98979099188,
+      712.7565840492025,
+      713.7432919116691,
+      715.1690419996157,
+      2.5744999293237925,
+      2.44974996894598,
+      2.4499170249328017,
+      2.5567919947206974,
+      2.491791034117341,
+      2.434624941088259
+    ],
+    "warm_cache_ms": [
+      0.06691704038530588,
+      0.05012494511902332,
+      0.06933300755918026,
+      0.07029203698039055,
+      0.051999930292367935,
+      0.061333063058555126,
+      0.0687920255586505,
+      0.05091691855341196,
+      0.06387499161064625,
+      0.061208964325487614,
+      0.04633399657905102,
+      0.06358290556818247,
+      0.06383296567946672,
+      0.04716601688414812,
+      0.06820808630436659,
+      0.06275007035583258,
+      0.047459034249186516,
+      0.061208033002913,
+      0.05991698708385229,
+      0.0475000124424696,
+      0.060999998822808266,
+      0.0604590168222785,
+      0.04533398896455765,
+      0.06033293902873993,
+      0.05958392284810543,
+      0.04508404526859522,
+      0.06199989002197981,
+      0.060666934587061405,
+      0.04716706462204456,
+      0.06074993871152401,
+      0.07062498480081558,
+      0.05358306225389242,
+      0.06950006354600191,
+      0.06804196164011955,
+      0.04966696724295616,
+      0.06458302959799767,
+      0.0037079444155097008,
+      0.0011669471859931946,
+      0.0032909447327256203,
+      0.003708992153406143,
+      0.0010420335456728935,
+      0.002749962732195854
+    ],
+    "cold_cache_ms": [
+      778.7456660298631,
+      753.5987920127809,
+      746.496208012104,
+      772.5828329566866,
+      748.6982500413433,
+      997.3983749514446,
+      714.5433330442756,
+      875.6563749630004,
+      884.7216248977929,
+      924.6965830679983,
+      932.9088750528172,
+      903.4973330562934,
+      177.70737502723932,
+      171.04179202578962
+    ]
+  },
+  "per_query": [
+    {
+      "id": "clinical-001",
+      "query": "What age range is specified for patients and healthy controls in NCT01729156?",
+      "precision_at_k": 0.4,
+      "split": "development",
+      "category": "eligibility",
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.2,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "0215172e-7438-51c2-b4e7-543a68561eb4",
+        "1f92b015-48d2-50b5-a05a-f84df7fd8260"
+      ],
+      "returned": [
+        {
+          "id": "1f92b015-48d2-50b5-a05a-f84df7fd8260",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 4.3960089683532715,
+          "section": "Inclusion criteria",
+          "relevance_grade": 2
+        },
+        {
+          "id": "0215172e-7438-51c2-b4e7-543a68561eb4",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 1.396537184715271,
+          "section": "Study subjects:",
+          "relevance_grade": 1
+        },
+        {
+          "id": "974bdc86-1c0b-5325-9bc5-4abc160530b8",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 0.5498923063278198,
+          "section": "Design:",
+          "relevance_grade": 0
+        },
+        {
+          "id": "0902d592-2b99-5798-92ea-789f4a77e25c",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": -1.2715741395950317,
+          "section": "Intervention healthy controls:",
+          "relevance_grade": 0
+        },
+        {
+          "id": "985531c1-23e7-53c0-8520-d3977d7d03ba",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": -3.188993453979492,
+          "section": "Body composition:",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-002",
+      "query": "In NCT01729156, what HbA1c value excludes a patient?",
+      "precision_at_k": 0.2,
+      "split": "development",
+      "category": "exclusion",
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.2,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "6c46813e-747f-5d56-aaff-0c71fcd1193d"
+      ],
+      "returned": [
+        {
+          "id": "6c46813e-747f-5d56-aaff-0c71fcd1193d",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 0.7642869353294373,
+          "section": "Exclusion crtiteria patients",
+          "relevance_grade": 2
+        },
+        {
+          "id": "1f92b015-48d2-50b5-a05a-f84df7fd8260",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": -6.196158409118652,
+          "section": "Inclusion criteria",
+          "relevance_grade": 0
+        },
+        {
+          "id": "c8fc322f-b242-51a7-9d6d-9295eb260f12",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": -9.49661636352539,
+          "section": "Radioactivity dose:",
+          "relevance_grade": 0
+        },
+        {
+          "id": "9a438975-8c48-507c-81ae-119ac069b44f",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": -9.721325874328613,
+          "section": "Background:",
+          "relevance_grade": 0
+        },
+        {
+          "id": "6f07aaa4-73e7-5e3f-95bd-f14c1b3bbfd9",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": -9.72962474822998,
+          "section": "Rationale for the study:",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-003",
+      "query": "How many patients with newly diagnosed type 2 diabetes and healthy controls are planned for NCT01729156?",
+      "precision_at_k": 0.4,
+      "split": "development",
+      "category": "enrollment",
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "974bdc86-1c0b-5325-9bc5-4abc160530b8",
+        "0215172e-7438-51c2-b4e7-543a68561eb4"
+      ],
+      "returned": [
+        {
+          "id": "974bdc86-1c0b-5325-9bc5-4abc160530b8",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 6.605339527130127,
+          "section": "Design:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "0215172e-7438-51c2-b4e7-543a68561eb4",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 5.000144004821777,
+          "section": "Study subjects:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "1f92b015-48d2-50b5-a05a-f84df7fd8260",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 3.684905767440796,
+          "section": "Inclusion criteria",
+          "relevance_grade": 0
+        },
+        {
+          "id": "c318f5f9-2640-58a6-8ede-0ecf3de833e0",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": -0.280060350894928,
+          "section": "Specific purposes:",
+          "relevance_grade": 0
+        },
+        {
+          "id": "dc5b8929-536e-519e-b647-d8f055d46827",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": -2.2508413791656494,
+          "section": "Introduction and purpose:",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-007",
+      "query": "How often is TWB-103 applied and what is the maximum number of applications in NCT03624023?",
+      "precision_at_k": 0.8,
+      "split": "development",
+      "category": "intervention",
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.8,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "c70a28a4-0029-5e7e-9d03-dd6b69729e0a",
+        "3acc93e3-9424-5742-80e3-ae8d897af879",
+        "c90008a3-6997-5eb0-bd09-1148f51103dc",
+        "bf76a3ff-3110-51c2-a80a-3179535021dd"
+      ],
+      "returned": [
+        {
+          "id": "c70a28a4-0029-5e7e-9d03-dd6b69729e0a",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": 5.832821369171143,
+          "section": "Study Description:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "3acc93e3-9424-5742-80e3-ae8d897af879",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": 5.437994003295898,
+          "section": "Dosing",
+          "relevance_grade": 2
+        },
+        {
+          "id": "bf76a3ff-3110-51c2-a80a-3179535021dd",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": 5.381766319274902,
+          "section": "4.2 SCIENTIFIC RATIONALE FOR STUDY DESIGN",
+          "relevance_grade": 2
+        },
+        {
+          "id": "c90008a3-6997-5eb0-bd09-1148f51103dc",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": 4.696533203125,
+          "section": "4.1 OVERALL DESIGN",
+          "relevance_grade": 2
+        },
+        {
+          "id": "e7f06a44-0d7e-50f5-9ac7-f2db1b40afb5",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": 4.2140631675720215,
+          "section": "",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-008",
+      "query": "What is the primary safety endpoint in NCT03624023?",
+      "precision_at_k": 0.4,
+      "split": "development",
+      "category": "outcome",
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.2,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "34550bd5-2312-557e-92c3-217ca498f135",
+        "2c971b77-fad0-5a27-8194-9d8ca923f964",
+        "ff7749db-424c-516e-bd82-1d6dfb67af11"
+      ],
+      "returned": [
+        {
+          "id": "34550bd5-2312-557e-92c3-217ca498f135",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": 5.63763427734375,
+          "section": "Endpoints:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "2c971b77-fad0-5a27-8194-9d8ca923f964",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": 3.081869602203369,
+          "section": "9.4.2 ANALYSIS OF THE PRIMARY ENDPOINT",
+          "relevance_grade": 1
+        },
+        {
+          "id": "07d6a858-7f88-5544-acfe-33a7a1274a40",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": 0.08563391119241714,
+          "section": "Per-protocol (PP) population:",
+          "relevance_grade": 0
+        },
+        {
+          "id": "214b7422-3eff-5360-86e0-5afb59a074d6",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": 0.05557084083557129,
+          "section": "OBJECTIVES ENDPOINTS JUSTIFICATION FOR ENDPOINTS",
+          "relevance_grade": 0
+        },
+        {
+          "id": "b7043eb5-3077-5feb-af48-32962b5a4deb",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": 0.00046913325786590576,
+          "section": "Circumstances that may warrant termination or suspension include, but are not limited to:",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-009",
+      "query": "What adverse-event threshold triggers stopping the entire study in NCT03624023?",
+      "precision_at_k": 0.0,
+      "split": "development",
+      "category": "safety",
+      "expected_answerable": true,
+      "hit_at_1": false,
+      "hit_at_k": false,
+      "reciprocal_rank_at_k": 0,
+      "strict_precision_at_k": 0.0,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "51ae561b-eb28-5d83-ac5c-67e70df7c9b4",
+        "3a4f2039-8441-5b4e-a59a-1dce953c6ce6"
+      ],
+      "returned": [
+        {
+          "id": "3b005afd-781e-50da-8b39-5798ed2e19a3",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -1.1570879220962524,
+          "section": "9.4.4 SAFETY ANALYSES",
+          "relevance_grade": 0
+        },
+        {
+          "id": "a7f5be9f-72e0-5d90-bfc2-9538708d5755",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -1.9673011302947998,
+          "section": "8.4.4 ADVERSE EVENT REPORTING",
+          "relevance_grade": 0
+        },
+        {
+          "id": "2c971b77-fad0-5a27-8194-9d8ca923f964",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -2.295830249786377,
+          "section": "9.4.2 ANALYSIS OF THE PRIMARY ENDPOINT",
+          "relevance_grade": 0
+        },
+        {
+          "id": "8917c4e7-2193-5876-82d3-d56eadc8ed2f",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -2.3707056045532227,
+          "section": "8.4.5 SERIOUS ADVERSE EVENT REPORTING",
+          "relevance_grade": 0
+        },
+        {
+          "id": "702318f6-bc44-58fe-ba43-19dc2c950e42",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -3.49407696723938,
+          "section": "8.2.10 ASSESSMENT OF ADVERSE EVENT",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-013",
+      "query": "What is the minimum participant age in NCT02001051?",
+      "precision_at_k": 0.4,
+      "split": "development",
+      "category": "eligibility",
+      "expected_answerable": true,
+      "hit_at_1": false,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 0.5,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "a080d6ad-1a62-5ecf-abcc-e33e98f6aea9",
+        "a0fbaa66-5176-5132-bc83-4bdc1ad6889a"
+      ],
+      "returned": [
+        {
+          "id": "8daa11f8-173c-517d-93f2-53147131092e",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -5.8688249588012695,
+          "section": "8.2 PARTICIPATION OF CHILDREN",
+          "relevance_grade": 0
+        },
+        {
+          "id": "a080d6ad-1a62-5ecf-abcc-e33e98f6aea9",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -6.041128158569336,
+          "section": "2.1.1 Inclusion Criteria",
+          "relevance_grade": 2
+        },
+        {
+          "id": "a0fbaa66-5176-5132-bc83-4bdc1ad6889a",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -7.155095100402832,
+          "section": "Eligibility:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "ab691dab-ad9c-5b98-8eab-e3599c20314b",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -7.596551895141602,
+          "section": "",
+          "relevance_grade": 0
+        },
+        {
+          "id": "d6f70403-be4d-5ae1-83b7-da74a74cd601",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -7.725573539733887,
+          "section": "",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-014",
+      "query": "What adrenal-neoplasm size limit is stated in the eligibility criteria of NCT02001051?",
+      "precision_at_k": 0.6,
+      "split": "development",
+      "category": "eligibility",
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "6bbb8688-bc36-5002-8042-4b76a4f31cc4",
+        "fdd01171-446a-5e46-826c-5a844225bfc8",
+        "a0fbaa66-5176-5132-bc83-4bdc1ad6889a"
+      ],
+      "returned": [
+        {
+          "id": "fdd01171-446a-5e46-826c-5a844225bfc8",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": 4.125467300415039,
+          "section": "2.1.1 Inclusion Criteria",
+          "relevance_grade": 2
+        },
+        {
+          "id": "a0fbaa66-5176-5132-bc83-4bdc1ad6889a",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": 4.108965873718262,
+          "section": "Eligibility:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "6bbb8688-bc36-5002-8042-4b76a4f31cc4",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -0.8947843313217163,
+          "section": "1.2 BACKGROUND AND RATIONALE",
+          "relevance_grade": 1
+        },
+        {
+          "id": "fb3adba3-79ee-5a5b-9639-916eedd973d4",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -2.795994520187378,
+          "section": "1.2 BACKGROUND AND RATIONALE",
+          "relevance_grade": 0
+        },
+        {
+          "id": "922c8c4b-e8ab-5389-ba21-5a99f5484666",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -3.1437172889709473,
+          "section": "2.1.2 Exclusion Criteria",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-015",
+      "query": "What cortisol suppression threshold is set for the overnight low-dose dexamethasone tests in NCT02001051?",
+      "precision_at_k": 0.6,
+      "split": "development",
+      "category": "assessment",
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.4,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "aec16160-56d3-5cf4-9acf-3ff767c23971",
+        "d43f8323-4612-5603-a8dd-3bdceeca7d94",
+        "ce509d91-f322-5737-9f78-48c100534960"
+      ],
+      "returned": [
+        {
+          "id": "aec16160-56d3-5cf4-9acf-3ff767c23971",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": 8.964067459106445,
+          "section": "2.5.6.6 Low dose dexamethasone suppression test",
+          "relevance_grade": 2
+        },
+        {
+          "id": "ce509d91-f322-5737-9f78-48c100534960",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": 8.919914245605469,
+          "section": "2.2.4.6 Low dose dexamethasone suppression test",
+          "relevance_grade": 2
+        },
+        {
+          "id": "d43f8323-4612-5603-a8dd-3bdceeca7d94",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": 3.0375707149505615,
+          "section": "",
+          "relevance_grade": 1
+        },
+        {
+          "id": "d9174636-81fd-53d2-93ce-0d6e7bcf0029",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": 1.5285850763320923,
+          "section": "",
+          "relevance_grade": 0
+        },
+        {
+          "id": "7f12a7d6-0715-5a74-8f9f-2c01ef837ae7",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -0.04842647910118103,
+          "section": "",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-019",
+      "query": "What ABI interval is classified as mild to moderate disease in the analysis plan of NCT03161327?",
+      "precision_at_k": 0.2,
+      "split": "development",
+      "category": "assessment",
+      "expected_answerable": true,
+      "hit_at_1": false,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 0.5,
+      "strict_precision_at_k": 0.2,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "63dd4144-2955-5832-a3fd-c983bfd78a2c"
+      ],
+      "returned": [
+        {
+          "id": "ad4fb18b-b177-5879-a0ee-e5b36520f686",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -0.6379470825195312,
+          "section": "Protocol Title:",
+          "relevance_grade": 0
+        },
+        {
+          "id": "63dd4144-2955-5832-a3fd-c983bfd78a2c",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -3.0228397846221924,
+          "section": "Protocol Title:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "b52bf894-14a6-5748-ab1f-afafdf8752c6",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -4.232168197631836,
+          "section": "Protocol Title:",
+          "relevance_grade": 0
+        },
+        {
+          "id": "ef967491-4a3e-5708-a0ef-98327969ed0f",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -4.809523582458496,
+          "section": "Protocol Title:",
+          "relevance_grade": 0
+        },
+        {
+          "id": "254adc08-e0fd-5a74-8308-3681ba5faf32",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -4.942512512207031,
+          "section": "Protocol Title:",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-020",
+      "query": "What gold-standard procedure is used to confirm a positive ABI in NCT03161327?",
+      "precision_at_k": 0.6,
+      "split": "development",
+      "category": "assessment",
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.6,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "992da8f3-32f7-56b3-88ae-88966fe5a8dd",
+        "56fe7c93-f8b4-5ae9-9472-64b369a36615",
+        "63dd4144-2955-5832-a3fd-c983bfd78a2c"
+      ],
+      "returned": [
+        {
+          "id": "992da8f3-32f7-56b3-88ae-88966fe5a8dd",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": 3.2053041458129883,
+          "section": "Primary aim:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "63dd4144-2955-5832-a3fd-c983bfd78a2c",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": 1.2560138702392578,
+          "section": "Protocol Title:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "56fe7c93-f8b4-5ae9-9472-64b369a36615",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -0.5424467325210571,
+          "section": "Protocol Title:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "ad4fb18b-b177-5879-a0ee-e5b36520f686",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -1.7646145820617676,
+          "section": "Protocol Title:",
+          "relevance_grade": 0
+        },
+        {
+          "id": "c18c9a7a-ddab-5720-a8cb-777690734906",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -1.829277515411377,
+          "section": "Protocol Title:",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-021",
+      "query": "What increase in sample size was requested in the amendment included with NCT03161327?",
+      "precision_at_k": 0.2,
+      "split": "development",
+      "category": "enrollment",
+      "expected_answerable": true,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank_at_k": 1.0,
+      "strict_precision_at_k": 0.2,
+      "no_evidence_returned": false,
+      "relevant_point_ids": [
+        "5131e8c2-8c6d-597e-b84d-98ef57081229"
+      ],
+      "returned": [
+        {
+          "id": "5131e8c2-8c6d-597e-b84d-98ef57081229",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": 1.7241201400756836,
+          "section": "NOTE:",
+          "relevance_grade": 2
+        },
+        {
+          "id": "ce502276-cbab-5f16-a8ce-b9b95d0a4ac5",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -9.249353408813477,
+          "section": "REVIEWER(S) ASSIGNED",
+          "relevance_grade": 0
+        },
+        {
+          "id": "68c7ec8c-7bc4-56ef-ad31-232a044aec55",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -9.45482063293457,
+          "section": "FORM CREATED",
+          "relevance_grade": 0
+        },
+        {
+          "id": "24ec9628-e3fc-5c53-9e74-74146eaaf7bd",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -9.682717323303223,
+          "section": "REVIEWER(S) ASSIGNED",
+          "relevance_grade": 0
+        },
+        {
+          "id": "57a9cf12-9b1c-52a5-9e5c-041b7909b2c1",
+          "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+          "score": -9.728374481201172,
+          "section": "REVIEWER(S) ASSIGNED",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "missing-trial-001",
+      "query": "What inclusion criteria are available in the indexed corpus for NCT00000000?",
+      "precision_at_k": null,
+      "split": "development",
+      "category": "missing_trial_control",
+      "expected_answerable": false,
+      "hit_at_1": false,
+      "hit_at_k": false,
+      "reciprocal_rank_at_k": 0,
+      "strict_precision_at_k": null,
+      "no_evidence_returned": true,
+      "relevant_point_ids": [],
+      "returned": []
+    },
+    {
+      "id": "missing-trial-003",
+      "query": "What inclusion criteria are available in the indexed corpus for NCT00000001?",
+      "precision_at_k": null,
+      "split": "development",
+      "category": "missing_trial_control",
+      "expected_answerable": false,
+      "hit_at_1": false,
+      "hit_at_k": false,
+      "reciprocal_rank_at_k": 0,
+      "strict_precision_at_k": null,
+      "no_evidence_returned": true,
+      "relevant_point_ids": [],
+      "returned": []
+    }
+  ],
+  "experiment": {
+    "index_path": "../data/qdrant-v4b-sections",
+    "chunking": "sections-v4b",
+    "settings": {
+      "candidates": 60,
+      "hybrid": true,
+      "noise": true,
+      "local_exact": true,
+      "strip_nct": true
+    },
+    "device": "cpu",
+    "dataset_validation": {
+      "status": "PASS",
+      "questions": 14,
+      "answerable_questions": 12,
+      "missing_trial_controls": 2,
+      "original_pdfs_verified": 4,
+      "pdf_reference_spans_verified": 20,
+      "unique_judged_passages_verified": 55,
+      "question_passage_judgments": 63,
+      "reviewer_type": "AI",
+      "clinician_validated": false,
+      "cloud_requests_made": 0
+    },
+    "heldout_retrieved": false
+  }
+}

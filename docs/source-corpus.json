@@ -1,0 +1,1359 @@
+{
+  "source": "ClinicalTrials.gov API v2 and public protocol CDN",
+  "condition": "diabetes",
+  "distinct_downloaded_pdfs": 150,
+  "physical_pdf_pages": 10775,
+  "sources": [
+    {
+      "nct_id": "NCT02904512",
+      "title": "Inpatient Diabetes Mellitus (DM) Management With Continuous Glucose Monitoring Devices, a Pilot Study.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/12/NCT02904512/Prot_SAP_000.pdf",
+      "relative_path": "NCT02904512/Prot_SAP_000.pdf",
+      "sha256": "a3e8cca04eb5d3f2eb92e6dc03c8e4ecb39a49414df6ec5d1548d5c128e0e303",
+      "bytes": 315876,
+      "pages": 9
+    },
+    {
+      "nct_id": "NCT07965997",
+      "title": "Intermittent Theta-Burst Stimulation (iTBS) Treatment in Patients With Diabetic Peripheral Neuropathic Pain (DPNP)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/97/NCT07965997/Prot_SAP_000.pdf",
+      "relative_path": "NCT07965997/Prot_SAP_000.pdf",
+      "sha256": "a7a0d9d31f68bcc9298801379ec00d12922dfd564bf2a85ba54a024a9e38a7a5",
+      "bytes": 782203,
+      "pages": 26
+    },
+    {
+      "nct_id": "NCT05925920",
+      "title": "A First in Human, Single Center, Single Dose, Randomized, Placebo-controlled, Dose, Escalating Study to Evaluate Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of Subcutaneously Administered ENT-03S for the Treatment of Obesity and Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/20/NCT05925920/Prot_SAP_000.pdf",
+      "relative_path": "NCT05925920/Prot_SAP_000.pdf",
+      "sha256": "d3cfd7fa51fa1e617ec56bd8afb2ee1b70931d30d276dcbad173e220e3bc5b6f",
+      "bytes": 917329,
+      "pages": 62
+    },
+    {
+      "nct_id": "NCT06914154",
+      "title": "Emulation of the SUMMIT Heart Failure Trial in Healthcare Claims Data",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/54/NCT06914154/Prot_SAP_001.pdf",
+      "relative_path": "NCT06914154/Prot_SAP_001.pdf",
+      "sha256": "69cc2e9cd4176448ee56c58b3c3060c9aef71f9b56945695595789fbe2245cfd",
+      "bytes": 11226535,
+      "pages": 1384
+    },
+    {
+      "nct_id": "NCT06659679",
+      "title": "Emulation of the Effects of Oral Semaglutide on Cardiovascular Outcomes in Individuals With Type 2 Diabetes: PIONEER6 Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/79/NCT06659679/Prot_SAP_002.pdf",
+      "relative_path": "NCT06659679/Prot_SAP_002.pdf",
+      "sha256": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+      "bytes": 3617428,
+      "pages": 646
+    },
+    {
+      "nct_id": "NCT04705779",
+      "title": "The HARMONY Study: A Culturally-relevant, Randomized-controlled, Stress Management Intervention to Reduce Cardiometabolic Risk in African American Women",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/79/NCT04705779/Prot_SAP_001.pdf",
+      "relative_path": "NCT04705779/Prot_SAP_001.pdf",
+      "sha256": "5053823d8e86d4627076c5a2b557e3a75b4b7d70f22eec0f1c21d591a6f4904c",
+      "bytes": 843806,
+      "pages": 62
+    },
+    {
+      "nct_id": "NCT03268005",
+      "title": "Efficacy and Safety of Fast-acting Insulin Aspart Compared to NovoRapid\u00ae Both in Combination With Insulin Degludec With or Without Metformin in Adults With Type 2 Diabetes (Onset\u00ae 9)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/05/NCT03268005/Prot_000.pdf",
+      "relative_path": "NCT03268005/Prot_000.pdf",
+      "sha256": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+      "bytes": 1881358,
+      "pages": 253
+    },
+    {
+      "nct_id": "NCT04233229",
+      "title": "Evaluation of a Closed-loop Insulin Delivery System at Home With Tailored Home Care Services in Poorly Controlled Type 2 Diabetes: a Randomized Controlled Trial vs Usual Care",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/29/NCT04233229/Prot_SAP_000.pdf",
+      "relative_path": "NCT04233229/Prot_SAP_000.pdf",
+      "sha256": "d7d9d6b9eb06d2c9cf176fb5834dfce0d0615edb23b2e1cfc074c29896dcb3ee",
+      "bytes": 18878869,
+      "pages": 155
+    },
+    {
+      "nct_id": "NCT04633642",
+      "title": "Cellular Proliferation, Dermal Repair, and Microbiological Effectiveness of Ultrasound Assisted Wound Debridement (UAW) Versus Standard Wound Treatment in Complicated Diabetic Foot Ulcers (DFU): A Randomized Controlled Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT04633642/Prot_SAP_000.pdf",
+      "relative_path": "NCT04633642/Prot_SAP_000.pdf",
+      "sha256": "a4ccf215fe233641005e3c9951cf985851ccfc9a178c882dbf08035f4c7c500e",
+      "bytes": 78636,
+      "pages": 9
+    },
+    {
+      "nct_id": "NCT01837069",
+      "title": "Optimization of Pre-surgical Testing With an Intensive Multifactorial Intervention to MinimiZe Cardiovascular Events in Orthopedic Surgery",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/69/NCT01837069/Prot_SAP_000.pdf",
+      "relative_path": "NCT01837069/Prot_SAP_000.pdf",
+      "sha256": "1c6eb7bf0b2675346903e3793a9b704f69bc88d53c90256f248043ccb732a4d2",
+      "bytes": 477859,
+      "pages": 29
+    },
+    {
+      "nct_id": "NCT06494722",
+      "title": "Evaluating the Feasibility of Type 1 Diabetes Education and Support (T1DES) Intervention to Improve Diabetes Distress Among Black Young Adults",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/22/NCT06494722/Prot_000.pdf",
+      "relative_path": "NCT06494722/Prot_000.pdf",
+      "sha256": "4c510acc8dfcdefc00f5c15cdc04922e9bc1861026a66ce9f1e05756ec7aa3a3",
+      "bytes": 750490,
+      "pages": 32
+    },
+    {
+      "nct_id": "NCT02457897",
+      "title": "Thyroid Hormone to Induce Non-Insulin Mediated Glucose Disposal in Patients With Insulin Receptor Mutations",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/97/NCT02457897/Prot_SAP_000.pdf",
+      "relative_path": "NCT02457897/Prot_SAP_000.pdf",
+      "sha256": "ff1804295e7e14e3a0ae8b9ae1acbe048ef9978ac2a277528633ba6dcda88d18",
+      "bytes": 527563,
+      "pages": 26
+    },
+    {
+      "nct_id": "NCT05188703",
+      "title": "Undiagnosed Diabetic Retinopathy: Using Participatory Science to Design an Intervention for Patients at High-Risk for Blindness",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT05188703/Prot_SAP_000.pdf",
+      "relative_path": "NCT05188703/Prot_SAP_000.pdf",
+      "sha256": "ffaf7202a81cfe513757999feb35c41e1d04f211f106c5a61d02d03eb9266a93",
+      "bytes": 324342,
+      "pages": 34
+    },
+    {
+      "nct_id": "NCT04193566",
+      "title": "Acute Effects of Sodium-glucose Cotransporter-2 Inhibition on Renal Oxygenation and Autonomic Function in Type 1 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT04193566/Prot_SAP_000.pdf",
+      "relative_path": "NCT04193566/Prot_SAP_000.pdf",
+      "sha256": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+      "bytes": 569781,
+      "pages": 33
+    },
+    {
+      "nct_id": "NCT02233088",
+      "title": "A Pilot Study of a Lifestyle Intervention on the Metabolic Syndrome",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/88/NCT02233088/Prot_ICF_000.pdf",
+      "relative_path": "NCT02233088/Prot_ICF_000.pdf",
+      "sha256": "682f052ef4e064778af131d49f037d138be7fa02e3d56d49829132776dc7db6f",
+      "bytes": 157876,
+      "pages": 6
+    },
+    {
+      "nct_id": "NCT03977727",
+      "title": "An Exploratory, Single-center, Randomized, Open Label, Active-control, Cross-over Trial Comparing the Efficacy and Safety of Continuous Subcutaneous Insulin Infusion of Faster-acting Insulin Aspart (Fiasp\u00ae) Compared to NovoLog\u00ae Used in the Medtronic 670G Closed Loop System in Adults With Type 1 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03977727/Prot_SAP_000.pdf",
+      "relative_path": "NCT03977727/Prot_SAP_000.pdf",
+      "sha256": "37dd0273556e27c359b9aedd8e45d3687348a65db8a668a3c0f77ed25afa414d",
+      "bytes": 483228,
+      "pages": 40
+    },
+    {
+      "nct_id": "NCT04230694",
+      "title": "Continuous Glucose Monitoring of Hospitalized Patients With Diabetes: A Pilot Study to Establish Evidence",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/94/NCT04230694/Prot_001.pdf",
+      "relative_path": "NCT04230694/Prot_001.pdf",
+      "sha256": "2bce57938196bd1cf4df192b2cdcc36279a3bebd3daeceb63e672a5284877906",
+      "bytes": 461316,
+      "pages": 15
+    },
+    {
+      "nct_id": "NCT05441072",
+      "title": "Validation of Bulbicam for Use on Patient Suffering From Diabetic Retinopathy (DR) and Age-related Macular Degeneration (AMD)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/72/NCT05441072/Prot_ICF_000.pdf",
+      "relative_path": "NCT05441072/Prot_ICF_000.pdf",
+      "sha256": "e21ad2b00b30b9f9f4391037a3d6a09b3d369decb96649d3832026bde107a97b",
+      "bytes": 1388377,
+      "pages": 65
+    },
+    {
+      "nct_id": "NCT05367024",
+      "title": "Broccoli Effect on Glycated Haemoglobin (HbA1c) - BETA Study, A Randomised Double-blinded Crossover Study",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/24/NCT05367024/Prot_SAP_000.pdf",
+      "relative_path": "NCT05367024/Prot_SAP_000.pdf",
+      "sha256": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+      "bytes": 2263607,
+      "pages": 42
+    },
+    {
+      "nct_id": "NCT02324842",
+      "title": "Effect of Combined Incretin-Based Therapy Plus Canagliflozin on Glycemic Control and the Compensatory Rise in Hepatic Glucose Production in Type 2 Diabetic Patients",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT02324842/Prot_SAP_000.pdf",
+      "relative_path": "NCT02324842/Prot_SAP_000.pdf",
+      "sha256": "77b1d43835826a6b142e15f8d672b427277bdfc7681870dd1e65cd6bc74496f8",
+      "bytes": 706562,
+      "pages": 45
+    },
+    {
+      "nct_id": "NCT02556554",
+      "title": "A Single-center, Prospective, 'Open-label,' Investigator-initiated Pilot Study Evaluating the Role of Continuous Glucose Monitor (CGM) Use Either Alone or With Remote Monitoring Capabilities in Pregnancy Associated With Type 1 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/54/NCT02556554/Prot_SAP_000.pdf",
+      "relative_path": "NCT02556554/Prot_SAP_000.pdf",
+      "sha256": "fac61d40a4513d28bef5af05fc2a9970b8a05a71e3ce47c234fdbb5f6feccab9",
+      "bytes": 333031,
+      "pages": 31
+    },
+    {
+      "nct_id": "NCT04591015",
+      "title": "Dulce Digital-COVID Aware (DD-CA) Discharge Texting Platform for US/Mexico Border Hispanics With Diabetes + COVID-19",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/15/NCT04591015/Prot_SAP_001.pdf",
+      "relative_path": "NCT04591015/Prot_SAP_001.pdf",
+      "sha256": "53bac7f957a6ab65ec008ecf4ea2a27d0f3b7ad37d846288bdc3820433277633",
+      "bytes": 382802,
+      "pages": 5
+    },
+    {
+      "nct_id": "NCT04160988",
+      "title": "A Single-center, Retrospective Study to Evaluate the Clinical Performance of Artificial Intelligence Medical Assisted Diagnostic Software (VeriSee DR) for Screening of Diabetic Retinopathy in Patients With Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/88/NCT04160988/Prot_000.pdf",
+      "relative_path": "NCT04160988/Prot_000.pdf",
+      "sha256": "a747acaf4d7af4451c3e1536bcbf116156d6300ec5444ea7eca96d946846a84a",
+      "bytes": 589472,
+      "pages": 3
+    },
+    {
+      "nct_id": "NCT01650259",
+      "title": "Post Marketing Surveillance on Long Term Drug Use of Trazenta\u00ae Tablets in Patients With Type 2 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT01650259/Prot_000.pdf",
+      "relative_path": "NCT01650259/Prot_000.pdf",
+      "sha256": "804dca3f96d5d429b20f900dd2721976c5249951b995ba406d6f573ecc0db4c6",
+      "bytes": 584749,
+      "pages": 48
+    },
+    {
+      "nct_id": "NCT07774780",
+      "title": "Oral Galactose as a Substrate for Post-Exercise Skeletal Muscle Glycogen Repletion in Individuals With Type 1 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/80/NCT07774780/Prot_000.pdf",
+      "relative_path": "NCT07774780/Prot_000.pdf",
+      "sha256": "39f5cee13d272f264384954aa1eb246b8695b7a1d9b19a39311ea2b992f8570c",
+      "bytes": 2429489,
+      "pages": 17
+    },
+    {
+      "nct_id": "NCT07774780",
+      "title": "Oral Galactose as a Substrate for Post-Exercise Skeletal Muscle Glycogen Repletion in Individuals With Type 1 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/80/NCT07774780/Prot_001.pdf",
+      "relative_path": "NCT07774780/Prot_001.pdf",
+      "sha256": "4b8ed3f59a3e6b1538c90ca6af89517e7f420365bd22ef9ac5d1c9f7dd2628a8",
+      "bytes": 1587930,
+      "pages": 17
+    },
+    {
+      "nct_id": "NCT03416270",
+      "title": "ERtugliflozin triAl in DIabetes With Preserved or Reduced ejeCtion FrAcTion mEchanistic Evaluation in Heart Failure: \"ERADICATE-HF\"",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT03416270/Prot_000.pdf",
+      "relative_path": "NCT03416270/Prot_000.pdf",
+      "sha256": "0549b8245db57a7829f4caa64b8e087139e221c312a2a3ec0a367f39b75f5a05",
+      "bytes": 687173,
+      "pages": 45
+    },
+    {
+      "nct_id": "NCT02239354",
+      "title": "A Prospective, Multicenter, Open-Label, First-in-Human Phase 1/2 Study With Two Cohorts to Evaluate the Safety, Tolerability, and Efficacy of Various Doses of VC-01\u2122 Combination Product in Subjects With Type 1 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/54/NCT02239354/Prot_SAP_000.pdf",
+      "relative_path": "NCT02239354/Prot_SAP_000.pdf",
+      "sha256": "5514510a26f0d1914a6f4feb197a014d45f156df7b4708917d507b4fd0425937",
+      "bytes": 935333,
+      "pages": 101
+    },
+    {
+      "nct_id": "NCT02510664",
+      "title": "Promoting Resilience in Youth With Type 1 Diabetes: Pilot of Strengths-Based Family Intervention to Improve Diabetes Outcomes (Diabetes Strengths Study)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/64/NCT02510664/Prot_SAP_000.pdf",
+      "relative_path": "NCT02510664/Prot_SAP_000.pdf",
+      "sha256": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+      "bytes": 139843,
+      "pages": 11
+    },
+    {
+      "nct_id": "NCT03653091",
+      "title": "Randomized, Double-Blind, Sham-Controlled, Prospective, Multi-Center Pilot Study to Evaluate the Safety and Effectiveness of Duodenal Mucosal Resurfacing Using the Revita\u2122 System in the Treatment of Type 2 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/91/NCT03653091/Prot_000.pdf",
+      "relative_path": "NCT03653091/Prot_000.pdf",
+      "sha256": "7a43a8029c7f5e2430f81a39eabc900abee1852b904ab03396c198ad802cb422",
+      "bytes": 1411225,
+      "pages": 97
+    },
+    {
+      "nct_id": "NCT02871882",
+      "title": "Effect of Delayed-Release Bile Acid on Insulin Sensitivity, Gastric Emptying and Body Weight in Overweight or Obese Patients With Type 2 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/82/NCT02871882/Prot_SAP_000.pdf",
+      "relative_path": "NCT02871882/Prot_SAP_000.pdf",
+      "sha256": "10abfe2d01143c3953694268038f2fe416bef3fd1fcabf4a0eabc53ca0ad1874",
+      "bytes": 1469895,
+      "pages": 26
+    },
+    {
+      "nct_id": "NCT03377699",
+      "title": "A Trial Comparing the Effect and Safety of Insulin Degludec Versus Insulin Detemir, Both in Combination With Insulin Aspart, in the Treatment of Pregnant Women With Type 1 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/99/NCT03377699/Prot_000.pdf",
+      "relative_path": "NCT03377699/Prot_000.pdf",
+      "sha256": "9c75fca303e216e8e83f9b291968e428cce077432b80b89d4b896a7875867e7f",
+      "bytes": 23623865,
+      "pages": 133
+    },
+    {
+      "nct_id": "NCT06234787",
+      "title": "Continuous Subcutaneous Glucose Monitoring: A Descriptive Study of Its Use in Critical Patients",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/87/NCT06234787/Prot_002.pdf",
+      "relative_path": "NCT06234787/Prot_002.pdf",
+      "sha256": "34d91b7db265db17104d5c72073e6261db953fcd5ee2a313d616973f711ae62f",
+      "bytes": 303010,
+      "pages": 12
+    },
+    {
+      "nct_id": "NCT04190849",
+      "title": "The European Paediatric Non-alcoholic Fatty Liver Disease Registry (EU-PNAFLD): a Prospective, Longitudinal Follow-up of Children With Non-alcoholic Fatty Liver Disease",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/49/NCT04190849/Prot_000.pdf",
+      "relative_path": "NCT04190849/Prot_000.pdf",
+      "sha256": "3710f158fa018905d1f14e757e814a7c4b3e8d67bc3fdf0cc21d9ee3ecaeaf71",
+      "bytes": 553360,
+      "pages": 11
+    },
+    {
+      "nct_id": "NCT02670915",
+      "title": "Efficacy and Safety of Faster-acting Insulin Aspart Compared to NovoRapid\u00ae Both in Combination With Insulin Degludec in Children and Adolescents With Type 1 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/15/NCT02670915/Prot_000.pdf",
+      "relative_path": "NCT02670915/Prot_000.pdf",
+      "sha256": "641c7525335749c132e001424f7bf94e22b1db02f44c86968273a7f2d91b1817",
+      "bytes": 1942085,
+      "pages": 196
+    },
+    {
+      "nct_id": "NCT07619508",
+      "title": "Comparative Effectiveness of Tirzepatide and Semaglutide in Patients at Cardiovascular Risk With Overweight or Obesity But Without Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/08/NCT07619508/Prot_000.pdf",
+      "relative_path": "NCT07619508/Prot_000.pdf",
+      "sha256": "bab1833c4ffce8d26f7c6ad0c0e765f0a5dcb0dcab6022cba8b84d4ab0c09a0d",
+      "bytes": 4201474,
+      "pages": 499
+    },
+    {
+      "nct_id": "NCT06710340",
+      "title": "Influence of Acute Nut Intake on the Effects of High Saturated Fat Meals in Obese Diabetic Women",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT06710340/Prot_000.pdf",
+      "relative_path": "NCT06710340/Prot_000.pdf",
+      "sha256": "8daae8aad601623e6e155cd3801a4a4c78749dc3fad95675e472d8322dfd3af1",
+      "bytes": 690771,
+      "pages": 17
+    },
+    {
+      "nct_id": "NCT06334042",
+      "title": "Examination of the Effects of Chromium Levels on Glucose Metabolism, Lipid Metabolism, Morbidity and Mortality Rates in Patients Followed in Intensive Care Unit",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT06334042/Prot_SAP_000.pdf",
+      "relative_path": "NCT06334042/Prot_SAP_000.pdf",
+      "sha256": "52e6b9a71ee99eb2c469f9b4f76bde1ca2c1421e33f344cb8ce4b6e705e881dc",
+      "bytes": 158680,
+      "pages": 5
+    },
+    {
+      "nct_id": "NCT04515576",
+      "title": "Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Multiple-Ascending Subcutaneous Doses of LY3493269 in Patients With Type 2 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/76/NCT04515576/Prot_000.pdf",
+      "relative_path": "NCT04515576/Prot_000.pdf",
+      "sha256": "8058e2ab3e21434470394d73b266944a3e242e3f532eb519afb448dfc0117545",
+      "bytes": 6456862,
+      "pages": 101
+    },
+    {
+      "nct_id": "NCT03804879",
+      "title": "A Randomized Patient-and-physician Blinded, Placebo-controlled, 24-week Study to Assess the Safety, Tolerability and Efficacy of LMB763 in Patients With Diabetic Nephropathy",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/79/NCT03804879/Prot_000.pdf",
+      "relative_path": "NCT03804879/Prot_000.pdf",
+      "sha256": "7b2eea85262d1187782e231c11c333b785156156629e151f143dd9760e5485e7",
+      "bytes": 1031928,
+      "pages": 85
+    },
+    {
+      "nct_id": "NCT05610111",
+      "title": "Adaptive Biobehavioral Control (ABC) in a Closed-Loop System: A Randomized Crossover Clinical Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/11/NCT05610111/Prot_001.pdf",
+      "relative_path": "NCT05610111/Prot_001.pdf",
+      "sha256": "13a918db61f3444b153f245f3aeeb7b20ab9b3c9728da39059e425d0c596b36f",
+      "bytes": 1406938,
+      "pages": 59
+    },
+    {
+      "nct_id": "NCT05337306",
+      "title": "Increasing Health Equity Through In-The-Moment Reading Assistance for Adults With Diabetes Served at Community Health Centers",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT05337306/Prot_SAP_ICF_000.pdf",
+      "relative_path": "NCT05337306/Prot_SAP_ICF_000.pdf",
+      "sha256": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+      "bytes": 4172284,
+      "pages": 146
+    },
+    {
+      "nct_id": "NCT03457818",
+      "title": "Therapy of the Skeletal Disease of Type 2 Diabetes With Denosumab",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT03457818/Prot_SAP_001.pdf",
+      "relative_path": "NCT03457818/Prot_SAP_001.pdf",
+      "sha256": "728a5f64d196c6f62718586d394ce2ba9d16e1e8acaef250a75436ea776fea97",
+      "bytes": 112437,
+      "pages": 2
+    },
+    {
+      "nct_id": "NCT04025762",
+      "title": "An Open-label, Multi-centre, Randomised, Two-period, Crossover Study to Assess the Efficacy, Safety and Utility of 16 Week Day and Night Automated Closed-loop Glucose Control Under Free Living Conditions Compared to Sensor Augmented Insulin Pump Therapy in Older Adults With Type 1 Diabetes.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/62/NCT04025762/Prot_000.pdf",
+      "relative_path": "NCT04025762/Prot_000.pdf",
+      "sha256": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+      "bytes": 1033843,
+      "pages": 75
+    },
+    {
+      "nct_id": "NCT03687827",
+      "title": "A Randomised, Cross-over, Open-label, Multi-centre Trial Comparing the Effect of Insulin Degludec and Insulin Glargine 100U/mL, With or Without OADs in Subjects With Type 2 Diabetes Using Flash Glucose Monitoring",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03687827/Prot_000.pdf",
+      "relative_path": "NCT03687827/Prot_000.pdf",
+      "sha256": "eef87e6c2ffb774ad5613c8bda3fefd349befdcc4cbb6682abf1f29338de1ace",
+      "bytes": 711399,
+      "pages": 71
+    },
+    {
+      "nct_id": "NCT04552470",
+      "title": "AN 8-WEEK PHASE 1, RANDOMIZED, DOUBLE-BLIND, SPONSOR-OPEN, PLACEBO-CONTROLLED, PARALLEL GROUP STUDY TO EVALUATE THE SAFETY, TOLERABILITY, PHARMACOKINETICS, AND PHARMACODYNAMICS OF TWICE DAILY PF-06882961 ADMINISTRATION IN JAPANESE ADULTS WITH TYPE 2 DIABETES MELLITUS",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT04552470/Prot_000.pdf",
+      "relative_path": "NCT04552470/Prot_000.pdf",
+      "sha256": "93f73855c0f1293cffe53e56ad3a94f9ab72048de25f45ba51136d6f9d935c35",
+      "bytes": 14016046,
+      "pages": 105
+    },
+    {
+      "nct_id": "NCT03960424",
+      "title": "Diabetes Management Program for Hispanic/Latino",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/24/NCT03960424/Prot_SAP_004.pdf",
+      "relative_path": "NCT03960424/Prot_SAP_004.pdf",
+      "sha256": "07efdb24cc5a495b673f30d8c93d477377cac2215a224f27ae939449ac432788",
+      "bytes": 1118234,
+      "pages": 37
+    },
+    {
+      "nct_id": "NCT03118050",
+      "title": "Identifying Therapeutic Targets of Accelerated Sarcopenia",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03118050/Prot_000.pdf",
+      "relative_path": "NCT03118050/Prot_000.pdf",
+      "sha256": "c1b78314b1d6a6ae43795411de5023d39e786d7b53b571e342302dc29434f069",
+      "bytes": 351629,
+      "pages": 17
+    },
+    {
+      "nct_id": "NCT03118050",
+      "title": "Identifying Therapeutic Targets of Accelerated Sarcopenia",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03118050/Prot_SAP_001.pdf",
+      "relative_path": "NCT03118050/Prot_SAP_001.pdf",
+      "sha256": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+      "bytes": 616486,
+      "pages": 18
+    },
+    {
+      "nct_id": "NCT03596450",
+      "title": "Long Term Comparative Effectiveness of Once Weekly Semaglutide Versus Standard of Care in a Real World Adult US Population With Type 2 Diabetes - a Randomized Pragmatic Clinical Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03596450/Prot_002.pdf",
+      "relative_path": "NCT03596450/Prot_002.pdf",
+      "sha256": "de19b0d5d05ca3c3f3ff21e82ea0f1fafba78c9841b32783def5044c485d2bd6",
+      "bytes": 2456193,
+      "pages": 226
+    },
+    {
+      "nct_id": "NCT06845891",
+      "title": "Estudio cl\u00ednico: Analisis de Control Glucemico y Satisfaccion Con un Cap Conectado en Pacientes Con dm Tipo 1",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/91/NCT06845891/Prot_SAP_000.pdf",
+      "relative_path": "NCT06845891/Prot_SAP_000.pdf",
+      "sha256": "528ab6e4878de1311f98e0b360d3c0972c23593b81f56a2843266aebd80a6285",
+      "bytes": 247408,
+      "pages": 4
+    },
+    {
+      "nct_id": "NCT03547960",
+      "title": "The Use of Soluble Fibre for the Prevention of Gestational Diabetes Among High-risk Women. A Pilot Study.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/60/NCT03547960/Prot_SAP_000.pdf",
+      "relative_path": "NCT03547960/Prot_SAP_000.pdf",
+      "sha256": "61148e4fe822ed8883425e14566f0af16c25e976c8b420a52871a825c4e4847e",
+      "bytes": 391642,
+      "pages": 22
+    },
+    {
+      "nct_id": "NCT05613920",
+      "title": "Dietary Management of Gestational Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/20/NCT05613920/Prot_SAP_ICF_000.pdf",
+      "relative_path": "NCT05613920/Prot_SAP_ICF_000.pdf",
+      "sha256": "e548c440a406e6e1780b00de855a147be404f3fdca4f602e029e20263340fe1c",
+      "bytes": 123832,
+      "pages": 4
+    },
+    {
+      "nct_id": "NCT06340854",
+      "title": "A Study to Evaluate the Efficacy and Safety of Once-weekly Insulin Icodec When Switching From Daily Basal Insulins Compared to Once-daily Insulin Glargine U100 in Adults With Type 2 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/54/NCT06340854/Prot_000.pdf",
+      "relative_path": "NCT06340854/Prot_000.pdf",
+      "sha256": "7fd2700d5b0c7878392cbaec9c9f075a53f83ab7d88f310e4acdfedfc939f08a",
+      "bytes": 1484052,
+      "pages": 116
+    },
+    {
+      "nct_id": "NCT05254002",
+      "title": "A Parallel-group Treatment, Phase 2, Double-blind, Three-arm Study to Assess Efficacy and Safety of Finerenone Plus Empagliflozin Compared With Either Finerenone or Empagliflozin Alone in Participants With Chronic Kidney Disease and Type 2 Diabetes.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/02/NCT05254002/Prot_000.pdf",
+      "relative_path": "NCT05254002/Prot_000.pdf",
+      "sha256": "1d033e11283f481376a1a012d7ef4d50a56577bd119e1464f5d45cbc9f17eafb",
+      "bytes": 3528426,
+      "pages": 109
+    },
+    {
+      "nct_id": "NCT05031572",
+      "title": "New Energy-sensing Metabolites: Beneficial Effects on Metabolic Health in Obesity Comparing Diary Caloric Restriction vs Intermittent Fasting. A Randomized Cross-over Study",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/72/NCT05031572/Prot_SAP_000.pdf",
+      "relative_path": "NCT05031572/Prot_SAP_000.pdf",
+      "sha256": "6a5c112ab56d7becab68710001f2c50136e953a53e468c59cbc463468358a004",
+      "bytes": 399942,
+      "pages": 13
+    },
+    {
+      "nct_id": "NCT05925556",
+      "title": "Communal Coping Intervention for Adults With Type 1 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT05925556/Prot_SAP_ICF_000.pdf",
+      "relative_path": "NCT05925556/Prot_SAP_ICF_000.pdf",
+      "sha256": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+      "bytes": 407796,
+      "pages": 39
+    },
+    {
+      "nct_id": "NCT02001051",
+      "title": "Randomized Control Trial of Adrenalectomy Versus Observation for Subclinical Hypercortisolism",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+      "relative_path": "NCT02001051/Prot_SAP_ICF_000.pdf",
+      "sha256": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+      "bytes": 1699331,
+      "pages": 69
+    },
+    {
+      "nct_id": "NCT05510531",
+      "title": "A Study to Evaluate the Feasibility and Acceptability of a Diabetes Survival Skills + (DSS+) Training Intervention for Incarcerated Persons Transitioning to the Community (TTC)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT05510531/Prot_SAP_ICF_000.pdf",
+      "relative_path": "NCT05510531/Prot_SAP_ICF_000.pdf",
+      "sha256": "85d5c304c8da3782fbd8e1104cd83c230c5cbe99d7915d0d1f97a2e7a207da09",
+      "bytes": 1476571,
+      "pages": 64
+    },
+    {
+      "nct_id": "NCT04867707",
+      "title": "Role of Neuraminidase Activity on Endothelial Dysfunction in Type 2 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/07/NCT04867707/Prot_SAP_000.pdf",
+      "relative_path": "NCT04867707/Prot_SAP_000.pdf",
+      "sha256": "f939473c1a2ef6c5209ab73d52348767bca4bbeec6a72730f9f93facaaf4fd88",
+      "bytes": 256531,
+      "pages": 11
+    },
+    {
+      "nct_id": "NCT03874754",
+      "title": "Assessment of a Tailored Home-Based Exercise Program on Symptoms, Well-Being, and Resilience Among Cancer Survivors With Multiple Chronic Conditions",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/54/NCT03874754/Prot_SAP_000.pdf",
+      "relative_path": "NCT03874754/Prot_SAP_000.pdf",
+      "sha256": "40f4ba7f615ef8857c94116bde93b06f345b44db4645c1e4f4d109343aa9abfe",
+      "bytes": 689692,
+      "pages": 20
+    },
+    {
+      "nct_id": "NCT01729156",
+      "title": "Effects of Metformin on Hepatic Free Fatty Acid Metabolism in Patients Diagnosed With Type 2 Diabetes: A C11 PET Study",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+      "relative_path": "NCT01729156/Prot_000.pdf",
+      "sha256": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+      "bytes": 224998,
+      "pages": 10
+    },
+    {
+      "nct_id": "NCT02542631",
+      "title": "Glycemic Control and Treatment Satisfaction Using Finesse Versus Pen for Initiating Bolus Insulin Dosing in Type 2 Diabetes Mellitus Patients Not Achieving Glycemic Targets on Basal Insulin With/Without Anti-Hyperglycemic Agents",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT02542631/Prot_SAP_000.pdf",
+      "relative_path": "NCT02542631/Prot_SAP_000.pdf",
+      "sha256": "814cc4a293e7e3e28efc0cb626d2208b0d2f3d7e024f699e22433de82a317943",
+      "bytes": 352451,
+      "pages": 9
+    },
+    {
+      "nct_id": "NCT03004612",
+      "title": "Effect of Linagliptin + Metformin vs Metformin Alone on the Role of Pancreatic Islet Function, Insulin Resistance and Markers of Cardiovascular Risk in Patients With Prediabetes: Randomized Clinical Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/12/NCT03004612/Prot_SAP_000.pdf",
+      "relative_path": "NCT03004612/Prot_SAP_000.pdf",
+      "sha256": "d642d9f797ba337c0c931e238f2dc162398352f676ee9f63be68b505290fd05f",
+      "bytes": 296500,
+      "pages": 15
+    },
+    {
+      "nct_id": "NCT04914819",
+      "title": "Postpartum Weight Loss for Women at Elevated Cardiovascular Risk (EmPOWER-Mom Study)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/19/NCT04914819/Prot_SAP_000.pdf",
+      "relative_path": "NCT04914819/Prot_SAP_000.pdf",
+      "sha256": "549eec2b7bae13681a0fd1c1b9268d20adddded83494c9849278c560f5ed97b6",
+      "bytes": 1020759,
+      "pages": 15
+    },
+    {
+      "nct_id": "NCT03738865",
+      "title": "G-Pen (Glucagon Injection) Compared to GlucaGen\u00ae Hypokit\u00ae (Glucagon) for Induced Hypoglycemia Rescue in Adults With T1D: A Phase 3 Multi-center, Randomized, Controlled, Single Blind, 2-way Crossover Study to Evaluate Efficacy and Safety",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/65/NCT03738865/Prot_000.pdf",
+      "relative_path": "NCT03738865/Prot_000.pdf",
+      "sha256": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+      "bytes": 1389642,
+      "pages": 78
+    },
+    {
+      "nct_id": "NCT07142681",
+      "title": "Changes in the Dietary Patterns of Adults in Family Units With a Newly Diagnosed Type 1 Diabetes Mellitus Child: Impact of Educational Actions Derived From Standard Care",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/81/NCT07142681/Prot_000.pdf",
+      "relative_path": "NCT07142681/Prot_000.pdf",
+      "sha256": "9f95dcaefcc2457b4c3ed8b20eb517f64213bea4aec2ea06a9752ba581793552",
+      "bytes": 1042753,
+      "pages": 27
+    },
+    {
+      "nct_id": "NCT02788903",
+      "title": "A Patient-Centered PaTH to Addressing Diabetes: Impact of State Health Policies on Diabetes Outcomes and Disparities and Enhancement Study: Telemedicine Access and Severe Disease Outcomes in Patients With Diabetes and Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT02788903/Prot_SAP_000.pdf",
+      "relative_path": "NCT02788903/Prot_SAP_000.pdf",
+      "sha256": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+      "bytes": 1271411,
+      "pages": 20
+    },
+    {
+      "nct_id": "NCT04226027",
+      "title": "Dynamically Tailoring Interventions for Problem-Solving in Diabetes Self-Management Using Self-Monitoring Data - a Randomized Controlled Trial (RCT)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04226027/Prot_000.pdf",
+      "relative_path": "NCT04226027/Prot_000.pdf",
+      "sha256": "f8c9bae4683cd7d47bc13f74ed6fcfc5251aadf2ecf0bd435a9330388ae7a5ba",
+      "bytes": 487663,
+      "pages": 21
+    },
+    {
+      "nct_id": "NCT02489942",
+      "title": "Post Marketing Surveillance in Japan on Long Term Drug Use of JARDIANCE\u00ae Tablets in Patients With Type 2 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT02489942/Prot_000.pdf",
+      "relative_path": "NCT02489942/Prot_000.pdf",
+      "sha256": "6e9736ed7c823194255f625f53e9bd0cd43731d4c3b3e55d6cb0204098be3f54",
+      "bytes": 290983,
+      "pages": 36
+    },
+    {
+      "nct_id": "NCT03737799",
+      "title": "StartRight: Getting the Right Classification and Treatment From Diagnosis in Adults With Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/99/NCT03737799/Prot_000.pdf",
+      "relative_path": "NCT03737799/Prot_000.pdf",
+      "sha256": "2bbd8ee092cc7e2c5ff03c30fc9dda12edc0bc7548c7a7a7bc332f78b4f7aa9b",
+      "bytes": 558950,
+      "pages": 27
+    },
+    {
+      "nct_id": "NCT02299050",
+      "title": "Effect of Cycloset on Glycemic Control in Type 2 Diabetic Patients Inadequately Controlled on GLP-1 Analogue Therapy",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT02299050/Prot_SAP_000.pdf",
+      "relative_path": "NCT02299050/Prot_SAP_000.pdf",
+      "sha256": "733ec97d09db59f0181c69f6cfe74bf1ace8492fb66e6fafad5a78911f5ceae9",
+      "bytes": 1130777,
+      "pages": 44
+    },
+    {
+      "nct_id": "NCT04008836",
+      "title": "User Performance of the T-Plus Blood Glucose Monitoring Systems",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/36/NCT04008836/Prot_SAP_000.pdf",
+      "relative_path": "NCT04008836/Prot_SAP_000.pdf",
+      "sha256": "07ff0561298aa2d38f625d5e91da396dc0da3c96dc15544c24d4824a13707007",
+      "bytes": 860458,
+      "pages": 38
+    },
+    {
+      "nct_id": "NCT03004664",
+      "title": "A Patient-Centered Framework to Test the Comparative Effectiveness of Culturally and Contextually Appropriate Program Options for Latinos With Diabetes From Low-Income Households",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/64/NCT03004664/Prot_SAP_000.pdf",
+      "relative_path": "NCT03004664/Prot_SAP_000.pdf",
+      "sha256": "e0d6b69bd12bada178e06144168c280e3390ab918d6212bd20f0abc27817b6a9",
+      "bytes": 544322,
+      "pages": 78
+    },
+    {
+      "nct_id": "NCT02747108",
+      "title": "Improving Veteran Engagement in Diabetes Prevention (CDA 13-267)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/08/NCT02747108/Prot_SAP_000.pdf",
+      "relative_path": "NCT02747108/Prot_SAP_000.pdf",
+      "sha256": "75264ba18a5e414a10da90ccae510a1c4c889ef90e109aee3035e882f3da9a01",
+      "bytes": 227544,
+      "pages": 9
+    },
+    {
+      "nct_id": "NCT04189848",
+      "title": "A Trial to Complare the Injection Site Pain Experience of Semaglutide 0.25 mg and Dulaglutide 0.75 mg Administered sc",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/48/NCT04189848/Prot_000.pdf",
+      "relative_path": "NCT04189848/Prot_000.pdf",
+      "sha256": "7da39190e756791f4f14d2d3ec0993f31f92ef5f80b231e8fdce6dd7ad28347d",
+      "bytes": 978781,
+      "pages": 58
+    },
+    {
+      "nct_id": "NCT05967260",
+      "title": "A Crossover Study to Assess the Effect of an Artificial Intelligence (AI)-Based Bedtime Smart Snack Intervention in Preventing Overnight Low Glucose in People With T1D on Multiple Daily Injections.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/60/NCT05967260/Prot_SAP_000.pdf",
+      "relative_path": "NCT05967260/Prot_SAP_000.pdf",
+      "sha256": "2e8ea99698cd772897eb74e0a5b8dff37eccb4abcbda432fa81e7f95ff98c6b7",
+      "bytes": 5925977,
+      "pages": 35
+    },
+    {
+      "nct_id": "NCT06150924",
+      "title": "A Randomized, Crossover, Double Blind, Placebo Controlled, Phase 2 Study to Evaluate the Efficacy and Safety of Lorundrostat in Addition to Sodium-Glucose Cotransporter-2 Inhibitors, in Adults With Hypertension and Chronic Kidney Disease With Albuminuria",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/24/NCT06150924/Prot_000.pdf",
+      "relative_path": "NCT06150924/Prot_000.pdf",
+      "sha256": "20e8cde65111e2c551ff06cbaf08ff79aff10042d53e41ef5280f37339e8c4ff",
+      "bytes": 938536,
+      "pages": 76
+    },
+    {
+      "nct_id": "NCT00786825",
+      "title": "Measurement of Glucose/Glycogen Metabolism in Humans Using Magnetic Resonance at 4 or 7 Tesla",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/25/NCT00786825/Prot_SAP_001.pdf",
+      "relative_path": "NCT00786825/Prot_SAP_001.pdf",
+      "sha256": "759c01b1711bd6e0a414d62869327955872df7653c34d324e7a9a4c62e158cc8",
+      "bytes": 895557,
+      "pages": 13
+    },
+    {
+      "nct_id": "NCT07901478",
+      "title": "Plantar Load Analysis of Neuropathic and Neuroischaemic Diabetes-Related Foot Ulceration (PLANE-DFU): Investigating Plantar Pressure and Shear in Neuropathic Versus Neuroischaemic Diabetes-Related Foot Ulceration",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/78/NCT07901478/Prot_000.pdf",
+      "relative_path": "NCT07901478/Prot_000.pdf",
+      "sha256": "211e9eafadda283658f654cab34eb18ff98809ebe776a2faa847c7fc2a1b35d0",
+      "bytes": 84248,
+      "pages": 2
+    },
+    {
+      "nct_id": "NCT04738591",
+      "title": "Feasibility Study Through a Phase II Randomized Clinical Trial of an Intervention Based on Short Message System (SMS) to Promote Adherence to Antidiabetic Medication and Healthy Lifestyles in Patients With Type 2 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/91/NCT04738591/Prot_SAP_000.pdf",
+      "relative_path": "NCT04738591/Prot_SAP_000.pdf",
+      "sha256": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+      "bytes": 393988,
+      "pages": 6
+    },
+    {
+      "nct_id": "NCT03917576",
+      "title": "Heart Rate Changes in Response to an Exercise Test and to a High Intensity Interval Training Session in Subjects With Normoglycaemic, Prediabetes, and Type 2 Diabetes Mellitus State",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/76/NCT03917576/Prot_SAP_000.pdf",
+      "relative_path": "NCT03917576/Prot_SAP_000.pdf",
+      "sha256": "0dccbc2bac5e9e037c32a1c1129f277fc1f99e0f196fe19b05b7bda2b92acea6",
+      "bytes": 202422,
+      "pages": 4
+    },
+    {
+      "nct_id": "NCT07325838",
+      "title": "The Effect of a Digital Self-Management Education and Support Program on Self-Management, Glycemic Control, and Distress in Young Adults With Type 2 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/38/NCT07325838/Prot_000.pdf",
+      "relative_path": "NCT07325838/Prot_000.pdf",
+      "sha256": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+      "bytes": 40560,
+      "pages": 5
+    },
+    {
+      "nct_id": "NCT02366468",
+      "title": "A 12-months, Randomized, VA-assessor Blinded, Multicenter, Controlled Phase IV Trial to Investigate Noninferiority of Two Treatment Algorithms (Discretion of the Investigator vs. Pro re Nata) of 0.5 mg Ranibizumab in Patients With Visual Impairment Due to Diabetic Macula Edema",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/68/NCT02366468/Prot_000.pdf",
+      "relative_path": "NCT02366468/Prot_000.pdf",
+      "sha256": "dc99bc684cd9f1c2630852468e94cec29b4106018581f164e9e2fa41c2c6dfea",
+      "bytes": 317311,
+      "pages": 61
+    },
+    {
+      "nct_id": "NCT03624023",
+      "title": "A Pilot Phase I/II Study to Evaluate the Safety and Efficacy of TWB-103 in Treating Lower Limb Ulcers on Patients With Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+      "relative_path": "NCT03624023/Prot_SAP_000.pdf",
+      "sha256": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+      "bytes": 912202,
+      "pages": 58
+    },
+    {
+      "nct_id": "NCT04215523",
+      "title": "Replication of the Dapagliflozin Effect on Cardiovascular Events (DECLARE)-TIMI 58 Diabetes Trial in Healthcare Claims",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT04215523/Prot_SAP_001.pdf",
+      "relative_path": "NCT04215523/Prot_SAP_001.pdf",
+      "sha256": "e4e666e188b2954d2e51b7204bb59c5b1300904369544e1a37cb3f4690f9cd87",
+      "bytes": 4439101,
+      "pages": 51
+    },
+    {
+      "nct_id": "NCT07513259",
+      "title": "Pre-Diagnosis GLP-1 Receptor Agonist Use and Post-Cancer Mortality in Adults With Obesity and Type 2 Diabetes: A Target Trial Emulation",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT07513259/Prot_SAP_000.pdf",
+      "relative_path": "NCT07513259/Prot_SAP_000.pdf",
+      "sha256": "278a9f73534451614c5ecb0f4a69d6a40de168aaf9f5aa1f2eb07c41c04ac127",
+      "bytes": 147808,
+      "pages": 6
+    },
+    {
+      "nct_id": "NCT03021187",
+      "title": "Efficacy and Safety of Oral Semaglutide Versus Placebo in Subjects With Type 2 Diabetes Mellitus Treated With Insulin. A 52-week, Randomised, Double-blind, Placebo-controlled Trial (PIONEER 8 - Insulin add-on)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/87/NCT03021187/Prot_000.pdf",
+      "relative_path": "NCT03021187/Prot_000.pdf",
+      "sha256": "434f1207206f936e0342b015264caea162e7a240034cffeb9edb20322451944d",
+      "bytes": 2085886,
+      "pages": 174
+    },
+    {
+      "nct_id": "NCT01450943",
+      "title": "A Comparative Efficacy Study: Treatments of Non-Healing Diabetic Foot Ulcers",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/43/NCT01450943/Prot_SAP_000.pdf",
+      "relative_path": "NCT01450943/Prot_SAP_000.pdf",
+      "sha256": "656fe32d33cc9390817dc5fbbe6d92e48cbbfa92dd898d96e10f247937d322e7",
+      "bytes": 336760,
+      "pages": 18
+    },
+    {
+      "nct_id": "NCT03668808",
+      "title": "Comparison of Insulin Degludec With Insulin Glargine U100 for Adults With Type 1 Diabetes Travelling Across Multiple Time Zones. A Pilot Study.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/08/NCT03668808/Prot_SAP_000.pdf",
+      "relative_path": "NCT03668808/Prot_SAP_000.pdf",
+      "sha256": "999a7bae853e42816b291c995e73a372129c7bf8285daaea7b7c0ba025a26aef",
+      "bytes": 2720152,
+      "pages": 26
+    },
+    {
+      "nct_id": "NCT03058289",
+      "title": "A Phase 1/2 Safety Study of Intratumorally Administered INT230-6 in Adult Subjects With Advanced Refractory Cancers",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/89/NCT03058289/Prot_002.pdf",
+      "relative_path": "NCT03058289/Prot_002.pdf",
+      "sha256": "3c9adc283d423922f88c9dfa2a03c4fa5ed82491e7cc986f7403d2bcf6e3d10b",
+      "bytes": 1278687,
+      "pages": 116
+    },
+    {
+      "nct_id": "NCT04120974",
+      "title": "The Role of Proper Insulin Injection Technique in the Treatment of Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT04120974/Prot_000.pdf",
+      "relative_path": "NCT04120974/Prot_000.pdf",
+      "sha256": "10c7efe9a71b3bad24612870a1b59f4c379be4df8c924e26d4ab1cf26a2a348b",
+      "bytes": 1733031,
+      "pages": 44
+    },
+    {
+      "nct_id": "NCT07421518",
+      "title": "Ketone Monitoring Approaches for Diabetic Ketoacidosis Risk Mitigation in People With T1D on Adjunctive SGLT2 Inhibitors",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT07421518/Prot_SAP_000.pdf",
+      "relative_path": "NCT07421518/Prot_SAP_000.pdf",
+      "sha256": "0ba871398cab7837e34e9aeed4315dbc003271872a23da2db4ae0acaf69f19f9",
+      "bytes": 892415,
+      "pages": 46
+    },
+    {
+      "nct_id": "NCT07586423",
+      "title": "The Effect of Virtual Reality Intervention on Pain Level, State Anxiety, and Vital Signs During Foot Care in Individuals With Diabetic Foot Ulcers",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT07586423/Prot_SAP_000.pdf",
+      "relative_path": "NCT07586423/Prot_SAP_000.pdf",
+      "sha256": "ece1c7e28efdf01bdf398398c54bfc13c25d2b4a199992dbddf991bff0f801a4",
+      "bytes": 70427,
+      "pages": 6
+    },
+    {
+      "nct_id": "NCT02256189",
+      "title": "The Effect of Sitagliptin on Glucagon Counterregulation and Incretin Hormones During Mild Hypoglycemia in Elderly Patients With Metformin-treated Type 2 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/89/NCT02256189/Prot_000.pdf",
+      "relative_path": "NCT02256189/Prot_000.pdf",
+      "sha256": "70025416fc8ad65bea4273726b3758f3694fc4e2da9e2989deeeb8743a26d918",
+      "bytes": 607142,
+      "pages": 18
+    },
+    {
+      "nct_id": "NCT05552859",
+      "title": "A 24-Week, Multicenter, Randomized, Open-Label, Parallel-Group Trial Comparing the Efficacy and Safety of Insulin Glargine 300 U/mL (Gla-300) and Insulin Degludec 100 U/mL (IDeg-100) in Insulin-Na\u00efve People With Type 2 Diabetes Mellitus and Renal Impairment: TRENT Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT05552859/Prot_000.pdf",
+      "relative_path": "NCT05552859/Prot_000.pdf",
+      "sha256": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+      "bytes": 1430288,
+      "pages": 154
+    },
+    {
+      "nct_id": "NCT03132571",
+      "title": "A Pilot Trial of Naltrexone-Bupropion Combination Versus Placebo Combined With Bupropion for Weight Loss in Comorbid Schizophrenia",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/71/NCT03132571/Prot_SAP_000.pdf",
+      "relative_path": "NCT03132571/Prot_SAP_000.pdf",
+      "sha256": "fb63171a989428608d3a6ec546621a8caf1c739e99a83eee80dbf6966faaac73",
+      "bytes": 475853,
+      "pages": 31
+    },
+    {
+      "nct_id": "NCT06401733",
+      "title": "Metabolic, Inflammatory, Cognitive Risk Stratification, and Intensive Aerobic and Resistance Exercise Intervention for Middle-aged and Older Adults With Type 2 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/33/NCT06401733/Prot_SAP_000.pdf",
+      "relative_path": "NCT06401733/Prot_SAP_000.pdf",
+      "sha256": "64f81ec692f0ea01f1ea81445cae190c5a3ab33320511cd41d5ae30e6d1894fb",
+      "bytes": 324549,
+      "pages": 7
+    },
+    {
+      "nct_id": "NCT02688218",
+      "title": "Testing and Tuning a Multiparameter Exercise Detection Algorithm",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT02688218/Prot_SAP_000.pdf",
+      "relative_path": "NCT02688218/Prot_SAP_000.pdf",
+      "sha256": "33a9815facfb64c665b5ec1fa280d59cd9a435ba5b2382a02174416c96255fca",
+      "bytes": 1042898,
+      "pages": 13
+    },
+    {
+      "nct_id": "NCT02752880",
+      "title": "The Efficacy and Safety of Concentrated Herbal Extract Granules, YH1, as an Add-On Medication in Poorly Controlled Type 2 Diabetes: A Randomized, Double-Blind, Placebo-Controlled Pilot Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/80/NCT02752880/Prot_SAP_000.pdf",
+      "relative_path": "NCT02752880/Prot_SAP_000.pdf",
+      "sha256": "ab7468699b275eda10f4b42b6e2b95b73b4bcd849f17eff6e9bf0de634e68bcc",
+      "bytes": 939530,
+      "pages": 7
+    },
+    {
+      "nct_id": "NCT04672655",
+      "title": "Overcoming Barriers and Obstacles to Adopting Diabetes Devices (ONBOARD) Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT04672655/Prot_SAP_002.pdf",
+      "relative_path": "NCT04672655/Prot_SAP_002.pdf",
+      "sha256": "d79bd0a2c6285427cf12e61dfbc7bdd9f9e6aa13adbda13563dca020a9d46b10",
+      "bytes": 609279,
+      "pages": 18
+    },
+    {
+      "nct_id": "NCT03615755",
+      "title": "A Pilot Study of Short Duration Hyperbaric Oxygen Therapy to Improve HbA1c, Leukocyte, and Serum Creatinine in Patient With Diabetic Foot Ulcer Wagner 3-4",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT03615755/Prot_003.pdf",
+      "relative_path": "NCT03615755/Prot_003.pdf",
+      "sha256": "5dfb51967757f16f910dbb89bf494c668a02ada67151ae3079e2f464cad40b65",
+      "bytes": 134557,
+      "pages": 2
+    },
+    {
+      "nct_id": "NCT05579743",
+      "title": "Feasibility of Remote Wound Care: Implementing a Patient-Centered Remote Wound Monitoring Solution Using a Smartphone Application",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/43/NCT05579743/Prot_SAP_000.pdf",
+      "relative_path": "NCT05579743/Prot_SAP_000.pdf",
+      "sha256": "4842b4fc92d8d619b99c6a2d07f3451452447adc506a9cfc9e4ebc756c222c5b",
+      "bytes": 689521,
+      "pages": 12
+    },
+    {
+      "nct_id": "NCT04308291",
+      "title": "The MiniMed\u2122 780G Glycemic Control and Quality of Life Study for the Treatment of Pediatric and Adult Subjects With Type 1 Diabetes in France (EQOL Study)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/91/NCT04308291/Prot_000.pdf",
+      "relative_path": "NCT04308291/Prot_000.pdf",
+      "sha256": "8419f73d5c7e354cbc736da12b14773a911aee690b2a2de92603b6a062dd8a12",
+      "bytes": 13723415,
+      "pages": 67
+    },
+    {
+      "nct_id": "NCT03077360",
+      "title": "Skeletal Muscle Diacylglycerol and Sphingolipids - Impact of Localization and Species on Insulin Resistance in Humans",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/60/NCT03077360/Prot_SAP_000.pdf",
+      "relative_path": "NCT03077360/Prot_SAP_000.pdf",
+      "sha256": "e441bf7e24139b78af2aed3ef03feafd260e4ed8f313e9f0ac80ce381242efb4",
+      "bytes": 644166,
+      "pages": 15
+    },
+    {
+      "nct_id": "NCT04864860",
+      "title": "Effect of Sea Weed (Ecklonia Cava Extract) on Postprandial Blood Glucose and Insulin Level on Pre-diabetic Patients: A Double-blind Randomized-controlled Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/60/NCT04864860/Prot_SAP_000.pdf",
+      "relative_path": "NCT04864860/Prot_SAP_000.pdf",
+      "sha256": "b33caf51a59df2879ff16ef1048aa6e5db9833f07754385a75657aeffb23accd",
+      "bytes": 1061284,
+      "pages": 43
+    },
+    {
+      "nct_id": "NCT04291703",
+      "title": "Low Dose Antithymocyte Globulin (ATG) to Delay or Prevent Progression to Stage 3 T1D",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT04291703/Prot_SAP_000.pdf",
+      "relative_path": "NCT04291703/Prot_SAP_000.pdf",
+      "sha256": "a8c2770a7e6a451b388e56b2cd4ba1ea826518a312a16aeca6702c7e15a809a5",
+      "bytes": 1956801,
+      "pages": 72
+    },
+    {
+      "nct_id": "NCT03760640",
+      "title": "Evaluation of LY900014 in a Medtronic Pump",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03760640/Prot_000.pdf",
+      "relative_path": "NCT03760640/Prot_000.pdf",
+      "sha256": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+      "bytes": 4676088,
+      "pages": 68
+    },
+    {
+      "nct_id": "NCT03500640",
+      "title": "Reducing Cardiometabolic Risk and Promoting Functional Health in Community-based Elders With Obesity and Pre-diabetes: Evaluating Sustainable DPP Follow-up Strategies",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03500640/Prot_000.pdf",
+      "relative_path": "NCT03500640/Prot_000.pdf",
+      "sha256": "98133d41032559e44fc5fb69ec194717e6ab443ee6080da8b177680f4ed3006c",
+      "bytes": 533719,
+      "pages": 30
+    },
+    {
+      "nct_id": "NCT05440968",
+      "title": "Comparative Effectiveness of Point-of-care Glycosylated Hemoglobin Measurement (POC-A1c) vs the Current Standard Based on Oral Glucose Tolerance Test for Early Detection of Type 2 Diabetes Mellitus (DM2) in Colombia",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/68/NCT05440968/Prot_SAP_000.pdf",
+      "relative_path": "NCT05440968/Prot_SAP_000.pdf",
+      "sha256": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+      "bytes": 438983,
+      "pages": 23
+    },
+    {
+      "nct_id": "NCT03406897",
+      "title": "A Pilot, Safety and Feasibility Trial of High-Dose Omega-3 Fatty Acids and High-Dose Cholecalciferol (Vitamin D) Supplementation in Type 1 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/97/NCT03406897/Prot_SAP_000.pdf",
+      "relative_path": "NCT03406897/Prot_SAP_000.pdf",
+      "sha256": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+      "bytes": 978565,
+      "pages": 69
+    },
+    {
+      "nct_id": "NCT05470842",
+      "title": "How Common is Hypoglycaemia in Older People With Diabetes Who Have Falls, Dizziness or Other Symptoms Suggestive of Hypoglycaemia? A Continuous Glucose Monitoring Study",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/42/NCT05470842/Prot_SAP_000.pdf",
+      "relative_path": "NCT05470842/Prot_SAP_000.pdf",
+      "sha256": "02389f08a5ece1bfbd04a5f924e1abee6787c9e0bd2d60955f3889438f88c552",
+      "bytes": 1111184,
+      "pages": 30
+    },
+    {
+      "nct_id": "NCT04492566",
+      "title": "Supervised Safety and Feasibility Evaluation of the Zone-MPC Control Algorithm Integrated Into the iAPS in Pregnant Patients With Type 1 Diabetes With Extension Into Outpatient at Home",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT04492566/Prot_002.pdf",
+      "relative_path": "NCT04492566/Prot_002.pdf",
+      "sha256": "8c1794b30acc85d503e6a96f462d3227c73828becc4bb2fed4b00fa0faf44ea4",
+      "bytes": 1383526,
+      "pages": 54
+    },
+    {
+      "nct_id": "NCT04616027",
+      "title": "A PHASE 1, OPEN-LABEL, SINGLE-DOSE, PARALLEL GROUP STUDY TO EVALUATE THE PHARMACOKINETICS OF PF-06882961 IN PARTICIPANTS WITH TYPE 2 DIABETES MELLITUS WITH VARYING DEGREES OF RENAL IMPAIRMENT RELATIVE TO PARTICIPANTS WITHOUT RENAL IMPAIRMENT",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04616027/Prot_000.pdf",
+      "relative_path": "NCT04616027/Prot_000.pdf",
+      "sha256": "4ef3d0f30cf07cd4dd8b02ac3694a1522b1b0b6883e922e3a4f976a0a071db3a",
+      "bytes": 3929742,
+      "pages": 93
+    },
+    {
+      "nct_id": "NCT02960659",
+      "title": "Therapeutic Targets in African-American Youth With Type 2 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT02960659/Prot_SAP_000.pdf",
+      "relative_path": "NCT02960659/Prot_SAP_000.pdf",
+      "sha256": "d08dc7044a1db01f3b2b4e6692f6dce941bd1fc8123ab8476242d91c34c51a88",
+      "bytes": 912501,
+      "pages": 41
+    },
+    {
+      "nct_id": "NCT03338803",
+      "title": "Real World Glycemic Effectiveness of Linagliptin Among Type 2 Diabetes Mellitus Adults by Age and Renal Function",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT03338803/Prot_SAP_000.pdf",
+      "relative_path": "NCT03338803/Prot_SAP_000.pdf",
+      "sha256": "842a60dbd6827feb224d29b3e176054767390aa856210fe016d3ecd866b0d88c",
+      "bytes": 373360,
+      "pages": 42
+    },
+    {
+      "nct_id": "NCT03387735",
+      "title": "Heart-Related Multiple Chronic Conditions in Primary Care: Behavioral Technology",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/35/NCT03387735/Prot_SAP_001.pdf",
+      "relative_path": "NCT03387735/Prot_SAP_001.pdf",
+      "sha256": "9d3cd156647a8407c1058b8b6637a2781399bca87e97f239bb5fa6d2f20cdbb9",
+      "bytes": 703274,
+      "pages": 39
+    },
+    {
+      "nct_id": "NCT02920918",
+      "title": "A Randomized Active-Control Double-Blinded Study to Evaluate the Treatment of Diabetes in Patients With Systolic Heart Failure",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT02920918/Prot_SAP_ICF_000.pdf",
+      "relative_path": "NCT02920918/Prot_SAP_ICF_000.pdf",
+      "sha256": "54ce96768856bed32064e6d0af586977cdfaffd0aec79b4bd3e7d45b962c8d9a",
+      "bytes": 2555143,
+      "pages": 68
+    },
+    {
+      "nct_id": "NCT04809220",
+      "title": "A Randomized, Double-Blind, Parallel Arm Study of the Efficacy and Safety of Two Doses of Dulaglutide in Combination With a Single Oral Antihyperglycemic Medication or as Monotherapy in Japanese Patients With Type 2 Diabetes Mellitus (AWARD-JPN: Assessment of Weekly Administration of LY2189265 in Diabetes - JAPAN)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/20/NCT04809220/Prot_000.pdf",
+      "relative_path": "NCT04809220/Prot_000.pdf",
+      "sha256": "ad692eba88790ec082e51cf1852b35de72cb55f3d52f4e01b600506bc23ac337",
+      "bytes": 1566134,
+      "pages": 85
+    },
+    {
+      "nct_id": "NCT06273124",
+      "title": "Open, Single Arm, Prospective, Multicenter Study of an Investigational Extended Wear Insulin Infusion Set During Home Use in People With Type 1 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/24/NCT06273124/Prot_000.pdf",
+      "relative_path": "NCT06273124/Prot_000.pdf",
+      "sha256": "39f205ae955de8d28c8425b3ff821a1a9c0db10a3d6b4ea84a81b9012f9d2762",
+      "bytes": 702307,
+      "pages": 59
+    },
+    {
+      "nct_id": "NCT02972996",
+      "title": "Effects of Blueberry Consumption on Cardiometabolic Parameters in Men With Type 2 Diabetes.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/96/NCT02972996/Prot_SAP_000.pdf",
+      "relative_path": "NCT02972996/Prot_SAP_000.pdf",
+      "sha256": "fc16703448af60e16e8ce1f943a3633213e6b113c4ee1ec05f2687a3d4ae66b2",
+      "bytes": 221693,
+      "pages": 8
+    },
+    {
+      "nct_id": "NCT07063797",
+      "title": "Study on the Intervention Effect of Denosumab on High-Risk Patients With Osteoporotic Fractures in Type 2 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/97/NCT07063797/Prot_002.pdf",
+      "relative_path": "NCT07063797/Prot_002.pdf",
+      "sha256": "8afce591d9bb61fe680e7e83f78ef64efcb7432b1535ba665ca556f5508da1cc",
+      "bytes": 202147,
+      "pages": 12
+    },
+    {
+      "nct_id": "NCT07673523",
+      "title": "Effect of Dietary Carbohydrate Content and Inulin-Fructooligosaccharide (FOS) Supplementation on Glycemic Control in Individuals With Type 1 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT07673523/Prot_000.pdf",
+      "relative_path": "NCT07673523/Prot_000.pdf",
+      "sha256": "a476d0f31b6d9e1f20597059cf08aa1555b17109ec568a6c1ecd059754c4a2e6",
+      "bytes": 374776,
+      "pages": 3
+    },
+    {
+      "nct_id": "NCT06728059",
+      "title": "Safety and Feasibility of a Machine-Learning Bolus Priming Added to Existing Control Algorithm",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT06728059/Prot_SAP_000.pdf",
+      "relative_path": "NCT06728059/Prot_SAP_000.pdf",
+      "sha256": "930a0eda45dbeb377b25841be050b3c4caf7821f0267897e1254f7446c678d84",
+      "bytes": 1414807,
+      "pages": 56
+    },
+    {
+      "nct_id": "NCT03161327",
+      "title": "Positive Predictive Value of Digital Ankle Brachial Index (ABI) as a Screening Tool in Detecting Peripheral Arterial Disease: A Single Center, Prospective Clinical Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03161327/Prot_SAP_000.pdf",
+      "relative_path": "NCT03161327/Prot_SAP_000.pdf",
+      "sha256": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+      "bytes": 803770,
+      "pages": 47
+    },
+    {
+      "nct_id": "NCT05860413",
+      "title": "Intermittent Fasting for the Treatment of Type 2 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/13/NCT05860413/Prot_SAP_000.pdf",
+      "relative_path": "NCT05860413/Prot_SAP_000.pdf",
+      "sha256": "74f8689cd597b818fb69d97e294f754ffcd8f4dd5bbfba12178294a978649892",
+      "bytes": 545199,
+      "pages": 20
+    },
+    {
+      "nct_id": "NCT05478525",
+      "title": "A Phase 2 Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Safety, Tolerability, and Pharmacodynamic Effects of GLY-200 in Type 2 Diabetic Patients",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/25/NCT05478525/Prot_000.pdf",
+      "relative_path": "NCT05478525/Prot_000.pdf",
+      "sha256": "568bf4c6a9c9d69a73bbe748daaa9aef9ad0a439bed0f53120c0a240e32ef733",
+      "bytes": 7527484,
+      "pages": 64
+    },
+    {
+      "nct_id": "NCT02814123",
+      "title": "A Randomized, Three-way, Crossover Study to Assess the Efficacy of Fast-acting Insulin-plus-pramlintide Closed-loop Co-administration, Regular Insulin-plus-pramlintide Closed-loop Co-administration, and Fast-acting Insulin-alone Closed-loop Infusion in Regulating Glucose Levels Over a 24-hour Period in Adults With Type 1 Diabetes in Inpatient Settings.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT02814123/Prot_SAP_000.pdf",
+      "relative_path": "NCT02814123/Prot_SAP_000.pdf",
+      "sha256": "c7d0ada9babd5791e44c6968c9d3d370f7c2788749987d0df14e05fcad336408",
+      "bytes": 921385,
+      "pages": 25
+    },
+    {
+      "nct_id": "NCT03165110",
+      "title": "US ONYX 2.0 Study: A Clinical Study of the Onyx 2.0 System for Blood Glucose Monitoring in Patients With Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/10/NCT03165110/Prot_SAP_000.pdf",
+      "relative_path": "NCT03165110/Prot_SAP_000.pdf",
+      "sha256": "87f71599810b5ad29150dc425a8468a7491788f020eff60048241ec0898472fb",
+      "bytes": 336232,
+      "pages": 35
+    },
+    {
+      "nct_id": "NCT03495908",
+      "title": "Efficacy and Safety Comparison Between U-100 Regular Human Insulin and Rapid Acting Insulin When Delivered by VGo Wearable Insulin Delivery in Type 2 Diabetes",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/08/NCT03495908/Prot_SAP_000.pdf",
+      "relative_path": "NCT03495908/Prot_SAP_000.pdf",
+      "sha256": "bf68ca1799eb186be0ecc687498669f3bf6ab21a7c4464852c0b40aea9b2221c",
+      "bytes": 444004,
+      "pages": 28
+    },
+    {
+      "nct_id": "NCT07417618",
+      "title": "Comparative Effectiveness of Dulaglutide, Semaglutide, and Tirzepatide in Preventing Cardiovascular Events in Patients With Type 2 Diabetes and Obesity With or Without Atherosclerotic Cardiovascular Disease.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT07417618/Prot_SAP_000.pdf",
+      "relative_path": "NCT07417618/Prot_SAP_000.pdf",
+      "sha256": "4319df20a5731ac5e71bcdd39483220d2f54ea7262ab629eaae0da9818594806",
+      "bytes": 9569159,
+      "pages": 545
+    },
+    {
+      "nct_id": "NCT07417618",
+      "title": "Comparative Effectiveness of Dulaglutide, Semaglutide, and Tirzepatide in Preventing Cardiovascular Events in Patients With Type 2 Diabetes and Obesity With or Without Atherosclerotic Cardiovascular Disease.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT07417618/Prot_001.pdf",
+      "relative_path": "NCT07417618/Prot_001.pdf",
+      "sha256": "895c7a3982f46a5531b3e3bb9da01dc7ce1ad894a0e72d01815dfe2dbde1ecd6",
+      "bytes": 12970756,
+      "pages": 811
+    },
+    {
+      "nct_id": "NCT07330388",
+      "title": "The Effects of Probiotics on Metabolic Biomarkers, Inflammation, and the Antioxidant System in Patients With Type 2 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/88/NCT07330388/Prot_000.pdf",
+      "relative_path": "NCT07330388/Prot_000.pdf",
+      "sha256": "135dd2ceb0c69b32ae79cfdb7544cad0a6356b72072b166a8f32e1d861ea9701",
+      "bytes": 141592,
+      "pages": 8
+    },
+    {
+      "nct_id": "NCT04717050",
+      "title": "Reducing Metabolic Dysregulation in Obese Latina Breast Cancer Survivors Using Physical Activity: The ROSA Trial",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT04717050/Prot_SAP_000.pdf",
+      "relative_path": "NCT04717050/Prot_SAP_000.pdf",
+      "sha256": "d4c57f5808854d8c95065426ab475ba4ee19d8f856e431aeb4705e3b0b0d4c3f",
+      "bytes": 736372,
+      "pages": 47
+    },
+    {
+      "nct_id": "NCT02748018",
+      "title": "Multi-center, Randomized, Parallel, Adaptive, Controlled Trial in Adult and Pediatric Patients With Type 1 Diabetes Using Hybrid Closed Loop System and Control (CSII, MDI and SAP) at Home",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT02748018/Prot_000.pdf",
+      "relative_path": "NCT02748018/Prot_000.pdf",
+      "sha256": "76676698ca2f80a8bd377a61a57280d93c9caf6879c48422de772e1a346de9d6",
+      "bytes": 3655868,
+      "pages": 183
+    },
+    {
+      "nct_id": "NCT03455985",
+      "title": "Effectiveness of a Diabetes Focused Discharge Order Set Among Poorly Controlled Hospitalized Patients Transitioning to Glargine U300 Insulin",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT03455985/Prot_SAP_000.pdf",
+      "relative_path": "NCT03455985/Prot_SAP_000.pdf",
+      "sha256": "cd4ff8201b6a22a871393b2d4256e32ba0415bf3bf1e4861175b2385fca9966b",
+      "bytes": 666784,
+      "pages": 28
+    },
+    {
+      "nct_id": "NCT03429543",
+      "title": "A Double-blind, Randomised, Placebo-controlled, Parallel Group Trial to Evaluate the Efficacy and Safety of Empagliflozin and Linagliptin Over 26 Weeks, With a Double-blind Active Treatment Safety Extension Period up to 52 Weeks, in Children and Adolescents With Type 2 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/43/NCT03429543/Prot_000.pdf",
+      "relative_path": "NCT03429543/Prot_000.pdf",
+      "sha256": "0fce18f0e2dd32587787fa92279dd2b6aa02e8ac7f728f943071eace2c903eeb",
+      "bytes": 3125270,
+      "pages": 146
+    },
+    {
+      "nct_id": "NCT03698708",
+      "title": "Longitudinal Test of Adherence & Control in Kids New to Type 1 Diabetes & 5-9 Years Old",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/08/NCT03698708/Prot_SAP_000.pdf",
+      "relative_path": "NCT03698708/Prot_SAP_000.pdf",
+      "sha256": "b144ac76ab6a70f613d0e10fd0b74045852fe43ae4dd5afea59a45713463ef50",
+      "bytes": 157496,
+      "pages": 3
+    },
+    {
+      "nct_id": "NCT03955952",
+      "title": "Cardiovascular Outcomes in Patients With Type 2 Diabetes and Obesity: Comparison of Metabolic Surgery Versus Usual Care",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/52/NCT03955952/Prot_SAP_000.pdf",
+      "relative_path": "NCT03955952/Prot_SAP_000.pdf",
+      "sha256": "2821824536d8eab21550400306228eb0d72a858db29225f786cdaae8f6392ae2",
+      "bytes": 1055640,
+      "pages": 12
+    },
+    {
+      "nct_id": "NCT02579655",
+      "title": "Assessing Outcomes of Enhanced Chronic Disease Care Through Patient Education and a Value-based Formulary Study",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/55/NCT02579655/Prot_SAP_003.pdf",
+      "relative_path": "NCT02579655/Prot_SAP_003.pdf",
+      "sha256": "62ec54f04441d541be0b578f5dc32e651e6df1bd86af9e4f95f05fb54ea6865c",
+      "bytes": 584629,
+      "pages": 28
+    },
+    {
+      "nct_id": "NCT03315143",
+      "title": "A Randomized, Double-blind, Placebo-controlled, Parallel-group, Multicenter Study to Demonstrate the Effects of Sotagliflozin on Cardiovascular and Renal Events in Patients With Type 2 Diabetes, Cardiovascular Risk Factors and Moderately Impaired Renal Function",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/43/NCT03315143/Prot_000.pdf",
+      "relative_path": "NCT03315143/Prot_000.pdf",
+      "sha256": "e1e886024369b6c0fa71e2213a1eada46d072ef12ed80982d7877fc59418c37b",
+      "bytes": 2691823,
+      "pages": 135
+    },
+    {
+      "nct_id": "NCT02688933",
+      "title": "A Randomized, Active-controlled, Parallel Group, 16-Week Open Label Study Comparing the Efficacy and Safety of the Morning Injection of Toujeo (Insulin Glargine-U300) Versus Lantus in Patients With Type 1 Diabetes Mellitus",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/33/NCT02688933/Prot_000.pdf",
+      "relative_path": "NCT02688933/Prot_000.pdf",
+      "sha256": "01a8ed2ce71735116b9ba529290b2027728decd0d19240faba5058ac0ba28f09",
+      "bytes": 569009,
+      "pages": 81
+    },
+    {
+      "nct_id": "NCT03914547",
+      "title": "Home Video-based Telemedicine to Reduce Hypoglycemia Fear in Parents of Young Children",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/47/NCT03914547/Prot_SAP_000.pdf",
+      "relative_path": "NCT03914547/Prot_SAP_000.pdf",
+      "sha256": "824108493e7354a5c4a34434186a81d516083f00b70c75b8ae6294c44805332b",
+      "bytes": 212325,
+      "pages": 8
+    },
+    {
+      "nct_id": "NCT02068885",
+      "title": "Dietary Composition and Energy Expenditure During Weight-Loss Maintenance",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT02068885/Prot_001.pdf",
+      "relative_path": "NCT02068885/Prot_001.pdf",
+      "sha256": "aa59452faafcb4dd2a8f336aad5a2697ced11ae32141c8fd235d44ecfb41913d",
+      "bytes": 434911,
+      "pages": 20
+    },
+    {
+      "nct_id": "NCT03496298",
+      "title": "A Randomized, Double-blind, Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Effect of Efpeglenatide on Cardiovascular Outcomes in Type 2 Diabetes Patients at High Cardiovascular Risk",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/98/NCT03496298/Prot_000.pdf",
+      "relative_path": "NCT03496298/Prot_000.pdf",
+      "sha256": "708a14b8eef26239b748b93dac74bbf1e393115c9e1a0eda4e8def459d895733",
+      "bytes": 1216601,
+      "pages": 91
+    },
+    {
+      "nct_id": "NCT07432893",
+      "title": "Assessing the Effectiveness of Large Language Model (LLM)-Enabled Nurse Treatment Planning in 2 Indian Districts: A Pilot Study",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/93/NCT07432893/Prot_SAP_ICF_001.pdf",
+      "relative_path": "NCT07432893/Prot_SAP_ICF_001.pdf",
+      "sha256": "66103846161159e63f4f3d4b1184f302c4bd9346e8a0adef2abae9106b442d6a",
+      "bytes": 1267865,
+      "pages": 31
+    },
+    {
+      "nct_id": "NCT03152084",
+      "title": "DAPASALT: An Open Label, Phase IV, Mechanistic, Three-Arm Study to Evaluate the Natriuretic Effect of 2-Week Dapagliflozin Treatment in Type 2 Diabetes Mellitus Patients With Either Preserved or Impaired Renal Function and Non-Diabetics With Impaired Renal Function",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/84/NCT03152084/Prot_000.pdf",
+      "relative_path": "NCT03152084/Prot_000.pdf",
+      "sha256": "00c904c7fd96cb217a46b007adccf13d2f4f2aaa3dd95733d369739b12565688",
+      "bytes": 1924955,
+      "pages": 92
+    },
+    {
+      "nct_id": "NCT04931836",
+      "title": "The Influence of Physical Activity on the Gut Microbiome of Pre-Diabetic Adults",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/36/NCT04931836/Prot_SAP_000.pdf",
+      "relative_path": "NCT04931836/Prot_SAP_000.pdf",
+      "sha256": "088244485d4655f6ed3f2bbded16b7d55d9769a944c7d1d2ea87ebf4cf45eac2",
+      "bytes": 832651,
+      "pages": 44
+    },
+    {
+      "nct_id": "NCT02564211",
+      "title": "A Phase III, Multicenter, Open-label Long-term Treatment Trial to Assess the Safety and Efficacy of Addition of Ipragliflozin in Japanese Patients With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control on Sitagliptin Monotherapy in Addition to Diet and Exercise Therapy",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/11/NCT02564211/Prot_SAP_000.pdf",
+      "relative_path": "NCT02564211/Prot_SAP_000.pdf",
+      "sha256": "9f59313ccca5bd1180bce46420091658f3dca47611fd1a7eac63690e2b1fc9a0",
+      "bytes": 2798511,
+      "pages": 76
+    },
+    {
+      "nct_id": "NCT04831606",
+      "title": "A Single-center Prospective Randomized Controlled Study on the Efficacy of Blue Light in the Therapy of Neuro-ischemic Foot Lesions in Patients With Type I or II Diabetes in a Combined Hospital /Territory Treatment Regimen.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT04831606/Prot_001.pdf",
+      "relative_path": "NCT04831606/Prot_001.pdf",
+      "sha256": "a3f7f78a82bd493ab4069eef7710f0142423399849e17caba453c79dfa05739b",
+      "bytes": 862485,
+      "pages": 36
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "datasets": {
+    "clinical-trial-passages-v3-development.json": {
+      "status": "PASS",
+      "questions": 14,
+      "answerable_questions": 12,
+      "missing_trial_controls": 2,
+      "original_pdfs_verified": 4,
+      "pdf_reference_spans_verified": 20,
+      "unique_judged_passages_verified": 88,
+      "question_passage_judgments": 103,
+      "reviewer_type": "AI",
+      "clinician_validated": false,
+      "cloud_requests_made": 0
+    },
+    "clinical-trial-passages-v3-fresh.json": {
+      "status": "PASS",
+      "questions": 12,
+      "answerable_questions": 12,
+      "missing_trial_controls": 0,
+      "original_pdfs_verified": 4,
+      "pdf_reference_spans_verified": 13,
+      "unique_judged_passages_verified": 46,
+      "question_passage_judgments": 60,
+      "reviewer_type": "AI",
+      "clinician_validated": false,
+      "cloud_requests_made": 0
+    }
+  },
+  "new_reviews_verified_against_original": 62,
+  "physical_pdf_pages": 10775,
+  "documents": 150,
+  "preserved_baseline_artifacts": 40,
+  "v1_archive_files_verified": [
+    "backend/evaluation/datasets/clinical-questions-frozen.json",
+    "backend/evaluation/datasets/clinical-trial-passages-v1.json",
+    "data/llamaparse-usage.sqlite3",
+    "data/qdrant/collection/clinical_protocols_v2/storage.sqlite",
+    "data/qdrant/meta.json",
+    "docs/clinical-data-quality-findings.json",
+    "docs/clinical-dataset-validation.json",
+    "docs/clinical-retrieval-benchmark.json",
+    "docs/clinical-retrieval-failures.json"
+  ],
+  "frontend_proxy_verified": true,
+  "cloud_upload_budget": 0,
+  "latency_reduction_percent": 40.676067966395124,
+  "workflow_speedup": 2.171003648879708,
+  "fresh_precision_at_5": 0.5666666666666667,
+  "fresh_hit_at_1": 1,
+  "claims": {
+    "95_percent_precision_at_5": false,
+    "40_percent_uncached_latency_reduction": true,
+    "2x_workflow_speedup": true
+  },
+  "limitations": [
+    "AI labels are not independent human/clinician validation.",
+    "Top-one relevance on twelve questions is not general clinical accuracy.",
+    "Docker daemon unavailable; native runtime verified."
+  ],
+  "backend_tests": {
+    "passed": 62,
+    "seconds": 0.84
+  },
+  "frontend_build": "PASS",
+  "pip_check": "PASS",
+  "compileall": "PASS",
+  "compose_configuration": "PASS",
+  "git_diff_check": "PASS",
+  "temporary_server_stopped": true
+}

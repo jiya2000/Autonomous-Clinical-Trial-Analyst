@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "baseline_artifacts_unchanged": 68,
+  "original_pdf_spans_verified": 1748,
+  "development_documents_rechunked": 4,
+  "untouched_points_verified": 45406,
+  "reference_spans_retained": 20,
+  "cloud_uploads": 0,
+  "cloud_upload_budget": 0,
+  "baseline_metrics": {
+    "questions": 14,
+    "answerable_questions": 12,
+    "negative_controls": 2,
+    "mean_precision_at_k": 0.4166666666666667,
+    "hit_rate_at_1": 0.8333333333333334,
+    "hit_rate_at_k": 0.9166666666666666,
+    "mean_reciprocal_rank_at_k": 0.875,
+    "missing_trial_no_evidence_rate": 1,
+    "mean_strict_precision_at_k": 0.3666666666666667,
+    "strict_hit_rate_at_1": 0.8333333333333334
+  },
+  "section_metrics": {
+    "questions": 14,
+    "answerable_questions": 12,
+    "negative_controls": 2,
+    "mean_precision_at_k": 0.4166666666666667,
+    "hit_rate_at_1": 0.6666666666666666,
+    "hit_rate_at_k": 0.8333333333333334,
+    "mean_reciprocal_rank_at_k": 0.75,
+    "missing_trial_no_evidence_rate": 1,
+    "mean_strict_precision_at_k": 0.3,
+    "strict_hit_rate_at_1": 0.5833333333333334
+  },
+  "baseline_latency_ms": {
+    "uncached_p50": 627.4667294928804,
+    "uncached_p95": 823.4472080366686,
+    "cold_cache_p50": 814.5033125765622,
+    "warm_cache_p50": 0.03383297007530928,
+    "warm_cache_p95": 0.037958030588924885
+  },
+  "section_latency_ms": {
+    "uncached_p50": 625.6889585638419,
+    "uncached_p95": 768.9950419589877,
+    "cold_cache_p50": 817.3510415363126,
+    "warm_cache_p50": 0.06041652522981167,
+    "warm_cache_p95": 0.06987492088228464
+  },
+  "production_profile_changed": false,
+  "heldout_retrieved": false,
+  "limitations": [
+    "AI relevance judgments are not independent human/clinician validation.",
+    "Different chunk granularity changes the supply of relevant passages; P@5 denominator remains five.",
+    "Page boundaries remain hard boundaries; continuation headings retain their original-page provenance.",
+    "v3 speed measurements do not automatically apply to section chunks."
+  ]
+}

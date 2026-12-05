@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "cloud_documents": 4,
+  "cloud_pages": 20,
+  "local_documents": 146,
+  "page_limit_during_run": 20,
+  "documents_submitted": 4,
+  "reserved_pages": 20,
+  "further_uploads_enabled": false,
+  "retrieval_verified": true,
+  "scope": "Project ledger; actual account credits were not queried."
+}

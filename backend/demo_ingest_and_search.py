@@ -6,7 +6,10 @@ Run from inside the backend container or a venv with requirements installed.
 
 Example (PowerShell):
     $env:LLAMA_CLOUD_API_KEY = "..."
+    $env:LLAMA_CLOUD_PAGE_BUDGET = "20"  # after checking remaining free credits
     python demo_ingest_and_search.py data/protocol1.pdf NCT01234567 "What are the key inclusion criteria?"
+
+The demo PDF must be at most 10 pages. Larger files use the corpus hybrid mode.
 """
 
 import sys
@@ -16,7 +19,7 @@ from qdrant_client import QdrantClient
 
 from app.config import settings
 from app.ingestion.clinical_ingest import ingest_pdf_with_llamaparse
-from app.agents import qdrant_search
+from app.retrieval import qdrant_search, get_client
 
 
 def main() -> None:
@@ -38,7 +41,7 @@ def main() -> None:
     print("Ingestion complete. Running a sample retrieval query...\n")
 
     # Ensure Qdrant is reachable
-    client = QdrantClient(url=settings.qdrant_url, api_key=settings.qdrant_api_key)
+    client = get_client()
     _ = client.get_collections()
 
     docs = qdrant_search(query, limit=5)
@@ -46,7 +49,7 @@ def main() -> None:
     for i, d in enumerate(docs, start=1):
         payload = d.get("payload", {})
         header = payload.get("section_header", "<no header>")
-        text = (payload.get("text") or "").replace("\n", " ")
+        text = (payload.get("content") or "").replace("\n", " ")
         print(f"[{i}] score={d.get('score'):.3f} section={header}")
         print(text[:400] + ("..." if len(text) > 400 else ""))
         print("-" * 80)

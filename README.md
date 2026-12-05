@@ -1,254 +1,343 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/Domain-Generative_AI_(GenAI)-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Type-Original_Project-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cost-$0.00_(Fully_Local)-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM-Ollama_(TinyLlama)-blue?style=for-the-badge" />
-</p>
+# Autonomous Clinical Trial Analyst
 
-# 🏥 Autonomous Clinical Trial Analyst
+A three-agent clinical-document RAG application built with LangGraph, FastAPI,
+Qdrant, SentenceTransformers and optional LlamaParse PDF ingestion. React displays
+live workflow and agent lifecycle events over WebSockets.
 
-> **A multi-agent, self-reflecting RAG system that autonomously retrieves, re-ranks, analyses, and verifies answers from 200+ clinical trial protocols — running entirely on-device at zero cost.**
+## Measured implementation state (v3)
 
-Built as an original GenAI project for the **Amazon ML Challenge 2026**, this application demonstrates production-grade Agentic AI engineering: a four-node LangGraph workflow with semantic retrieval, neural cross-encoder re-ranking, biomedical NLP entity extraction, and a self-reflection verification loop — all powered by local, open-source models without any paid API calls.
+| Claim | Observed result |
+| --- | --- |
+| Three-agent workflow | Retrieval, analysis and verification nodes; concurrent independent questions |
+| Document scale | 150 PDFs, 10,775 physical pages, 45,925 source-grounded chunks |
+| LlamaParse integration | Four historical cloud parses / 20 pages preserved; v3 evidence locally extracted from original PDFs |
+| Retrieval quality | Fresh AI-reviewed set: 56.67% P@5, 48.33% strict P@5, 12/12 relevant first passages; 95% P@5 not established |
+| Retrieval latency | 40.68% lower uncached median: 470.2 → 278.9 ms; result cache disabled |
+| Concurrent workflows | 2.17× median speedup, three four-question comparisons; all four answers passed the verifier |
+| Live monitoring | Native API plus frontend HTTP/WebSocket proxy checks passed |
 
----
+These are small local benchmarks with explicit scopes, not independent clinical
+validation. Read [the complete results](docs/engineering-results-v3.md) and
+[defensible resume wording](docs/resume-evidence-v3.md). Historical v1/v2 evidence
+is preserved in its original files. New measurements do not establish what existed
+when a resume was submitted.
 
-## 📸 Demo
+Cloud uploads remain disabled (`LLAMA_CLOUD_PAGE_BUDGET=0`); the unchanged ledger
+records 20 reserved lifetime pages. The v3 corpus replaces unverified cloud text
+with original-PDF local extraction while preserving raw outputs for audit.
 
-<p align="center">
-  <img src="docs/app_demo.png" alt="Autonomous Clinical Trial Analyst — Live Demo" width="100%" />
-</p>
+For the tested local profile, use separate terminals from the repository root:
 
-<p align="center"><em>The app answering a clinical question with the full Agent Thought Trace visible — showing Supervisor routing, CrossEncoder re-ranking of 20 candidates, and the Grader Agent's self-reflection approval.</em></p>
-
----
-
-## 🏗️ System Architecture
-
-```
-┌──────────────────────────────────────────────────────────────────────┐
-│                        FRONTEND (React + TypeScript)                 │
-│                     Premium Dark-Mode UI on :3000                    │
-│         ┌─────────────────────┐   ┌─────────────────────┐            │
-│         │   💬 Chat Panel     │   │  🧠 Agent Thought   │           │
-│         │   (User ↔ Agent)    │   │     Trace Panel      │           │
-│         └─────────────────────┘   └─────────────────────┘            │
-└──────────────────────┬───────────────────────────────────────────────┘
-                       │ WebSocket (real-time streaming)
-┌──────────────────────▼─────────────────────────────────────────────────────────────┐
-│                    BACKEND (FastAPI + LangGraph)                                   │
-│                                                                                    │
-│  ┌───────────────┐    ┌────────────────┐   ┌────────────────┐   ┌────────────┐     │
-│  │ 🎯 Supervisor │──▶│ 🔍 Retrieval  │──▶│ 📊 Analysis   │──▶│ ✅ Grade  │     │
-│  │    Agent      │    │    Agent       │   │    Agent       │   │  Agent     │     │
-│  └───────────────┘    └──────┬─────────┘   └────────────────┘   └────────────┘     │     
-│                           │                                                        │
-│           ┌───────────────▼──────────────────┐                                     │
-│           │  CrossEncoder Re-Ranking (L-6)   │                                     │
-│           │  ms-marco-MiniLM-L-6-v2          │                                     │
-│           └──────────────────────────────────┘                                     │
-└──────────────────────┬─────────────────────────────────────────────────────────────┘
-                       │
-        ┌──────────────▼──────────────┐     ┌──────────────────────────┐
-        │   🗃️ Qdrant Vector DB       │     │  🦙 Ollama (TinyLlama)  │
-        │   384-dim Cosine Similarity │     │  Local LLM Inference     │
-        │   + SciSpaCy NER Metadata   │     │  OpenAI-Compatible API   │
-        └─────────────────────────────┘     └──────────────────────────┘
+```bash
+sh backend/scripts/serve_parallel_ollama.sh
+sh backend/scripts/run_v3.sh serve
+npm --prefix frontend run dev
 ```
 
----
+Open http://localhost:3000. This uses `data/qdrant-v3`, local `llama3:latest`,
+Apple MPS, and cached models without editing `.env`. CPU operation is available
+with `INFERENCE_DEVICE=cpu`, with different timings. The older baseline setup
+and ingestion commands below remain available for reproducibility; they do not
+select the repaired v3 profile automatically.
 
-## ✨ Key Features & Technical Highlights
+## Architecture
 
-### 🤖 Multi-Agent LangGraph Workflow (4 Nodes)
-| Agent | Role | Implementation |
-|:------|:-----|:---------------|
-| **Supervisor** | Routes queries, orchestrates the pipeline | Conditional edge routing in LangGraph |
-| **Retrieval Agent** | Fetches top-20 candidates → re-ranks to top-5 | Qdrant vector search + CrossEncoder |
-| **Analysis Agent** | Synthesizes clinical answers from protocol context | LLM with injected RAG context |
-| **Grader Agent** | Self-reflection loop — verifies answer quality | Binary YES/NO hallucination check |
+```text
+React UI ── WebSocket ── FastAPI ── bounded workflow runner
+                                    │
+                  RetrievalAgent → AnalysisAgent → VerificationAgent
+                       │                 │                │
+                 Qdrant + reranker       └── local Ollama ┘
+                       ↑
+        Concurrent PDF parsing → batched embeddings → indexing
+                 LlamaParse or explicit local pypdf
+```
 
-### 🧬 Advanced RAG Pipeline
-- **Semantic Embeddings:** HuggingFace `all-MiniLM-L6-v2` (384-dim) replaces naive hashing with true contextual understanding
-- **Neural Re-Ranking:** `cross-encoder/ms-marco-MiniLM-L-6-v2` performs pairwise query-document scoring on 20 candidates, surfacing the 5 most relevant protocols
-- **Self-Reflection Grading:** A dedicated Grader Agent independently evaluates whether the generated answer addresses the user's question, flagging potential hallucinations before they reach the user
+There are exactly three agent nodes. A single question has dependent stages;
+multiple questions execute concurrently, allowing retrieval, analysis and
+verification from different workflows to overlap. This is not a claim that
+all three dependent steps run in parallel for one question.
 
-### 🏥 Biomedical NLP (SciSpaCy)
-- **Medical Named Entity Recognition** using `en_core_sci_sm` — a neural model trained on biomedical corpora
-- Automatically extracts diseases, drugs, procedures, and clinical terms during data ingestion
-- Extracted entities are stored as structured metadata in Qdrant payloads for entity-aware retrieval
+- **RetrievalAgent:** 384-dimensional MiniLM embeddings, Qdrant dense retrieval,
+  optional BM25 fusion, and cross-encoder reranking to top-5. The v3 profile uses
+  60 candidates, exact NCT filtering, and cached local trial vectors; baseline
+  defaults remain 20 dense candidates. A separate TTL result cache serves repeats.
+- **AnalysisAgent:** generates an evidence-grounded draft with numbered citations.
+- **VerificationAgent:** receives the actual source context, checks support, and
+  abstains on malformed/negative verdicts or invalid citation references. This
+  model-based check is not a guarantee of clinical correctness.
+- **Monitoring:** queued/running workflow status and agent started/completed
+  events arrive during execution, with request IDs and elapsed times.
+- **Concurrency:** one application-wide semaphore bounds active workflows;
+  ingestion overlaps parsing of independent PDFs while serializing local model
+  inference and vector writes.
 
-### 💰 Zero-Cost, Fully Local Architecture
-- **No paid APIs.** No OpenAI, no AWS Bedrock, no cloud inference
-- **LLM:** TinyLlama served locally via Ollama (OpenAI-compatible API)
-- **Embeddings:** HuggingFace Sentence Transformers (runs on CPU)
-- **Re-Ranker:** HuggingFace CrossEncoder (runs on CPU)
-- **NLP:** SciSpaCy (runs on CPU)
-- **Vector DB:** Qdrant (self-hosted via Docker)
-- Entire system runs on a single laptop with 16GB RAM
+## Local setup (Python 3.11+, Node 20+)
 
-### 🎨 Premium UI/UX
-- Modern dark-mode glassmorphism design with smooth micro-animations
-- Real-time **Agent Thought Trace** panel — watch the AI reason step-by-step
-- WebSocket-powered streaming for instant feedback
-- Premium typography (Inter + JetBrains Mono)
+```bash
+python3.11 -m venv backend/.venv
+backend/.venv/bin/python -m pip install -r backend/requirements-dev.txt
+cd frontend
+npm ci
+cd ..
+```
 
----
+Use `backend/requirements.lock.txt` to reproduce the full verified Python
+package versions. Model weights are downloaded on first use. For local tests or
+embedded Qdrant, no Docker is required.
 
-## 📊 Key Metrics
+Start Ollama separately and install a model:
 
-| Metric | Value |
-|:-------|:------|
-| **Retrieval Candidates** | Top-20 fetched → Re-ranked to Top-5 |
-| **Embedding Dimensions** | 384 (all-MiniLM-L6-v2) |
-| **Re-Ranker Model** | cross-encoder/ms-marco-MiniLM-L-6-v2 |
-| **NER Model** | en_core_sci_sm (SciSpaCy) |
-| **Protocols Ingested** | 200 diabetes clinical trials |
-| **Data Source** | ClinicalTrials.gov API v2 |
-| **Infrastructure Cost** | $0.00 (fully local) |
-| **Agent Nodes** | 4 (Supervisor → Retrieval → Analysis → Grader) |
-
----
-
-## 🛠️ Tech Stack
-
-| Layer | Technology |
-|:------|:-----------|
-| **Frontend** | React 18, TypeScript, WebSocket, Vanilla CSS |
-| **Backend** | FastAPI, LangGraph, LangChain |
-| **LLM** | Ollama (TinyLlama) — local inference |
-| **Embeddings** | HuggingFace `all-MiniLM-L6-v2` |
-| **Re-Ranker** | HuggingFace `cross-encoder/ms-marco-MiniLM-L-6-v2` |
-| **Medical NLP** | SciSpaCy `en_core_sci_sm` |
-| **Vector DB** | Qdrant (persistent Docker volume) |
-| **Containerization** | Docker Compose (3-service stack) |
-| **Data Source** | ClinicalTrials.gov v2 API |
-
----
-
-## 🚀 Quick Start
-
-### Prerequisites
-- Docker & Docker Compose
-- Python 3.11+
-- [Ollama](https://ollama.com/) installed
-
-### 1. Start the Local LLM
 ```bash
 ollama pull tinyllama
 ollama serve
 ```
 
-### 2. Launch the Full Stack
-```bash
-docker compose up --build
-```
-This starts **Qdrant** (port 6333), **Backend** (port 8000), and **Frontend** (port 3000).
+In one terminal:
 
-### 3. Ingest Clinical Trial Data
-In a separate terminal:
 ```bash
 cd backend
-python -m app.ingestion.ingest_diabetes_trials
-```
-This fetches trials from ClinicalTrials.gov, extracts biomedical entities via SciSpaCy, generates semantic embeddings, and upserts 200 protocols into Qdrant.
-
-### 4. Open the App
-Navigate to **http://localhost:3000** and start asking questions:
-- *"What are the inclusion criteria for Type 2 diabetes trials?"*
-- *"Which trials use metformin as a primary intervention?"*
-- *"Compare safety endpoints across insulin therapy trials"*
-
-Watch the **Agent Thought Trace** panel to see the Supervisor, Retrieval, Analysis, and Grader agents reason in real-time.
-
----
-
-## 📁 Project Structure
-
-```
-Autonomous-Clinical-Trial-Analyst/
-├── docker-compose.yml              # 3-service orchestration (Qdrant + Backend + Frontend)
-├── README.md
-│
-├── backend/
-│   ├── Dockerfile
-│   ├── requirements.txt
-│   └── app/
-│       ├── config.py               # Runtime settings (Qdrant URL, Ollama endpoint)
-│       ├── agents.py               # LangGraph workflow (4 agents + CrossEncoder + embeddings)
-│       ├── main.py                 # FastAPI + WebSocket server
-│       ├── data_get/
-│       │   └── dataget.py          # ClinicalTrials.gov v2 API fetcher
-│       └── ingestion/
-│           └── ingest_diabetes_trials.py  # NLP pipeline: SciSpaCy NER + embeddings → Qdrant
-│
-└── frontend/
-    ├── Dockerfile
-    ├── package.json
-    └── src/
-        ├── index.html
-        ├── index.tsx               # React app with WebSocket chat + trace panel
-        └── styles.css              # Premium dark-mode glassmorphism design
+export QDRANT_PATH=../data/qdrant
+export HF_HOME=../.cache/huggingface
+# Set LLM_MODEL=llama3:latest if using that installed model instead.
+.venv/bin/python -m uvicorn app.main:app --port 8000
 ```
 
----
+In another:
 
-## 🔬 How It Works (End-to-End Flow)
-
-```
-User Question
-     │
-     ▼
-┌─────────────────────────────────┐
-│  1. SUPERVISOR AGENT            │   Routes the query to the Retrieval Agent
-└──────────────┬──────────────────┘
-               ▼
-┌─────────────────────────────────┐
-│  2. RETRIEVAL AGENT             │   • Encodes query → 384-dim embedding
-│     + CrossEncoder Re-Ranking   │   • Qdrant ANN search → top 20 candidates
-│                                 │   • CrossEncoder re-scores all 20 pairs
-│                                 │   • Returns top 5 most relevant protocols
-└──────────────┬──────────────────┘
-               ▼
-┌─────────────────────────────────┐
-│  3. ANALYSIS AGENT              │   • Injects top-5 protocols as context
-│                                 │   • LLM generates a grounded clinical answer
-└──────────────┬──────────────────┘
-               ▼
-┌─────────────────────────────────┐
-│  4. GRADER AGENT                │   • Self-reflection: "Does this answer
-│     (Self-Reflection Loop)      │     actually address the question?"
-│                                 │   • YES → Approved for user
-│                                 │   • NO  → Flagged with warning
-└──────────────┬──────────────────┘
-               ▼
-         Final Answer
-    (displayed in chat UI)
+```bash
+cd frontend
+npm run dev
 ```
 
----
+Open http://localhost:3000. The development server proxies WebSocket and API
+requests to port 8000. Sending additional questions overlaps independent
+workflows; request IDs correlate their events and answers. `GET /health` is a
+liveness check, not a dependency readiness guarantee.
 
-## 🧪 Data Ingestion Pipeline
+**Embedded Qdrant allows one process to open its path at a time.** Stop the
+backend before ingestion or benchmarking against the same path. Use Qdrant
+server mode for simultaneous ingestion, serving and benchmarks.
 
-The ingestion script (`ingest_diabetes_trials.py`) performs the following:
+## Ingest real documents
 
-1. **Fetch** — Pulls clinical trial protocols from the ClinicalTrials.gov v2 API
-2. **Extract** — Runs SciSpaCy NER to identify diseases, drugs, and procedures
-3. **Embed** — Generates 384-dimensional semantic embeddings via `all-MiniLM-L6-v2`
-4. **Store** — Upserts vectors + rich metadata (title, content, entities) into Qdrant
+### Public protocol corpus
 
----
+```bash
+cd backend
+.venv/bin/python -m app.data_get.protocols --directory ../data/protocols \
+  --from-manifest ../docs/source-corpus.json
+export QDRANT_PATH=../data/qdrant
+export HF_HOME=../.cache/huggingface
+# First check your remaining free credits in LlamaCloud.
+export LLAMA_CLOUD_API_KEY='configure-locally'
+export LLAMA_CLOUD_PAGE_BUDGET=20
+.venv/bin/python -m app.ingestion.corpus ../data/protocols \
+  --parser hybrid --manifest ../docs/pdf-ingestion-report.json
+```
 
-## 📝 Notes
+LlamaParse sends documents to LlamaCloud and uses the configured account's
+service/credits. No key is included. `.env` values can be configured from
+`backend/.env.example`; never commit real credentials. The checked-in source manifest pins URLs and SHA-256 hashes for reproducibility.
+Public downloads are
+bounded to three concurrent requests with retry/backoff and a 30 MB per-file
+limit. The source URL construction follows ClinicalTrials.gov's observed public
+CDN pattern; downloads validate PDF headers and physical page counts.
 
-- The app currently focuses on diabetes-related trials; modify `dataget.py` and `ingest_diabetes_trials.py` to ingest other conditions
-- All model calls are local via Ollama; swap TinyLlama for Llama 3 8B or Phi-3 by changing the `model` parameter in `agents.py`
-- Qdrant data is persisted via Docker volumes — no need to re-ingest after restarts
+For local text extraction without a LlamaCloud key, **explicitly** select:
 
----
+```bash
+.venv/bin/python -m app.ingestion.corpus ../data/protocols \
+  --parser pypdf --manifest ../docs/pdf-ingestion-report.json
+```
 
-## 📄 License
+This does not exercise LlamaParse. pypdf does not OCR image-only pages. Each
+report records its actual parser. Only distinct content hashes with successful
+indexing count toward document/page totals; downloads alone do not count.
+Physical page totals describe source PDFs, not a claim that OCR succeeded on
+every page. Re-ingestion uses stable UUIDs and removes stale chunks. Both parser
+paths use the same `content` payload and unnamed vector schema as retrieval.
 
-MIT
+### Limited cloud parsing with local fallback
 
----
+The default ingestion mode is `hybrid`. Cloud uploads are **disabled by default**
+(`LLAMA_CLOUD_PAGE_BUDGET=0`). Once you have checked your remaining free credits,
+you may explicitly set a project budget of **up to 20 pages**. No individual cloud
+submission may exceed **10 pages**. Larger documents use local parsing.
+
+- The shared SQLite ledger at `data/llamaparse-usage.sqlite3` reserves pages
+  atomically before submission, including across concurrent runs.
+- This is a **lifetime project cap**, not a monthly counter. It never resets
+  automatically. Keep the ledger and share its path across project copies/jobs;
+  deleting or replacing it loses that protection.
+- Successfully parsed cloud text is cached in the ledger. Failed or uncertain
+  requests retain their reservation and are not automatically resubmitted.
+- An HTTP request guard blocks duplicate upload POSTs from SDK retries. Result
+  polling remains allowed. Each request explicitly caps the number of pages.
+- Hybrid ingestion falls back to local parsing on cloud errors, missing keys,
+  exhausted budgets or oversized PDFs. Previously indexed local documents are
+  reused rather than parsed/embedded again when an upgrade cannot proceed.
+- Reports record the **actual parser for each document**, not just the requested
+  hybrid mode. A partial LlamaParse run does not mean the whole corpus used it.
+
+The pinned cloud mode is `parse_page_with_llm`, with premium/automatic modes off.
+Check current provider pricing and remaining account credits before enabling it:
+https://developers.llamaindex.ai/llamaparse/general/pricing/
+The ledger tracks this project only; it cannot see other account activity,
+provider-side billing, retained storage, or future pricing changes. Keep the
+account on its free allowance with paid auto-reload disabled if you want no
+service charges. No cloud requests were made to validate these safeguards.
+
+The existing full local ingestion took **612.85 seconds (~10 minutes)**, including
+embedding and indexing 150 PDFs / 10,775 pages. That is a one-time measured run,
+not a parser-only timing or a prediction for every computer. Queries search the
+saved vectors and do not repeat PDF parsing. For new large text-PDF batches,
+PyMuPDF is an alternative worth benchmarking; scanned pages require OCR or a
+cloud parser, and complex tables may need layout-aware extraction.
+
+### Included study records
+
+```bash
+.venv/bin/python -m app.ingestion.ingest_diabetes_trials \
+  --input ../diabetes_trials.json --report ../docs/study-ingestion-report.json
+```
+
+The bundled dataset has 200 structured study records. Study records are reported
+separately from PDFs and are never converted into invented page counts.
+
+## Evaluate the resume claims
+
+The implementation does **not** set precision, latency reduction, or speedup to
+95%, 40%, or 2×. Those are measurement targets. See
+[docs/claim-status.json](docs/claim-status.json) when generated for the latest
+verified state. A benchmark produced now does not establish historical results.
+
+```bash
+cd backend
+export QDRANT_PATH=../data/qdrant
+export HF_HOME=../.cache/huggingface
+.venv/bin/python -m evaluation.benchmark lookup-set --output evaluation/lookup-set.json
+.venv/bin/python -m evaluation.benchmark retrieval --dataset evaluation/lookup-set.json \
+  --rounds 3 --output ../docs/retrieval-benchmark.json
+.venv/bin/python -m evaluation.benchmark workflows --rounds 3 \
+  --output ../docs/workflow-benchmark.json
+.venv/bin/python -m evaluation.claims --reports ../docs --output ../docs/claim-status.json
+```
+
+The lookup set uses source titles and generated labels for a source-identification
+smoke test. The checked-in [clinical dataset](backend/evaluation/datasets/clinical-trial-passages-v1.json)
+adds factual questions, original-PDF evidence, source-separated splits and
+explicit passage judgments. Its labels are AI-reviewed, not independent human
+or clinician annotations. Validate it and run the factual benchmark separately:
+
+```bash
+.venv/bin/python -m evaluation.validate_clinical_dataset
+.venv/bin/python -m evaluation.benchmark retrieval \
+  --dataset evaluation/datasets/clinical-trial-passages-v1.json --rounds 3 \
+  --output ../docs/clinical-retrieval-benchmark.json
+```
+
+The [dataset methods](backend/evaluation/datasets/README.md) define the label
+rubric, pooling limits, metric denominators and steps for preparing a new
+version. Source identity alone is not accepted as a clinical relevance label.
+
+Latency reports separate uncached retrieval, cold-cache retrieval, and repeated
+warm-cache retrieval. Cache gains cannot be generalized to unseen queries.
+Workflow comparisons run the **same graph and models** sequentially and
+concurrently, alternate run order, warm up the LLM, and report actual samples,
+verification outcomes and machine/package details. A local LLM can serialize
+inference and prevent a 2× improvement; use measured results.
+
+The claims audit checks that corpus point IDs actually exist in Qdrant. It exits
+nonzero while required numerical claims or LlamaParse corpus processing remain
+unverified. Keep this evidence visible during interview preparation.
+
+## Clinical evaluation dataset
+
+The [clinical passage dataset](backend/evaluation/datasets/clinical-trial-passages-v1.json)
+contains 24 answerable questions across eight trials plus four missing-trial
+controls. It includes reference answers, original PDF page citations, content
+fingerprints and 141 explicit passage judgments. Four development trials and four
+heldout trials are separate. Labels were reviewed by AI, not independently by a
+human or clinician. Queries name a trial ID, so results measure within-trial
+passage ranking rather than corpus-wide discovery.
+
+The baseline measured **40% precision@5**, **83.33% hit@1**, **91.67% hit@5**
+and **0.875 MRR@5** on answerable questions. Hit metrics include correct partial
+support and do not establish complete answer correctness. These scores differ
+from title lookup, which measures another task. Full methods and reproduction
+commands are in the [dataset README](backend/evaluation/datasets/README.md).
+
+The evaluator rejects unjudged results, stale passage fingerprints, missing PDF
+quotes and trial overlap between development/heldout splits. Missing-trial
+controls are reported separately and do not inflate answerable precision.
+See `docs/clinical-dataset-validation.json` and `docs/clinical-retrieval-benchmark.json`.
+
+Evaluation also caught conflicting age criteria in a cloud-parsed document.
+The original PDF was used to establish the reference answer; unsupported parsed
+passages are hard negatives. This remains an open source-quality issue in
+`docs/clinical-data-quality-findings.json`; the baseline corpus was preserved.
+
+## Parallel model-serving profile
+
+Application concurrency cannot accelerate an inference server that processes
+requests one at a time. An isolated local server can be started without changing
+the existing server on port 11434:
+
+```bash
+sh backend/scripts/serve_parallel_ollama.sh
+```
+
+In the backend/benchmark terminal, set:
+
+```bash
+export VLLM_URL=http://localhost:11435/v1
+export LLM_MODEL=llama3:latest
+```
+
+This profile requests four Ollama inference slots with 4096 context tokens per
+slot. It requires sufficient model memory. Re-run the workflow benchmark on the
+chosen profile; parallel capacity alone does not establish a speedup. The first diagnostic run against the existing host server measured **0.83×**
+batch speedup, but also exposed malformed verifier replies. It is explicitly
+marked invalid for resume claims. Its diagnostic samples remain in
+`docs/workflow-benchmark-default-server.json`. The verifier now requests structured
+JSON, and new timing runs reject malformed verifier replies or batches with no
+verified answers.
+
+## Tests
+
+```bash
+cd backend
+.venv/bin/python -m pytest -q
+cd ../frontend
+npm run build
+```
+
+Tests cover actual embedded-Qdrant indexing/search compatibility, stable IDs,
+stale-chunk removal, deduplication, parser failures, cache isolation and
+invalidation, source-grounded fail-closed verification, concurrency bounds and
+live WebSocket events delivered before model completion. Test model calls are
+stubbed; benchmark runs use real models and are reported separately.
+
+## Docker
+
+```bash
+docker compose up --build
+# In another terminal, ingest bundled records:
+docker compose exec backend python -m app.ingestion.ingest_diabetes_trials \
+  --input /app/diabetes_trials.json --report /reports/study-ingestion-report.json
+```
+
+Ollama runs on the host at `host.docker.internal:11434`. The three Compose
+services are frontend, backend and Qdrant. Models and database contents persist
+in separate volumes. `clinical_protocols_v2` avoids silently mixing the old
+incompatible vector schemas. Existing collections are not deleted.
+
+For PDF ingestion inside Docker, place PDFs under `data/protocols` and use
+`docker compose exec backend python -m app.ingestion.corpus /data/protocols
+--parser hybrid --manifest /reports/pdf-ingestion-report.json` after exporting
+the LlamaCloud key in the shell used to start Compose.
+
+This is a research prototype for protocol exploration, not a validated clinical
+decision system. The verifier uses the same underlying LLM as analysis. There is
+no production authentication or clinical safety validation.

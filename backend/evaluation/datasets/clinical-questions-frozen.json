@@ -1,0 +1,434 @@
+[
+  {
+    "id": "clinical-001",
+    "query": "What age range is specified for patients and healthy controls in NCT01729156?",
+    "reference_answer": "Both groups must be aged 50\u201370 years.",
+    "reference_evidence": [
+      {
+        "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+        "physical_page": 5,
+        "quote": "Age 50-70 year"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-002",
+    "query": "In NCT01729156, what HbA1c value excludes a patient?",
+    "reference_answer": "HbA1c greater than 8.5% is an exclusion criterion.",
+    "reference_evidence": [
+      {
+        "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+        "physical_page": 5,
+        "quote": "HbA1C>8.5 %"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-003",
+    "query": "How many patients with newly diagnosed type 2 diabetes and healthy controls are planned for NCT01729156?",
+    "reference_answer": "The protocol plans 24 patients with newly diagnosed type 2 diabetes and 12 healthy controls.",
+    "reference_evidence": [
+      {
+        "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+        "physical_page": 4,
+        "quote": "24 newly diagnosed"
+      },
+      {
+        "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+        "physical_page": 5,
+        "quote": "24 newly diagnosed"
+      },
+      {
+        "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT01729156/Prot_000.pdf",
+        "physical_page": 5,
+        "quote": "12 healthy controls"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-004",
+    "query": "According to the formal inclusion criteria, what participant age range is allowed in NCT05440968?",
+    "reference_answer": "Adults aged 18 through 75 years are eligible.",
+    "reference_evidence": [
+      {
+        "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/68/NCT05440968/Prot_SAP_000.pdf",
+        "physical_page": 5,
+        "quote": "aged over or equal to 18 years and less than or equal to 75 years"
+      },
+      {
+        "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/68/NCT05440968/Prot_SAP_000.pdf",
+        "physical_page": 11,
+        "quote": "aged 18 years or older and under or equal to 75 years"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-005",
+    "query": "What minimum FINDRISC score is required for NCT05440968?",
+    "reference_answer": "A FINDRISC score of at least 12 is required.",
+    "reference_evidence": [
+      {
+        "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/68/NCT05440968/Prot_SAP_000.pdf",
+        "physical_page": 5,
+        "quote": "FINDRISC greater than or equal to 12"
+      },
+      {
+        "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/68/NCT05440968/Prot_SAP_000.pdf",
+        "physical_page": 11,
+        "quote": "FINDRISC greater than or equal to 12"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-006",
+    "query": "At which two follow-up times after inclusion are participants called in NCT05440968?",
+    "reference_answer": "Participants are called at 30 days and 90 days after inclusion.",
+    "reference_evidence": [
+      {
+        "source_id": "85cba41b9ac2ec3384ae644dabd105c8667426cc9858cfe9103a09af156478c0",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/68/NCT05440968/Prot_SAP_000.pdf",
+        "physical_page": 5,
+        "quote": "follow-up call 30 days and 90 days"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-007",
+    "query": "How often is TWB-103 applied and what is the maximum number of applications in NCT03624023?",
+    "reference_answer": "TWB-103 is applied once weekly, up to 12 weekly applications.",
+    "reference_evidence": [
+      {
+        "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+        "physical_page": 7,
+        "quote": "up to 12 weekly applications"
+      },
+      {
+        "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+        "physical_page": 21,
+        "quote": "up to 12 weekly applications"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-008",
+    "query": "What is the primary safety endpoint in NCT03624023?",
+    "reference_answer": "The incidence of adverse events and serious adverse events is the primary endpoint.",
+    "reference_evidence": [
+      {
+        "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+        "physical_page": 7,
+        "quote": "Incidence of adverse events (AEs) and serious adverse events (SAEs)"
+      },
+      {
+        "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+        "physical_page": 20,
+        "quote": "Incidence of adverse events (AEs) and serious adverse events (SAEs)"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-009",
+    "query": "What adverse-event threshold triggers stopping the entire study in NCT03624023?",
+    "reference_answer": "The study is stopped when at least three treated subjects develop grade 3 or higher adverse events, independent of attribution.",
+    "reference_evidence": [
+      {
+        "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+        "physical_page": 7,
+        "quote": "study will be stopped when \uf0b3 3 subjects received TWB-103 have developed grade 3 or above"
+      },
+      {
+        "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf",
+        "physical_page": 22,
+        "quote": "study will be stopped when \uf0b3 3 subjects received TWB-103 have developed grade 3 or above"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-010",
+    "query": "What dose and route are specified for Trazenta tablets in NCT01650259?",
+    "reference_answer": "Trazenta is administered orally at 5 mg.",
+    "reference_evidence": [
+      {
+        "source_id": "804dca3f96d5d429b20f900dd2721976c5249951b995ba406d6f573ecc0db4c6",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT01650259/Prot_000.pdf",
+        "physical_page": 4,
+        "quote": "dose: 5 mg"
+      },
+      {
+        "source_id": "804dca3f96d5d429b20f900dd2721976c5249951b995ba406d6f573ecc0db4c6",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT01650259/Prot_000.pdf",
+        "physical_page": 4,
+        "quote": "mode of admin. : Oral"
+      },
+      {
+        "source_id": "804dca3f96d5d429b20f900dd2721976c5249951b995ba406d6f573ecc0db4c6",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT01650259/Prot_000.pdf",
+        "physical_page": 5,
+        "quote": "mode of admin. : Oral"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-011",
+    "query": "How long is the planned Trazenta observation or treatment period in NCT01650259?",
+    "reference_answer": "The planned period is 156 weeks.",
+    "reference_evidence": [
+      {
+        "source_id": "804dca3f96d5d429b20f900dd2721976c5249951b995ba406d6f573ecc0db4c6",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT01650259/Prot_000.pdf",
+        "physical_page": 5,
+        "quote": "156 weeks"
+      },
+      {
+        "source_id": "804dca3f96d5d429b20f900dd2721976c5249951b995ba406d6f573ecc0db4c6",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT01650259/Prot_000.pdf",
+        "physical_page": 7,
+        "quote": "156 weeks"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-012",
+    "query": "Does NCT01650259 specify a primary efficacy endpoint?",
+    "reference_answer": "No. The observational plan explicitly states there is no primary efficacy endpoint.",
+    "reference_evidence": [
+      {
+        "source_id": "804dca3f96d5d429b20f900dd2721976c5249951b995ba406d6f573ecc0db4c6",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT01650259/Prot_000.pdf",
+        "physical_page": 5,
+        "quote": "There is no primary efficacy endpoint"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-013",
+    "query": "What is the minimum participant age in NCT02001051?",
+    "reference_answer": "Participants must be at least 18 years old.",
+    "reference_evidence": [
+      {
+        "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+        "physical_page": 4,
+        "quote": "Age greater than or equal to 18 years"
+      },
+      {
+        "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+        "physical_page": 17,
+        "quote": "Age greater than or equal to 18 years"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-014",
+    "query": "What adrenal-neoplasm size limit is stated in the eligibility criteria of NCT02001051?",
+    "reference_answer": "The adrenal neoplasm must be less than 5 cm in size.",
+    "reference_evidence": [
+      {
+        "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+        "physical_page": 4,
+        "quote": "adrenal neoplasm less than 5 cm"
+      },
+      {
+        "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+        "physical_page": 16,
+        "quote": "adrenal neoplasm less than 5 cm"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-015",
+    "query": "What cortisol suppression threshold is set for the overnight low-dose dexamethasone tests in NCT02001051?",
+    "reference_answer": "The cortisol suppression threshold is 3 micrograms per decilitre.",
+    "reference_evidence": [
+      {
+        "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+        "physical_page": 18,
+        "quote": "cortisol suppression threshold set at 3 \u03bcg/dL"
+      },
+      {
+        "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/51/NCT02001051/Prot_SAP_ICF_000.pdf",
+        "physical_page": 20,
+        "quote": "cortisol suppression threshold set at 3 \u03bcg/dL"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-016",
+    "query": "What carbohydrate, fat and protein energy percentages distinguish the three maintenance diets in NCT02068885?",
+    "reference_answer": "High-carbohydrate: 60% carbohydrate and 20% fat; moderate: 40% carbohydrate and 40% fat; low-carbohydrate: 20% carbohydrate and 60% fat. Protein is 20% in all diets.",
+    "reference_evidence": [
+      {
+        "source_id": "aa59452faafcb4dd2a8f336aad5a2697ced11ae32141c8fd235d44ecfb41913d",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT02068885/Prot_001.pdf",
+        "physical_page": 3,
+        "quote": "protein content (20% of energy)"
+      },
+      {
+        "source_id": "aa59452faafcb4dd2a8f336aad5a2697ced11ae32141c8fd235d44ecfb41913d",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT02068885/Prot_001.pdf",
+        "physical_page": 3,
+        "quote": "60% of energy from carbohydrate, 20% fat"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-017",
+    "query": "What is the primary outcome, measurement approach and follow-up period in NCT02068885?",
+    "reference_answer": "Change in total energy expenditure, measured using indirect calorimetry with stable isotopes, through 20 weeks.",
+    "reference_evidence": [
+      {
+        "source_id": "aa59452faafcb4dd2a8f336aad5a2697ced11ae32141c8fd235d44ecfb41913d",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT02068885/Prot_001.pdf",
+        "physical_page": 3,
+        "quote": "primary outcome will be change in total energy expenditure (indirect calorimetry using stable isotopes) through 20 weeks"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-018",
+    "query": "How quickly are serious unexpected study-related adverse events evaluated, and when are non-serious events reviewed, in NCT02068885?",
+    "reference_answer": "Serious unexpected study-related events are evaluated within 24 hours; non-serious events are reviewed within one week.",
+    "reference_evidence": [
+      {
+        "source_id": "aa59452faafcb4dd2a8f336aad5a2697ced11ae32141c8fd235d44ecfb41913d",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT02068885/Prot_001.pdf",
+        "physical_page": 17,
+        "quote": "within 24 hours of recognition"
+      },
+      {
+        "source_id": "aa59452faafcb4dd2a8f336aad5a2697ced11ae32141c8fd235d44ecfb41913d",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/85/NCT02068885/Prot_001.pdf",
+        "physical_page": 17,
+        "quote": "non- serious events will be reviewed by the Endocrinology Fellow within 1 week"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-019",
+    "query": "What ABI interval is classified as mild to moderate disease in the analysis plan of NCT03161327?",
+    "reference_answer": "The stated interval is 0.4\u20130.9.",
+    "reference_evidence": [
+      {
+        "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03161327/Prot_SAP_000.pdf",
+        "physical_page": 23,
+        "quote": "Mild to moderate disease (0.4-0.9)"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-020",
+    "query": "What gold-standard procedure is used to confirm a positive ABI in NCT03161327?",
+    "reference_answer": "Angiography is the comparison gold standard.",
+    "reference_evidence": [
+      {
+        "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03161327/Prot_SAP_000.pdf",
+        "physical_page": 23,
+        "quote": "compared to gold standard \u2018angiography"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-021",
+    "query": "What increase in sample size was requested in the amendment included with NCT03161327?",
+    "reference_answer": "The amendment requests an increase from 400 to 750 participants.",
+    "reference_evidence": [
+      {
+        "source_id": "4c449e125dfc2570eeaee1324a2ef7e5c71502de1dd1907d97dd428ff56d65ba",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03161327/Prot_SAP_000.pdf",
+        "physical_page": 7,
+        "quote": "increase the sample size from 400 to 750"
+      }
+    ],
+    "split": "development"
+  },
+  {
+    "id": "clinical-022",
+    "query": "Which supplements are given in arm A versus arm B in NCT03406897?",
+    "reference_answer": "Arm A receives omega-3 fatty acids plus vitamin D; arm B receives vitamin D alone.",
+    "reference_evidence": [
+      {
+        "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/97/NCT03406897/Prot_SAP_000.pdf",
+        "physical_page": 9,
+        "quote": "treatment arm A includes Omega-3 Fatty Acids and Vitamin D"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-023",
+    "query": "What is the primary metabolic outcome and its assessment time in NCT03406897?",
+    "reference_answer": "The 90-minute stimulated C-peptide following a mixed-meal tolerance test at the one-year visit.",
+    "reference_evidence": [
+      {
+        "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/97/NCT03406897/Prot_SAP_000.pdf",
+        "physical_page": 47,
+        "quote": "metabolic primary outcome is the 90-minute stimulated C-peptide following MMTT, conducted at the 1 year visit"
+      }
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "clinical-024",
+    "query": "What target AA/EPA ratio guides omega-3 dose adjustment in NCT03406897?",
+    "reference_answer": "The protocol target AA/EPA ratio is 1.5\u20133.0.",
+    "reference_evidence": [
+      {
+        "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/97/NCT03406897/Prot_SAP_000.pdf",
+        "physical_page": 8,
+        "quote": "target AA/EPA ratio of 1.5- 3.0"
+      },
+      {
+        "source_id": "599bb3178aa1d23a22ffd5039e28b74696db6ad6ee1b1f368d65043e92df7f9f",
+        "pdf_url": "https://cdn.clinicaltrials.gov/large-docs/97/NCT03406897/Prot_SAP_000.pdf",
+        "physical_page": 26,
+        "quote": "target AA/EPA ratio of 1.5-3.0"
+      }
+    ],
+    "split": "heldout"
+  }
+]

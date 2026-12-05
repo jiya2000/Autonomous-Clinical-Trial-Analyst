@@ -1,0 +1,155 @@
+{
+  "status": "PASS",
+  "transport": "HTTP assets, proxied health/batch API and WebSocket through real webpack dev server to uvicorn and local Llama3",
+  "bundle_bytes": 1437183,
+  "events": [
+    {
+      "type": "status",
+      "status": "queued",
+      "request_id": "frontend-v3"
+    },
+    {
+      "type": "status",
+      "status": "running",
+      "request_id": "frontend-v3"
+    },
+    {
+      "type": "thought",
+      "agent": "RetrievalAgent",
+      "status": "started",
+      "content": "Searching protocols and reranking candidates.",
+      "timestamp": 1796489639.2165499,
+      "request_id": "frontend-v3"
+    },
+    {
+      "type": "thought",
+      "agent": "RetrievalAgent",
+      "status": "completed",
+      "content": "Retrieved 5 evidence chunks.",
+      "timestamp": 1796489647.3226721,
+      "duration_ms": 8106.022165971808,
+      "request_id": "frontend-v3"
+    },
+    {
+      "type": "thought",
+      "agent": "AnalysisAgent",
+      "status": "started",
+      "content": "Analyzing retrieved evidence.",
+      "timestamp": 1796489647.328848,
+      "request_id": "frontend-v3"
+    },
+    {
+      "type": "thought",
+      "agent": "AnalysisAgent",
+      "status": "completed",
+      "content": "Draft ready for verification.",
+      "timestamp": 1796489651.029624,
+      "duration_ms": 3700.6915420060977,
+      "request_id": "frontend-v3"
+    },
+    {
+      "type": "thought",
+      "agent": "VerificationAgent",
+      "status": "started",
+      "content": "Checking the draft against source evidence.",
+      "timestamp": 1796489651.03169,
+      "request_id": "frontend-v3"
+    },
+    {
+      "type": "thought",
+      "agent": "VerificationAgent",
+      "status": "completed",
+      "content": "The draft accurately reflects the evidence provided, citing multiple sources and describing the application frequency and maximum number of applications in the NCT03624023 study.",
+      "timestamp": 1796489652.954011,
+      "duration_ms": 1922.2755420487374,
+      "supported": true,
+      "request_id": "frontend-v3"
+    },
+    {
+      "type": "answer",
+      "request_id": "frontend-v3",
+      "content": "TWB-103 is applied once a week by the investigator at the study site, starting from Day 1, until wound closure is confirmed or up to 12 weekly applications. [1] [3] [4] [5]",
+      "verification": {
+        "supported": true,
+        "reason": "The draft accurately reflects the evidence provided, citing multiple sources and describing the application frequency and maximum number of applications in the NCT03624023 study.",
+        "response_valid": true
+      },
+      "sources": [
+        {
+          "citation": 1,
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "point_id": "6aef42cb-8c87-54f7-9154-6867f8f69b0b",
+          "title": "NCT03624023",
+          "nct_id": "NCT03624023",
+          "section": "Page 21",
+          "physical_page": 21,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf#page=21",
+          "excerpt": "Page 21\ncare will be performed at the investigator\u2019s discretion based on the condition of each subject. Any subject whose study ulcer size decreases by 30% or more after this standard of care will be excluded from the study. TWB-103 is applied once a week by the investigator at the study site, starting from Day 1, until wound closure is confirmed or up to 12 weekly applications. An ulcer is considered healed only after closure is confirmed at the visit 2 weeks later. Therefore, a wound closure should be observed at three consecutive visits (i.e. a duration of 2 weeks) for an ulcer to be deemed as healed. For wound closure which is first observed at Week 11 or Week 12, and has a confirmation at Week 13 or Week 14, respectively, will be considered as a healed wound closure within 12 weeks. If any subject has confirmed wound closure before week 12, he/she will stop TWB-103 application and complete assessments of",
+          "evidence_type": "extracted_protocol_text"
+        },
+        {
+          "citation": 2,
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "point_id": "34f48ade-61ea-5342-b214-cc751694a65e",
+          "title": "NCT03624023",
+          "nct_id": "NCT03624023",
+          "section": "Page 22",
+          "physical_page": 22,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf#page=22",
+          "excerpt": "Page 22\n~ -80\u00baC, it will be applied to the wound only at the study site by the investigator. Based on the expectation that diabetic ulcers usually heal slowly even under advanced therapeutic regimen, subjects are scheduled to receive TWB-103 treatment once a week for up to 12 applications. A 24-week follow-up is also required to observe long-term safety and to further evaluate the wound healing status. 4.3 JUSTIFICATION FOR DOSE The current cell density in each mL of prepared TWB-103 is 600,000 cells/mL. In the nude rate study, 0.2 mL of TWB-103 which contained 120,000 cells was applied to each excision wound of 12 mm in diameter (~106,200 cells/cm2). This dosage was considered as safe because no significant abnormality was observed. In the hyperglycemia porcine wound study, full thickness excision wounds were treated with TWB-103 at 45,000 cells/cm2 and 90,000 cells/cm2 wound area. No adverse effect was detected. In the ongoing clinical trial donor site wounds have been treated with 0.05",
+          "evidence_type": "extracted_protocol_text"
+        },
+        {
+          "citation": 3,
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "point_id": "f451f9e5-6f17-54fe-9d4d-2f51b674b6a4",
+          "title": "NCT03624023",
+          "nct_id": "NCT03624023",
+          "section": "Page 26",
+          "physical_page": 26,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf#page=26",
+          "excerpt": "Page 26\n6.1.2 DOSING AND ADMINISTRATION Dosing Each subject will receive TWB-103 weekly up to 12 applications or till confirmed wound closure, whichever comes first. TWB-103 is applied to the ulcer at appropriate amount based on the ulcer area. The dosage of TWB-103 used in this study is 0.15 ml TWB-103/cm2 of ulcer area. Detailed protocol of preparing TWB-103 for clinical application will be provided by study sponsor. Before Administration (1) Before TWB-103 Treatment starts, the wound dressing and topical drugs used during screen period should be removed first. Attention should be paid to viscous substances such as gel or ointment and anti-microbial substances because they may interfere with the subsequent TWB-103 treatment by conferring physical barrier or cytotoxicity to cells in TWB-103. If such substance has been applied previously, the substance should be thoroughly washed off by flushing with sterile saline or wiping off with saline-saturated cotton swabs. (2) Wound debridement may be performed based on Investigator\u2019s judgment. Epinephrine is allowed",
+          "evidence_type": "extracted_protocol_text"
+        },
+        {
+          "citation": 4,
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "point_id": "6739e31f-b256-5d34-acdb-4a466113f9ed",
+          "title": "NCT03624023",
+          "nct_id": "NCT03624023",
+          "section": "Page 7",
+          "physical_page": 7,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf#page=7",
+          "excerpt": "Page 7\nTranswell Biotech Co., Ltd Protocol Version 3.0 CONFIDENTIAL 18-FDF-C002 25MAR2019 7 of 58 1 PROTOCOL SUMMARY 1.1 SYNOPSIS Title: A Pilot Phase I/II Study to Evaluate the Safety and Efficacy of TWB-103 in Treating Lower Limb Ulcers on Patients with Diabetes Mellitus Study Description: This study is designed in a Phase I/II, single-arm manner. This study plans to enroll 10 subjects (for 8 evaluable, per-protocol subjects) with diabetic lower limb ulcers for treating with up to 12 weekly applications of TWB-103 and evaluating the safety and efficacy of TWB-103. TWB-103 will be applied to the target ulcer wound once a week by the investigator, starting from Day 1, until wound closure is confirmed or up to 12 weekly applications. An ulcer wound is considered healed only after closure is confirmed at the visit 2 weeks later. Therefore, a wound closure should be observed at three consecutive visits (i.e. a duration of 2 weeks) for an ulcer to be deemed as",
+          "evidence_type": "extracted_protocol_text"
+        },
+        {
+          "citation": 5,
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "point_id": "0111d40b-13d1-511e-870e-3624697b28bb",
+          "title": "NCT03624023",
+          "nct_id": "NCT03624023",
+          "section": "Page 21",
+          "physical_page": 21,
+          "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03624023/Prot_SAP_000.pdf#page=21",
+          "excerpt": "Page 21\nTranswell Biotech Co., Ltd Protocol Version 3.0 CONFIDENTIAL 18-FDF-C002 25MAR2019 21 of 58 4 STUDY DESIGN 4.1 OVERALL DESIGN This study is to evaluate if applying TWB-103 on diabetic ulcer wound can speed up the wound healing in subjects with diabetic lower limb ulcer which has not shown healing for at least 4-week duration. This study is designed in a Phase I/II, single-arm manner. This study plans to enroll 10 subjects (including 8 evaluable per-protocol subjects) with diabetic lower limb ulcers for treating with up to 12 weekly applications of TWB-103 and evaluating the safety and efficacy. Eligibility will be checked during screening and at Day 1 Visit. The potential subjects with diabetic lower limb ulcer will be arranged to receive standard of care only for at least 2 weeks during screening period. The standard of care will be performed at the investigator\u2019s discretion based on the condition of each subject. Any subject whose study ulcer size decreases by 30%",
+          "evidence_type": "extracted_protocol_text"
+        }
+      ],
+      "timings_ms": {
+        "retrieval": 8106.022165971808,
+        "analysis": 3700.6915420060977,
+        "verification": 1922.2755420487374
+      }
+    },
+    {
+      "type": "done",
+      "request_id": "frontend-v3",
+      "duration_ms": 13748.117916984484
+    }
+  ],
+  "invalid_batch_status": 422,
+  "limitations": [
+    "Browser interaction and visual rendering were not automated."
+  ]
+}

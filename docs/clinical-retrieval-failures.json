@@ -1,0 +1,186 @@
+{
+  "scope": "Baseline failures; no retrieval tuning performed.",
+  "label_reviewer": "AI",
+  "failures": [
+    {
+      "id": "clinical-003",
+      "query": "How many patients with newly diagnosed type 2 diabetes and healthy controls are planned for NCT01729156?",
+      "split": "development",
+      "precision_at_5": 0.4,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "returned": [
+        {
+          "id": "1f5e422a-cf5c-59a4-9509-3284123125c1",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 3.410597324371338,
+          "section": "Inclusion Criteria",
+          "relevance_grade": 0
+        },
+        {
+          "id": "244bea97-f3d3-5f0b-bb80-ad0a291d7b4c",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 2.98618483543396,
+          "section": "<u>Study</u> Subjects",
+          "relevance_grade": 2
+        },
+        {
+          "id": "842d2961-5a3a-52a1-a6b1-c55437e0046c",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": 1.4522849321365356,
+          "section": "Summary",
+          "relevance_grade": 2
+        },
+        {
+          "id": "2a3c54cd-0305-5a4b-996c-1f91dc38170a",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": -0.6542882919311523,
+          "section": "Eligibility Criteria",
+          "relevance_grade": 0
+        },
+        {
+          "id": "417f4fb8-f9b5-5965-923f-71e66ff2815b",
+          "source_id": "636966e7c83067863d208f7fe4fa1c677c85e5726fa375a2fbbf849235a0319f",
+          "score": -1.4997484683990479,
+          "section": "Eligibility Criteria",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-008",
+      "query": "What is the primary safety endpoint in NCT03624023?",
+      "split": "development",
+      "precision_at_5": 0.2,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "returned": [
+        {
+          "id": "ab9b6066-d087-5e40-857e-65a2c922f0e0",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -1.044996738433838,
+          "section": "Page 46",
+          "relevance_grade": 0
+        },
+        {
+          "id": "f05ef8a9-1ec9-5c80-85d1-2dc92db68300",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -2.020845651626587,
+          "section": "Page 47",
+          "relevance_grade": 1
+        },
+        {
+          "id": "b66a854c-4646-518f-9721-b1111ee73d3d",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -3.7082533836364746,
+          "section": "Page 50",
+          "relevance_grade": 0
+        },
+        {
+          "id": "f2052064-4ae3-579e-9f7b-395785858cd2",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -9.89750862121582,
+          "section": "Page 4",
+          "relevance_grade": 0
+        },
+        {
+          "id": "f273c34e-fbbd-55fe-9c58-2b986ca43e7f",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -9.963308334350586,
+          "section": "Page 47",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-009",
+      "query": "What adverse-event threshold triggers stopping the entire study in NCT03624023?",
+      "split": "development",
+      "precision_at_5": 0.0,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "returned": [
+        {
+          "id": "18190e0d-243e-5083-98cb-c7741c39611d",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -2.9646427631378174,
+          "section": "Page 33",
+          "relevance_grade": 0
+        },
+        {
+          "id": "4476ed40-cd89-5ef3-b219-8474514342dc",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -3.323789358139038,
+          "section": "Page 38",
+          "relevance_grade": 0
+        },
+        {
+          "id": "63c33a89-29bf-5487-b763-361b8db60829",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -5.188681602478027,
+          "section": "Page 44",
+          "relevance_grade": 0
+        },
+        {
+          "id": "f0135f03-c224-5f43-8135-12db70f38ec9",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -5.57954740524292,
+          "section": "Page 43",
+          "relevance_grade": 0
+        },
+        {
+          "id": "bf83ae12-7a4e-5ee0-b961-ae6fa82bc634",
+          "source_id": "5a1855db693d0dd2443f80ab28bcc68a0963999ffd620ca4b9886567fdb81ef4",
+          "score": -5.827757358551025,
+          "section": "Page 42",
+          "relevance_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "clinical-013",
+      "query": "What is the minimum participant age in NCT02001051?",
+      "split": "development",
+      "precision_at_5": 0.0,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "returned": [
+        {
+          "id": "c1254136-f7b1-5870-8d70-ff407ddc433b",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -9.94884204864502,
+          "section": "Page 33",
+          "relevance_grade": 0
+        },
+        {
+          "id": "b5305340-7f41-5304-a347-5e0a3e1e59c8",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -10.243311882019043,
+          "section": "Page 66",
+          "relevance_grade": 0
+        },
+        {
+          "id": "642fb6aa-2cda-57fc-aa0a-abeb14102364",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -10.451800346374512,
+          "section": "Page 68",
+          "relevance_grade": 0
+        },
+        {
+          "id": "7aa0a2e4-a49a-528c-b854-be034ee484dd",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -10.664989471435547,
+          "section": "Page 46",
+          "relevance_grade": 0
+        },
+        {
+          "id": "fb3f9582-fc6b-5dad-af63-ce05d447e170",
+          "source_id": "c5444e49d2b1233d29d8814c9651520ccd2d7f5a357d86171da948d9d5b87871",
+          "score": -10.710707664489746,
+          "section": "Page 47",
+          "relevance_grade": 0
+        }
+      ]
+    }
+  ]
+}
