@@ -1,0 +1,35 @@
+{
+  "planning": "deep",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "controlled-retrieval-experiment",
+    "fixed-denominator-metrics",
+    "independent-label-gates"
+  ],
+  "allowed_write_scope": [
+    "backend/evaluation/retrieval_v7.py",
+    "backend/evaluation/review_v7.py",
+    "backend/tests/test_retrieval_v7.py",
+    "docs/*v7*",
+    "data/*v7*",
+    "IMPLEMENTATION.md",
+    "PROJECT_DETAILS.md",
+    "PROJECT_HANDOFF.md"
+  ],
+  "constraints": {
+    "cloud_upload_budget": 0,
+    "no_new_model_downloads_this_experiment": true,
+    "no_production_profile_change": true,
+    "never_retrieve_new_test_questions_during_development": true,
+    "no_automatic_push": true
+  },
+  "experiment_order": [
+    "Metrics at k=1,3,5 from recorded frozen rankings",
+    "Development-only 60 vs 100 candidates using unchanged cached models",
+    "Blind review of any new top-5 passages before scoring",
+    "150-question draft across disjoint 10-development/20-test trials; independent review required before freezing",
+    "Stronger reranker, then separate embedding experiment after baseline/labels are ready"
+  ]
+}

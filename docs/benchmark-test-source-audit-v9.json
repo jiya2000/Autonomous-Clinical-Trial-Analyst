@@ -1,0 +1,9 @@
+{
+  "questions": 100,
+  "trials": 20,
+  "proposed_hard_negatives": 20,
+  "literal_source_anchors_verified": 100,
+  "development_overlap": 0,
+  "status": "UNREVIEWED_NOT_FROZEN",
+  "caveat": "Literal occurrence and PDF hashes only; answer sufficiency and absence require independent review."
+}

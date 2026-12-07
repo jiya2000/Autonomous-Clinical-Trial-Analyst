@@ -1,0 +1,15 @@
+{
+  "status": "EXPECTED_FREEZE_REFUSAL",
+  "reason": "ValueError: Independent human reviewer declaration required",
+  "independent_reviews_received": 0,
+  "development_frozen": false,
+  "full_150_benchmark_frozen": false,
+  "source_packet": {
+    "questions": 50,
+    "answerable_reference_candidates": 40,
+    "negative_candidates_requiring_scope_or_absence_confirmation": 10
+  },
+  "remaining_test_questions_needing_source_authoring_and_review": 100,
+  "tuning_performed_this_turn": false,
+  "new_metrics_published": false
+}

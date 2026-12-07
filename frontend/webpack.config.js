@@ -30,8 +30,9 @@ module.exports = {
     }),
   ],
   devServer: {
+    host: '127.0.0.1',
     port: 3000,
     historyApiFallback: true,
-    proxy: [{ context: ['/ws', '/health', '/analyze', '/runs'], target: process.env.BACKEND_URL || 'http://localhost:8000', ws: true }],
+    proxy: [{ pathFilter: ['/ws', '/health', '/analyze', '/runs'], target: process.env.BACKEND_URL || 'http://localhost:8000', ws: true }],
   },
 };

@@ -1,0 +1,23 @@
+{
+  "status": "DEVELOPMENT_EXPERIMENT_COMPLETE_REVIEW_PENDING",
+  "changed_factor": "60 vs 100 retrieval candidates; cached models and other settings unchanged",
+  "development_questions": 14,
+  "identical_ordered_top_five_for_all_questions": true,
+  "blind_review_pairs": 60,
+  "decision": "Keep the existing 60-candidate production profile. No development quality score or new test-set result published.",
+  "independent_labels": "Not available; blank reviewer sheets and raw-agreement/adjudication tooling prepared",
+  "production_changed": false,
+  "new_test_questions_retrieved": 0,
+  "cloud_uploads": 0,
+  "new_models_downloaded": 0,
+  "ranking_file_sha256": "bec33e3467f721d6f1a7f4490ffc6f0b8bb1dccebc9cc6273ee497fe29d28531",
+  "timing_limitations": "Only the first query/index was explicitly warmed; no fair controlled latency advantage is claimed for either arm.",
+  "draft_benchmark": {
+    "status": "DRAFT_NOT_FROZEN_NOT_SCORED",
+    "development_questions": 50,
+    "test_questions": 100,
+    "development_trials": 10,
+    "test_trials": 20,
+    "independent_source_review_required": true
+  }
+}

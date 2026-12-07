@@ -1,0 +1,31 @@
+{
+  "scope": "Derived from the unchanged historical frozen v3 fresh rankings; no new retrieval or tuning on this set.",
+  "questions": 12,
+  "annotation": "AI-reviewed; not independent clinical validation",
+  "metrics_by_k": {
+    "1": {
+      "precision": 1.0,
+      "strict_precision": 1.0,
+      "returned_precision": 1.0,
+      "fill_rate": 1.0,
+      "hit": 1
+    },
+    "3": {
+      "precision": 0.75,
+      "strict_precision": 0.6388888888888888,
+      "returned_precision": 0.75,
+      "fill_rate": 1.0,
+      "hit": 1
+    },
+    "5": {
+      "precision": 0.5666666666666667,
+      "strict_precision": 0.48333333333333334,
+      "returned_precision": 0.5666666666666667,
+      "fill_rate": 1.0,
+      "hit": 1
+    }
+  },
+  "source": "docs/fresh-retrieval-v3.json",
+  "source_sha256": "4cff39b4760222705e39491be50801a3248fadfb35d72a06335d79826a4b0d46",
+  "threshold_warning": "Dropping weak passages cannot increase fixed-denominator P@k by itself; missing slots remain misses. Returned precision and coverage are separate."
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "backend_tests": {
+    "passed": 155,
+    "seconds": 2.83
+  },
+  "new_metric_review_tests": 9,
+  "preservation": {
+    "files_checked": 112,
+    "unchanged": true,
+    "reserved_cloud_pages": 20,
+    "historical_cloud_documents": 4,
+    "cloud_upload_budget": 0
+  },
+  "prior_reports_unchanged": 84,
+  "verified_sources": {
+    "backend/evaluation/retrieval_v7.py": "c73f4e19cb1ff83d84fb604be6010abc8c7b8f46798e9c28045cbd91205b3548",
+    "backend/evaluation/review_v7.py": "88f83d29abb1853dbd06b28b55a4a0c69f5191fbbd2ca0e4dcc3b713b43159c7",
+    "backend/tests/test_retrieval_v7.py": "357bad2a13f3d489007e50fe0f4e1bbe324828041b875315eee3d992d6b19e95"
+  },
+  "experiment": "Actual cached-model development60vs100, identical ordered top-five; no promotion",
+  "label_status": "Independent review pending; new150question pack is draft, not frozen/scored",
+  "limits": [
+    "No new test-set retrieval or model evaluation",
+    "No new cloud uploads or model downloads",
+    "No stronger reranker/embedding/production change",
+    "No independent review labels available in this turn"
+  ]
+}

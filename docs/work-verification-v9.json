@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "tests": {
+    "tests": 186,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 186
+  },
+  "command": "cd backend && .venv/bin/python -m pytest tests -q",
+  "frontend": "No test script is defined; no frontend changes in v9.",
+  "new_synthetic_tests": 23,
+  "protected_files_checked": 359,
+  "protected_files_changed": [],
+  "benchmark_frozen": false,
+  "development_pack_and_forms": "unchanged",
+  "test_authoring": {
+    "questions": 100,
+    "trials": 20,
+    "proposed_hard_negatives": 20,
+    "literal_source_anchors_verified": 100,
+    "development_overlap": 0,
+    "status": "UNREVIEWED_NOT_FROZEN",
+    "caveat": "Literal occurrence and PDF hashes only; answer sufficiency and absence require independent review."
+  },
+  "review_comparison": "Implemented and synthetic-tested; no actual reviews received/compared",
+  "reranker_experiment": "Code/config only; NOT RUN. Injected synthetic scorer tests only; no weight loading.",
+  "quality_metrics": "No new retrieval or answer-quality results",
+  "cloud_operations": 0,
+  "model_downloads": 0,
+  "retrieval_runs": 0,
+  "documentation": "PROJECT_DETAILS.md updated; prior copy saved in docs/project-details-before-v9.md",
+  "limitations": [
+    "Independent human reviews pending; no freeze marker created.",
+    "Test sources checked for literal quote occurrence; semantic sufficiency and hard-negative absence unreviewed.",
+    "No full live service integration or browser test run in this restricted task."
+  ]
+}

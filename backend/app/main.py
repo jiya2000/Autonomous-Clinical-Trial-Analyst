@@ -3,8 +3,10 @@ from __future__ import annotations
 import asyncio
 from contextlib import asynccontextmanager
 import logging
+import hmac
+import ipaddress
 from uuid import uuid4
-from fastapi import Header, FastAPI, HTTPException, WebSocket, WebSocketDisconnect
+from fastapi import Header, Request, FastAPI, HTTPException, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from .agents import build_workflow
@@ -34,7 +36,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="Autonomous Clinical Trial Analyst", lifespan=lifespan)
 app.add_middleware(CORSMiddleware, allow_origins=settings.cors_origins,
-    allow_credentials=False, allow_methods=["GET", "POST", "DELETE"], allow_headers=["Content-Type", "Authorization"])
+    allow_credentials=False, allow_methods=["GET", "POST", "DELETE"], allow_headers=["Content-Type", "Authorization", "X-Analyst-Key"])
 
 
 class BatchRequest(BaseModel):
@@ -61,8 +63,21 @@ def run_error(exc):
     return HTTPException(code,str(exc))
 
 
+def authorize_creation(peer, provided):
+    """Run capabilities protect ownership; admission protects shared compute/history."""
+    expected=settings.api_access_key.get_secret_value() if settings.api_access_key else ''
+    if expected:
+        if not isinstance(provided,str) or not hmac.compare_digest(provided.encode(),expected.encode()):
+            raise HTTPException(401,'A valid server access key is required')
+    else:
+        try:local=ipaddress.ip_address(peer or '').is_loopback
+        except ValueError:local=False
+        if not local:raise HTTPException(403,'Remote run creation requires a configured API_ACCESS_KEY')
+
+
 @app.post('/runs',status_code=201)
-async def create_run(body: NewRun):
+async def create_run(body: NewRun, request: Request, x_analyst_key: str | None=Header(default=None)):
+    authorize_creation(request.client.host if request.client else None,x_analyst_key)
     if not body.query.strip():raise HTTPException(422,'Query cannot be blank')
     try:
         run_id,token=await app.state.runner.persistent.create(body.query.strip())
@@ -105,7 +120,8 @@ async def health_check() -> dict:
 
 
 @app.post("/analyze/batch")
-async def analyze_batch(body: BatchRequest) -> dict:
+async def analyze_batch(body: BatchRequest, request: Request, x_analyst_key: str | None=Header(default=None)) -> dict:
+    authorize_creation(request.client.host if request.client else None,x_analyst_key)
     if any(not q.strip() or len(q) > 4000 for q in body.queries):
         raise HTTPException(422, "Each query must contain 1–4000 characters.")
     return {"results": await app.state.runner.batch(body.queries)}
@@ -164,6 +180,10 @@ async def websocket_endpoint(websocket: WebSocket, client_id: str) -> None:
                     query=row['query']
                 except (RunAccessError,TypeError):
                     await send({'type':'error','request_id':run_id,'content':'Run not found or invalid token'});continue
+            if run_id is None:
+                try:authorize_creation(websocket.client.host if websocket.client else None,data.get('access_key'))
+                except HTTPException as exc:
+                    await send({'type':'error','request_id':data.get('request_id'),'content':exc.detail});continue
             request_id = run_id or data.get("request_id")
             if not isinstance(request_id, str) or not 1 <= len(request_id) <= 100:
                 request_id = str(uuid4())

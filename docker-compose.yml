@@ -16,6 +16,10 @@ services:
       LLAMA_CLOUD_API_KEY: ${LLAMA_CLOUD_API_KEY:-}
       LLAMA_CLOUD_PAGE_BUDGET: ${LLAMA_CLOUD_PAGE_BUDGET:-0}
       LLAMA_CLOUD_MAX_DOCUMENT_PAGES: ${LLAMA_CLOUD_MAX_DOCUMENT_PAGES:-10}
+      API_ACCESS_KEY: ${API_ACCESS_KEY:-}
+      ORIGINAL_PDF_ROOT: /data/protocols
+      SOURCE_MANIFEST_PATH: /reports/source-corpus.json
+      EVIDENCE_VERIFICATION: ${EVIDENCE_VERIFICATION:-false}
       HF_HOME: /app/.cache/huggingface
     depends_on:
       - qdrant
@@ -23,7 +27,7 @@ services:
       - "127.0.0.1:8000:8000"
     volumes:
       - ./data:/data
-      - ./docs:/reports
+      - ./docs:/reports:ro
       - ./diabetes_trials.json:/app/diabetes_trials.json:ro
       - model_cache:/app/.cache/huggingface
   frontend:

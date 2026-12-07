@@ -1,0 +1,31 @@
+{
+  "planning": "deep",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "explicit-limited-tasks",
+    "review-comparison",
+    "frozen-gated-harness",
+    "100-source-authored-test-questions"
+  ],
+  "allowed_write_scope": [
+    "backend/evaluation/*v9.py",
+    "backend/tests/test_*v9.py",
+    "config/*v9.json",
+    "docs/*v9*",
+    "data/benchmark-v9",
+    "PROJECT_DETAILS.md"
+  ],
+  "constraints": {
+    "no_tuning": true,
+    "no_model_downloads_or_inference": true,
+    "no_retrieval_runs": true,
+    "no_cloud_spend": true,
+    "no_real_reviewer_labels_identities_or_adjudications": true,
+    "existing_development_pack_and_forms_immutable": true,
+    "existing_indexes_reports_ledgers_frozen_artifacts_immutable": true,
+    "only_existing_file_exception": "PROJECT_DETAILS.md explicitly requested update",
+    "no_automatic_push": true
+  }
+}

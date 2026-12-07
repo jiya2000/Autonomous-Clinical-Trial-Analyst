@@ -114,7 +114,7 @@ def test_api_websocket_disconnect_restart_and_token_replay(monkeypatch):
     from app import main
     counts=[0,0,0]
     monkeypatch.setattr(main,'build_workflow',lambda:workflow(counts))
-    with TestClient(main.app) as client:
+    with TestClient(main.app, client=("127.0.0.1",50000)) as client:
         created=client.post('/runs',json={'query':'question'}).json()
         run_id,token=created['request_id'],created['run_token'];auth={'Authorization':'Bearer '+token}
         assert client.get('/runs/'+run_id).status_code==401
@@ -128,7 +128,7 @@ def test_api_websocket_disconnect_restart_and_token_replay(monkeypatch):
             if client.get('/runs/'+run_id,headers=auth).json()['status']=='completed':break
             time.sleep(.02)
         assert client.get('/runs/'+run_id,headers=auth).json()['status']=='completed'
-    with TestClient(main.app) as client:
+    with TestClient(main.app, client=("127.0.0.1",50000)) as client:
         with client.websocket_connect('/ws/chat/reconnected') as ws:
             ws.send_json({'run_id':run_id,'run_token':token,'after_event_id':0})
             events=[]
@@ -156,7 +156,7 @@ async def test_expired_lease_cannot_duplicate_live_worker(tmp_path):
 def test_batch_returns_ownership_capability(monkeypatch):
     from app import main
     counts=[0,0,0];monkeypatch.setattr(main,'build_workflow',lambda:workflow(counts))
-    with TestClient(main.app) as client:
+    with TestClient(main.app, client=("127.0.0.1",50000)) as client:
         result=client.post('/analyze/batch',json={'queries':['question']}).json()['results'][0]
         assert result['type']=='answer' and result['run_token']
         auth={'Authorization':'Bearer '+result['run_token']}

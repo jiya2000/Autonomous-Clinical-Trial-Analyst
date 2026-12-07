@@ -1,0 +1,26 @@
+{
+  "planning": "compact",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "user-requested-test-and-security-review",
+    "interview-claim-audit",
+    "maintained-documentation"
+  ],
+  "source_code_mode": "read-only",
+  "allowed_writes": [
+    "docs/interview-audit-v5.json",
+    "docs/interview-readiness-v5.md",
+    "docs/interview-audit-policy-v5.json",
+    "IMPLEMENTATION.md",
+    "PROJECT_HANDOFF.md",
+    "data/interview-*-v5.json"
+  ],
+  "constraints": {
+    "cloud_upload_budget": 0,
+    "preserve_baseline": true,
+    "no_source_fixes_in_review": true,
+    "no_automatic_push": true
+  }
+}

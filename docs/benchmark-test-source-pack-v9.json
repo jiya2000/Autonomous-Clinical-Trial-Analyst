@@ -1,0 +1,2141 @@
+{
+  "version": "v9",
+  "status": "AI_ASSISTED_UNREVIEWED_NOT_FROZEN_NOT_SCORED",
+  "questions": [
+    {
+      "id": "v9-test-001",
+      "nct_id": "NCT03500640",
+      "split": "test",
+      "query": "In NCT03500640, what baseline age criterion is specified?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "xclusion Criteria To maximize generalizability and potential for broad dissemination, eligibility requirements were designed to be minimal. Inclusion criteria were as follows: (1) Age 65+ years at baseline with no upper age limit, acknowledging that other exclusionary criteria would be present for the oldest old, (2) BMI ≥ 27 kg/m2 confirmed at a screening/baseline visit, (3) Fasting plasma glucose >100-125 mg/dl or HbA1c >5.7-6.4% mg/dl confirmed at screening/baseline visit, (4) Medical clearance and approval for participation in the in",
+      "reference_evidence": [
+        {
+          "source_sha256": "98133d41032559e44fc5fb69ec194717e6ab443ee6080da8b177680f4ed3006c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03500640/Prot_000.pdf",
+          "physical_page": 13,
+          "quote": "xclusion Criteria To maximize generalizability and potential for broad dissemination, eligibility requirements were designed to be minimal. Inclusion criteria were as follows: (1) Age 65+ years at baseline with no upper age limit, acknowledging that other exclusionary criteria would be present for the oldest old, (2) BMI ≥ 27 kg/m2 confirmed at a screening/baseline visit, (3) Fasting plasma glucose >100-125 mg/dl or HbA1c >5.7-6.4% mg/dl confirmed at screening/baseline visit, (4) Medical clearance and approval for participation in the in"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-002",
+      "nct_id": "NCT03500640",
+      "split": "test",
+      "query": "In NCT03500640, what baseline BMI minimum is specified?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "Inclusion criteria were as follows: (1) Age 65+ years at baseline with no upper age limit, acknowledging that other exclusionary criteria would be present for the oldest old, (2) BMI ≥ 27 kg/m2 confirmed at a screening/baseline visit, (3) Fasting plasma glucose >100-125 mg/dl or HbA1c >5.7-6.4% mg/dl confirmed at screening/baseline visit, (4) Medical clearance and approval for participation in the intervention protocol was required from all enrolled. If, for any reason, the provider believed that participation in a 24-month diet, a",
+      "reference_evidence": [
+        {
+          "source_sha256": "98133d41032559e44fc5fb69ec194717e6ab443ee6080da8b177680f4ed3006c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03500640/Prot_000.pdf",
+          "physical_page": 13,
+          "quote": "Inclusion criteria were as follows: (1) Age 65+ years at baseline with no upper age limit, acknowledging that other exclusionary criteria would be present for the oldest old, (2) BMI ≥ 27 kg/m2 confirmed at a screening/baseline visit, (3) Fasting plasma glucose >100-125 mg/dl or HbA1c >5.7-6.4% mg/dl confirmed at screening/baseline visit, (4) Medical clearance and approval for participation in the intervention protocol was required from all enrolled. If, for any reason, the provider believed that participation in a 24-month diet, a"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-003",
+      "nct_id": "NCT03500640",
+      "split": "test",
+      "query": "In NCT03500640, when is the primary endpoint assessed?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "understanding of safe and effective lifestyle intervention weight management and preventive chronic care strategies for individuals aged 60+. 4.0 Study Endpoints The Sustain study primary endpoint is 24-months, and important secondary endpoints are examined at 18, 12, and 6-months. All study endpoints are indexed from baseline assessment; however, randomization does not occur until the six-month assessment. 5.0 Study Intervention Session 0 added 4/1/20 (when sessions 1- 4 in-person meetings were stopped) DPP Base Intervention Sequence: All Partic",
+      "reference_evidence": [
+        {
+          "source_sha256": "98133d41032559e44fc5fb69ec194717e6ab443ee6080da8b177680f4ed3006c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03500640/Prot_000.pdf",
+          "physical_page": 10,
+          "quote": "understanding of safe and effective lifestyle intervention weight management and preventive chronic care strategies for individuals aged 60+. 4.0 Study Endpoints The Sustain study primary endpoint is 24-months, and important secondary endpoints are examined at 18, 12, and 6-months. All study endpoints are indexed from baseline assessment; however, randomization does not occur until the six-month assessment. 5.0 Study Intervention Session 0 added 4/1/20 (when sessions 1- 4 in-person meetings were stopped) DPP Base Intervention Sequence: All Partic"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-004",
+      "nct_id": "NCT03500640",
+      "split": "test",
+      "query": "In NCT03500640, when does randomization occur?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ain study primary endpoint is 24-months, and important secondary endpoints are examined at 18, 12, and 6-months. All study endpoints are indexed from baseline assessment; however, randomization does not occur until the six-month assessment. 5.0 Study Intervention Session 0 added 4/1/20 (when sessions 1- 4 in-person meetings were stopped) DPP Base Intervention Sequence: All Participants Distribute Core Sessions Workbook and Self-Monitoring Materials (45-60 minutes, weekly) 0-Be a Good Phone Group Member 1-Welcome to the Sustain-DPP Study 2-Be a Calorie",
+      "reference_evidence": [
+        {
+          "source_sha256": "98133d41032559e44fc5fb69ec194717e6ab443ee6080da8b177680f4ed3006c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03500640/Prot_000.pdf",
+          "physical_page": 10,
+          "quote": "ain study primary endpoint is 24-months, and important secondary endpoints are examined at 18, 12, and 6-months. All study endpoints are indexed from baseline assessment; however, randomization does not occur until the six-month assessment. 5.0 Study Intervention Session 0 added 4/1/20 (when sessions 1- 4 in-person meetings were stopped) DPP Base Intervention Sequence: All Participants Distribute Core Sessions Workbook and Self-Monitoring Materials (45-60 minutes, weekly) 0-Be a Good Phone Group Member 1-Welcome to the Sustain-DPP Study 2-Be a Calorie"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-005",
+      "nct_id": "NCT03500640",
+      "split": "test",
+      "query": "In NCT03500640, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "98133d41032559e44fc5fb69ec194717e6ab443ee6080da8b177680f4ed3006c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03500640/Prot_000.pdf",
+          "physical_page": 13,
+          "quote": "xclusion Criteria To maximize generalizability and potential for broad dissemination, eligibility requirements were designed to be minimal. Inclusion criteria were as follows: (1) Age 65+ years at baseline with no upper age limit, acknowledging that other exclusionary criteria would be present for the oldest old, (2) BMI ≥ 27 kg/m2 confirmed at a screening/baseline visit, (3) Fasting plasma glucose >100-125 mg/dl or HbA1c >5.7-6.4% mg/dl confirmed at screening/baseline visit, (4) Medical clearance and approval for participation in the in"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-006",
+      "nct_id": "NCT03760640",
+      "split": "test",
+      "query": "In NCT03760640, what minimum age is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "eristics [1] Men or women diagnosed (clinically) with T1D for at least 1 year prior to screening and continuously using insulin for at least 1 year Patient Characteristics [2] Are at least 18 years of age [3] Male patients: a) No male contraception required. [4] Female patients: a) Women not of childbearing potential may participate and include those who are: i) infertile due to surgical sterilization (hysterectomy, bilateral oophorectomy, or tubal ligation), congenital anomaly such as Mullerian agenesis Or ii) postmenopausal – defined as ei",
+      "reference_evidence": [
+        {
+          "source_sha256": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03760640/Prot_000.pdf",
+          "physical_page": 24,
+          "quote": "eristics [1] Men or women diagnosed (clinically) with T1D for at least 1 year prior to screening and continuously using insulin for at least 1 year Patient Characteristics [2] Are at least 18 years of age [3] Male patients: a) No male contraception required. [4] Female patients: a) Women not of childbearing potential may participate and include those who are: i) infertile due to surgical sterilization (hysterectomy, bilateral oophorectomy, or tubal ligation), congenital anomaly such as Mullerian agenesis Or ii) postmenopausal – defined as ei"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-007",
+      "nct_id": "NCT03760640",
+      "split": "test",
+      "query": "In NCT03760640, what sensor-glucose target interval is used in the primary comparison?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "Med 670G system while in Auto Mode as much as possible. The study is designed to compare LY900014 and Humalog with respect to the duration of time glucose values are within range (70 to 180 mg/dL). Treatment Arms and Duration: The study includes a 1-week screening period and a 2-week lead-in period followed by a 2-period crossover, each period consisting of 4 weeks of treatment, and a 2-week post-treatment safety follow-up. Following the lead-in period, a 3-day pilot safety assessment will be conducted at a single site for the first",
+      "reference_evidence": [
+        {
+          "source_sha256": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03760640/Prot_000.pdf",
+          "physical_page": 8,
+          "quote": "Med 670G system while in Auto Mode as much as possible. The study is designed to compare LY900014 and Humalog with respect to the duration of time glucose values are within range (70 to 180 mg/dL). Treatment Arms and Duration: The study includes a 1-week screening period and a 2-week lead-in period followed by a 2-period crossover, each period consisting of 4 weeks of treatment, and a 2-week post-treatment safety follow-up. Following the lead-in period, a 3-day pilot safety assessment will be conducted at a single site for the first"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-008",
+      "nct_id": "NCT03760640",
+      "split": "test",
+      "query": "In NCT03760640, what alpha level and confidence interval level are planned?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ata collected during the safety follow-up period will not be used for comparisons between treatments. Unless otherwise noted, all tests of treatment effects will be conducted at a 2-sided alpha level of 0.10, and confidence intervals (CIs) will be calculated at 90%, 2-sided. Treatment comparisons will be performed for the primary objective at the full significance level of 0.10. No multiplicity adjustments will be made for the analysis of secondary and exploratory objectives. Baseline is defined as the last nonmissing measurement at or b",
+      "reference_evidence": [
+        {
+          "source_sha256": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03760640/Prot_000.pdf",
+          "physical_page": 8,
+          "quote": "ata collected during the safety follow-up period will not be used for comparisons between treatments. Unless otherwise noted, all tests of treatment effects will be conducted at a 2-sided alpha level of 0.10, and confidence intervals (CIs) will be calculated at 90%, 2-sided. Treatment comparisons will be performed for the primary objective at the full significance level of 0.10. No multiplicity adjustments will be made for the analysis of secondary and exploratory objectives. Baseline is defined as the last nonmissing measurement at or b"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-009",
+      "nct_id": "NCT03760640",
+      "split": "test",
+      "query": "In NCT03760640, what adverse-event observation period is analyzed?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": ", all efficacy and safety analyses will be conducted on the Randomized Population. Analyses of adverse events (AEs) will include all data collected during the course of the entire 4-week treatment period for each treatment regardless of investigational product (IP) use. Analyses of hypoglycemia will be conducted from first dose to last dose of IP in each 4-week treatment period. Data collected during the safety follow-up period will not be used for comparisons between treatments. Unless otherwise noted, all tests of treatment effects will be condu",
+      "reference_evidence": [
+        {
+          "source_sha256": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03760640/Prot_000.pdf",
+          "physical_page": 8,
+          "quote": ", all efficacy and safety analyses will be conducted on the Randomized Population. Analyses of adverse events (AEs) will include all data collected during the course of the entire 4-week treatment period for each treatment regardless of investigational product (IP) use. Analyses of hypoglycemia will be conducted from first dose to last dose of IP in each 4-week treatment period. Data collected during the safety follow-up period will not be used for comparisons between treatments. Unless otherwise noted, all tests of treatment effects will be condu"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-010",
+      "nct_id": "NCT03760640",
+      "split": "test",
+      "query": "In NCT03760640, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "1bd1a88f3802e841ab927d4977ba8fd56ef793bde1972983689fc74dabd1438c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/40/NCT03760640/Prot_000.pdf",
+          "physical_page": 24,
+          "quote": "eristics [1] Men or women diagnosed (clinically) with T1D for at least 1 year prior to screening and continuously using insulin for at least 1 year Patient Characteristics [2] Are at least 18 years of age [3] Male patients: a) No male contraception required. [4] Female patients: a) Women not of childbearing potential may participate and include those who are: i) infertile due to surgical sterilization (hysterectomy, bilateral oophorectomy, or tubal ligation), congenital anomaly such as Mullerian agenesis Or ii) postmenopausal – defined as ei"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-011",
+      "nct_id": "NCT02564211",
+      "split": "test",
+      "query": "In NCT02564211, what minimum age applies at informed consent?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "will be enrolled in this trial. Subject Inclusion Criteria5.1.2 In order to be eligible for participation in this trial, the subject must: At Visit 1/Screening 1) have T2DM 2) be ≥20 years of age on the day of signing the informed consent form 3) meet any one of following criteria at Visit 1: Group A (pre-treatment period is 10 weeks): HbA1c ≥6.5% and ≤9.0% • is currently treated with diet and exercise therapy, AND • has been on a stable dose of sitagliptin 50 mg q.d. for 4 weeks or longer, AND • has been on any additional antihyper",
+      "reference_evidence": [
+        {
+          "source_sha256": "9f59313ccca5bd1180bce46420091658f3dca47611fd1a7eac63690e2b1fc9a0",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/11/NCT02564211/Prot_SAP_000.pdf",
+          "physical_page": 18,
+          "quote": "will be enrolled in this trial. Subject Inclusion Criteria5.1.2 In order to be eligible for participation in this trial, the subject must: At Visit 1/Screening 1) have T2DM 2) be ≥20 years of age on the day of signing the informed consent form 3) meet any one of following criteria at Visit 1: Group A (pre-treatment period is 10 weeks): HbA1c ≥6.5% and ≤9.0% • is currently treated with diet and exercise therapy, AND • has been on a stable dose of sitagliptin 50 mg q.d. for 4 weeks or longer, AND • has been on any additional antihyper"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-012",
+      "nct_id": "NCT02564211",
+      "split": "test",
+      "query": "In NCT02564211, what ipragliflozin dose and frequency are specified?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ndication Type 2 Diabetes Mellitus Trial Type Interventional Type of control No treatment control Route of administration Oral Trial Blinding Unblinded Open-label Treatment Groups Ipragliflozin 50 mg once-daily (q.d.) Number of trial subjects Approximately 75 subjects will be enrolled. Estimated duration of trial The Sponsor estimates that the trial will require approximately 18 months from the time the first subject signs the informed consent until the last subject’s last study-related phone call or visit. Study Duration: From September 2015",
+      "reference_evidence": [
+        {
+          "source_sha256": "9f59313ccca5bd1180bce46420091658f3dca47611fd1a7eac63690e2b1fc9a0",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/11/NCT02564211/Prot_SAP_000.pdf",
+          "physical_page": 11,
+          "quote": "ndication Type 2 Diabetes Mellitus Trial Type Interventional Type of control No treatment control Route of administration Oral Trial Blinding Unblinded Open-label Treatment Groups Ipragliflozin 50 mg once-daily (q.d.) Number of trial subjects Approximately 75 subjects will be enrolled. Estimated duration of trial The Sponsor estimates that the trial will require approximately 18 months from the time the first subject signs the informed consent until the last subject’s last study-related phone call or visit. Study Duration: From September 2015"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-013",
+      "nct_id": "NCT02564211",
+      "split": "test",
+      "query": "In NCT02564211, over what duration is safety and tolerability assessed?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "on sitagliptin 50 mg monotherapy in addition to diet and exercise therapy: Objective: To assess safety and tolerability of the addition of treatment with ipragliflozin 50 mg q.d. over 52 weeks. Secondary Objective(s) & Hypothesis(es)3.2 In Japanese patients with T2DM who have inadequate glycemic control on sitagliptin 50 mg monotherapy in addition to diet and exercise therapy: Objective: To describe the effect of the addition of ipragliflozin 50 mg q.d. on the change from baseline (Week 0) in HbA1c over 52 weeks. Tertiary Objectives3.3",
+      "reference_evidence": [
+        {
+          "source_sha256": "9f59313ccca5bd1180bce46420091658f3dca47611fd1a7eac63690e2b1fc9a0",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/11/NCT02564211/Prot_SAP_000.pdf",
+          "physical_page": 14,
+          "quote": "on sitagliptin 50 mg monotherapy in addition to diet and exercise therapy: Objective: To assess safety and tolerability of the addition of treatment with ipragliflozin 50 mg q.d. over 52 weeks. Secondary Objective(s) & Hypothesis(es)3.2 In Japanese patients with T2DM who have inadequate glycemic control on sitagliptin 50 mg monotherapy in addition to diet and exercise therapy: Objective: To describe the effect of the addition of ipragliflozin 50 mg q.d. on the change from baseline (Week 0) in HbA1c over 52 weeks. Tertiary Objectives3.3"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-014",
+      "nct_id": "NCT02564211",
+      "split": "test",
+      "query": "In NCT02564211, approximately how many subjects are planned?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "pe of control No treatment control Route of administration Oral Trial Blinding Unblinded Open-label Treatment Groups Ipragliflozin 50 mg once-daily (q.d.) Number of trial subjects Approximately 75 subjects will be enrolled. Estimated duration of trial The Sponsor estimates that the trial will require approximately 18 months from the time the first subject signs the informed consent until the last subject’s last study-related phone call or visit. Study Duration: From September 2015 to April 2017 (Subject enrollment will be discontinued once",
+      "reference_evidence": [
+        {
+          "source_sha256": "9f59313ccca5bd1180bce46420091658f3dca47611fd1a7eac63690e2b1fc9a0",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/11/NCT02564211/Prot_SAP_000.pdf",
+          "physical_page": 11,
+          "quote": "pe of control No treatment control Route of administration Oral Trial Blinding Unblinded Open-label Treatment Groups Ipragliflozin 50 mg once-daily (q.d.) Number of trial subjects Approximately 75 subjects will be enrolled. Estimated duration of trial The Sponsor estimates that the trial will require approximately 18 months from the time the first subject signs the informed consent until the last subject’s last study-related phone call or visit. Study Duration: From September 2015 to April 2017 (Subject enrollment will be discontinued once"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-015",
+      "nct_id": "NCT02564211",
+      "split": "test",
+      "query": "In NCT02564211, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "9f59313ccca5bd1180bce46420091658f3dca47611fd1a7eac63690e2b1fc9a0",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/11/NCT02564211/Prot_SAP_000.pdf",
+          "physical_page": 18,
+          "quote": "will be enrolled in this trial. Subject Inclusion Criteria5.1.2 In order to be eligible for participation in this trial, the subject must: At Visit 1/Screening 1) have T2DM 2) be ≥20 years of age on the day of signing the informed consent form 3) meet any one of following criteria at Visit 1: Group A (pre-treatment period is 10 weeks): HbA1c ≥6.5% and ≤9.0% • is currently treated with diet and exercise therapy, AND • has been on a stable dose of sitagliptin 50 mg q.d. for 4 weeks or longer, AND • has been on any additional antihyper"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-016",
+      "nct_id": "NCT03416270",
+      "split": "test",
+      "query": "In NCT03416270, what age inclusion criterion is specified?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "Netherlands (Groningen) and Canada (Toronto). Inclusion criteria: 1. Male or female subjects diagnosed with T2D ≥12 months prior to informed consent; 2. eGFR ≥30 ml/min/1.73m2; 3. Age >18 years; 4. HbA1c 6.5%-10.5%; 5. Body Mass Index (BMI) 18.5-45.0 kg/m2; 6. Blood pressure £160/110 and ³90/60 at screening, 7. Heart failure with New York Heart Association (NYHA) class 2-3 symptoms and ejection fraction ³20% 8. Stable dose of maximally tolerated ACE inhibitor, angiotensin receptor blocker or renin inhibitor for at least 30 days 9.",
+      "reference_evidence": [
+        {
+          "source_sha256": "0549b8245db57a7829f4caa64b8e087139e221c312a2a3ec0a367f39b75f5a05",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT03416270/Prot_000.pdf",
+          "physical_page": 17,
+          "quote": "Netherlands (Groningen) and Canada (Toronto). Inclusion criteria: 1. Male or female subjects diagnosed with T2D ≥12 months prior to informed consent; 2. eGFR ≥30 ml/min/1.73m2; 3. Age >18 years; 4. HbA1c 6.5%-10.5%; 5. Body Mass Index (BMI) 18.5-45.0 kg/m2; 6. Blood pressure £160/110 and ³90/60 at screening, 7. Heart failure with New York Heart Association (NYHA) class 2-3 symptoms and ejection fraction ³20% 8. Stable dose of maximally tolerated ACE inhibitor, angiotensin receptor blocker or renin inhibitor for at least 30 days 9."
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-017",
+      "nct_id": "NCT03416270",
+      "split": "test",
+      "query": "In NCT03416270, what ertugliflozin dose, route and comparator are assigned?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "D-HF patients taking standard HF therapies. Study population: Male and female subjects with heart failure and T2D, as described below. Intervention: Patients will be randomized to 15 mg tablet PO ertugliflozin daily or a matched placebo. Main study parameters/endpoints: Change in natriuresis Nature and extent of the burden and risks associated with participation, benefit and group relatedness: Patients visit the outpatient clinic on a more regular basis than standard patient care - i.e. at study inclusion and at each study visit for clinic",
+      "reference_evidence": [
+        {
+          "source_sha256": "0549b8245db57a7829f4caa64b8e087139e221c312a2a3ec0a367f39b75f5a05",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT03416270/Prot_000.pdf",
+          "physical_page": 8,
+          "quote": "D-HF patients taking standard HF therapies. Study population: Male and female subjects with heart failure and T2D, as described below. Intervention: Patients will be randomized to 15 mg tablet PO ertugliflozin daily or a matched placebo. Main study parameters/endpoints: Change in natriuresis Nature and extent of the burden and risks associated with participation, benefit and group relatedness: Patients visit the outpatient clinic on a more regular basis than standard patient care - i.e. at study inclusion and at each study visit for clinic"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-018",
+      "nct_id": "NCT03416270",
+      "split": "test",
+      "query": "In NCT03416270, what total sample size is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "baseline FENa of 22±7, to be able to detect a 40% increase in FENa with an 80% power and a two-tailed alpha = 0.05, 18 patients per group are required, for a total sample size of n=36. This sample size is similar to those successfully used in previous studies2, and sufficient to measure secondary endpoints related to Na+ handling27,28, renal function2, arterial stiffness, plasma volume7, systemic vascular resistance 29 and measures of neurohormonal function10,17,18. Randomization will be stratified to assure equal numbers of HF",
+      "reference_evidence": [
+        {
+          "source_sha256": "0549b8245db57a7829f4caa64b8e087139e221c312a2a3ec0a367f39b75f5a05",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT03416270/Prot_000.pdf",
+          "physical_page": 19,
+          "quote": "baseline FENa of 22±7, to be able to detect a 40% increase in FENa with an 80% power and a two-tailed alpha = 0.05, 18 patients per group are required, for a total sample size of n=36. This sample size is similar to those successfully used in previous studies2, and sufficient to measure secondary endpoints related to Na+ handling27,28, renal function2, arterial stiffness, plasma volume7, systemic vascular resistance 29 and measures of neurohormonal function10,17,18. Randomization will be stratified to assure equal numbers of HF"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-019",
+      "nct_id": "NCT03416270",
+      "split": "test",
+      "query": "In NCT03416270, how long does dosing with ertugliflozin or placebo last?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "d. At the end of the treatment period (at visits 3, 4, and 8), the patient will take study medication BEFORE physiological procedures are performed. Visit 7 and 8 After a total of 12 weeks of dosing with ertugliflozin or placebo, patients will return for a final set of physiological assessments as described in Visit 3 (Visit 8). One email/phone visit (visit 7) will be conducted. Research staff will remind patient to start the modified diet one week prior to visit 8; collect the 24 hour urine one day before visit 8 and to take the lithium pill",
+      "reference_evidence": [
+        {
+          "source_sha256": "0549b8245db57a7829f4caa64b8e087139e221c312a2a3ec0a367f39b75f5a05",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT03416270/Prot_000.pdf",
+          "physical_page": 16,
+          "quote": "d. At the end of the treatment period (at visits 3, 4, and 8), the patient will take study medication BEFORE physiological procedures are performed. Visit 7 and 8 After a total of 12 weeks of dosing with ertugliflozin or placebo, patients will return for a final set of physiological assessments as described in Visit 3 (Visit 8). One email/phone visit (visit 7) will be conducted. Research staff will remind patient to start the modified diet one week prior to visit 8; collect the 24 hour urine one day before visit 8 and to take the lithium pill"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-020",
+      "nct_id": "NCT03416270",
+      "split": "test",
+      "query": "In NCT03416270, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "0549b8245db57a7829f4caa64b8e087139e221c312a2a3ec0a367f39b75f5a05",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT03416270/Prot_000.pdf",
+          "physical_page": 17,
+          "quote": "Netherlands (Groningen) and Canada (Toronto). Inclusion criteria: 1. Male or female subjects diagnosed with T2D ≥12 months prior to informed consent; 2. eGFR ≥30 ml/min/1.73m2; 3. Age >18 years; 4. HbA1c 6.5%-10.5%; 5. Body Mass Index (BMI) 18.5-45.0 kg/m2; 6. Blood pressure £160/110 and ³90/60 at screening, 7. Heart failure with New York Heart Association (NYHA) class 2-3 symptoms and ejection fraction ³20% 8. Stable dose of maximally tolerated ACE inhibitor, angiotensin receptor blocker or renin inhibitor for at least 30 days 9."
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-021",
+      "nct_id": "NCT04831606",
+      "split": "test",
+      "query": "In NCT04831606, how many consecutive weeks is EmoLED administered?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "rding to the University of Texas Wound Classification in patients with type I or II diabetes, with a protocol that provides for the administration of the treatment with EmoLED for 20 consecutive weeks in addition to conventional therapy. Enrolled patients have to be managed in Home Care Nursing Service (by nurses of the “Rete Assistenziale Lesioni Cutanee”), after discharge, twice a week, and have to go to the referral outpatient center participating in the trial once a month for follow-up visits, or in case of adverse events. Primary and secon",
+      "reference_evidence": [
+        {
+          "source_sha256": "a3f7f78a82bd493ab4069eef7710f0142423399849e17caba453c79dfa05739b",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT04831606/Prot_001.pdf",
+          "physical_page": 15,
+          "quote": "rding to the University of Texas Wound Classification in patients with type I or II diabetes, with a protocol that provides for the administration of the treatment with EmoLED for 20 consecutive weeks in addition to conventional therapy. Enrolled patients have to be managed in Home Care Nursing Service (by nurses of the “Rete Assistenziale Lesioni Cutanee”), after discharge, twice a week, and have to go to the referral outpatient center participating in the trial once a month for follow-up visits, or in case of adverse events. Primary and secon"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-022",
+      "nct_id": "NCT04831606",
+      "split": "test",
+      "query": "In NCT04831606, what home-care and clinic-follow-up schedule is specified?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ks in addition to conventional therapy. Enrolled patients have to be managed in Home Care Nursing Service (by nurses of the “Rete Assistenziale Lesioni Cutanee”), after discharge, twice a week, and have to go to the referral outpatient center participating in the trial once a month for follow-up visits, or in case of adverse events. Primary and secondary objectives As better detailed in the paragraph on statistical analysis, we expect to record, in the observation time, a difference in efficacy of the arm of the patients of the Treated",
+      "reference_evidence": [
+        {
+          "source_sha256": "a3f7f78a82bd493ab4069eef7710f0142423399849e17caba453c79dfa05739b",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT04831606/Prot_001.pdf",
+          "physical_page": 15,
+          "quote": "ks in addition to conventional therapy. Enrolled patients have to be managed in Home Care Nursing Service (by nurses of the “Rete Assistenziale Lesioni Cutanee”), after discharge, twice a week, and have to go to the referral outpatient center participating in the trial once a month for follow-up visits, or in case of adverse events. Primary and secondary objectives As better detailed in the paragraph on statistical analysis, we expect to record, in the observation time, a difference in efficacy of the arm of the patients of the Treated"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-023",
+      "nct_id": "NCT04831606",
+      "split": "test",
+      "query": "In NCT04831606, what is the primary endpoint and its observation time?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "in healing time, wound surface regression, quality of life, perception of pain, acceptance of therapy, safety of treatment and costs related to the two therapies. Endpoints Study primary endpoint The primary endpoint of the study will be the percentage of lesions considered healed (meaning as having a lasting and complete re-epithelialization) in the two groups at the twenty-fourth week of observation.",
+      "reference_evidence": [
+        {
+          "source_sha256": "a3f7f78a82bd493ab4069eef7710f0142423399849e17caba453c79dfa05739b",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT04831606/Prot_001.pdf",
+          "physical_page": 15,
+          "quote": "in healing time, wound surface regression, quality of life, perception of pain, acceptance of therapy, safety of treatment and costs related to the two therapies. Endpoints Study primary endpoint The primary endpoint of the study will be the percentage of lesions considered healed (meaning as having a lasting and complete re-epithelialization) in the two groups at the twenty-fourth week of observation."
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-024",
+      "nct_id": "NCT04831606",
+      "split": "test",
+      "query": "In NCT04831606, what allocation ratio and randomization block size are used?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "arms of the study according to a list of random numbers generated by special IT tools and communicated by the scientific supervisor to the Care Provider via e-mail. It is a 1: 1, single-block randomization of 40 patients distributed in the two groups (treated and control). After the two-week enrollment observation period, the Investigator at the outpatient center will ascertains the conditions for the study prosecution and he will notify the Head of the Care Providers to take charge of the patient included in the study and to proceed with the assign",
+      "reference_evidence": [
+        {
+          "source_sha256": "a3f7f78a82bd493ab4069eef7710f0142423399849e17caba453c79dfa05739b",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT04831606/Prot_001.pdf",
+          "physical_page": 17,
+          "quote": "arms of the study according to a list of random numbers generated by special IT tools and communicated by the scientific supervisor to the Care Provider via e-mail. It is a 1: 1, single-block randomization of 40 patients distributed in the two groups (treated and control). After the two-week enrollment observation period, the Investigator at the outpatient center will ascertains the conditions for the study prosecution and he will notify the Head of the Care Providers to take charge of the patient included in the study and to proceed with the assign"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-025",
+      "nct_id": "NCT04831606",
+      "split": "test",
+      "query": "In NCT04831606, what intravenous drug dose in mg/kg is assigned as the EmoLED intervention?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "a3f7f78a82bd493ab4069eef7710f0142423399849e17caba453c79dfa05739b",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT04831606/Prot_001.pdf",
+          "physical_page": 15,
+          "quote": "rding to the University of Texas Wound Classification in patients with type I or II diabetes, with a protocol that provides for the administration of the treatment with EmoLED for 20 consecutive weeks in addition to conventional therapy. Enrolled patients have to be managed in Home Care Nursing Service (by nurses of the “Rete Assistenziale Lesioni Cutanee”), after discharge, twice a week, and have to go to the referral outpatient center participating in the trial once a month for follow-up visits, or in case of adverse events. Primary and secon"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-026",
+      "nct_id": "NCT05552859",
+      "split": "test",
+      "query": "In NCT05552859, what minimum adult age is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "- strictly confidential Page 16 of 154 Patient Population: Key Inclusion Criteria Each patient must meet all of the following criteria to be enrolled in this trial: 1. Is an adult aged ≥18 years at screening. 2. Was diagnosed with T2DM of >1-year duration and had glycemic levels above target with OADs with or without GLP-1 RA (oral or injectable) at stable doses for ≥3 months before the screening period. 3. Has an HbA1c ≥7.5% and ≤10.5% at screening. 4. Has renal impairment, as defined by an eGFR of <60 mL/min/1.73m2 and ≥15 mL/min/",
+      "reference_evidence": [
+        {
+          "source_sha256": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT05552859/Prot_000.pdf",
+          "physical_page": 16,
+          "quote": "- strictly confidential Page 16 of 154 Patient Population: Key Inclusion Criteria Each patient must meet all of the following criteria to be enrolled in this trial: 1. Is an adult aged ≥18 years at screening. 2. Was diagnosed with T2DM of >1-year duration and had glycemic levels above target with OADs with or without GLP-1 RA (oral or injectable) at stable doses for ≥3 months before the screening period. 3. Has an HbA1c ≥7.5% and ≤10.5% at screening. 4. Has renal impairment, as defined by an eGFR of <60 mL/min/1.73m2 and ≥15 mL/min/"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-027",
+      "nct_id": "NCT05552859",
+      "split": "test",
+      "query": "In NCT05552859, what screening HbA1c interval is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": ">1-year duration and had glycemic levels above target with OADs with or without GLP-1 RA (oral or injectable) at stable doses for ≥3 months before the screening period. 3. Has an HbA1c ≥7.5% and ≤10.5% at screening. 4. Has renal impairment, as defined by an eGFR of <60 mL/min/1.73m2 and ≥15 mL/min/1.73m2 (using the Chronic Kidney Disease Epidemiology Collaboration [CKD-EPI] equation; National Kidney Foundation 2022). 5. Has adequately controlled blood pressure with stable antihypertensive therapy at trial inclusion. 6. Is insulin-naïv",
+      "reference_evidence": [
+        {
+          "source_sha256": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT05552859/Prot_000.pdf",
+          "physical_page": 16,
+          "quote": ">1-year duration and had glycemic levels above target with OADs with or without GLP-1 RA (oral or injectable) at stable doses for ≥3 months before the screening period. 3. Has an HbA1c ≥7.5% and ≤10.5% at screening. 4. Has renal impairment, as defined by an eGFR of <60 mL/min/1.73m2 and ≥15 mL/min/1.73m2 (using the Chronic Kidney Disease Epidemiology Collaboration [CKD-EPI] equation; National Kidney Foundation 2022). 5. Has adequately controlled blood pressure with stable antihypertensive therapy at trial inclusion. 6. Is insulin-naïv"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-028",
+      "nct_id": "NCT05552859",
+      "split": "test",
+      "query": "In NCT05552859, at what week is the primary HbA1c comparison assessed?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "inferiority (with a margin of 0.3%) and, if achieved, to demonstrate the superiority in the efficacy of Gla-300 compared with IDeg-100 in terms of change in HbA1c from baseline to Week 24 in insulin-naïve patients with T2DM and renal impairment who have glycemic levels above target with oral antidiabetic drugs (OADs) with or without glucagon-like peptide 1 receptor agonist (GLP-1 RA) • HbA1c: Change from baseline to Week 24 (Gla-300 vs IDeg-100) Secondary Objectives Secondary Endpoints Secondary Efficacy Objective Secondary Efficac",
+      "reference_evidence": [
+        {
+          "source_sha256": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT05552859/Prot_000.pdf",
+          "physical_page": 13,
+          "quote": "inferiority (with a margin of 0.3%) and, if achieved, to demonstrate the superiority in the efficacy of Gla-300 compared with IDeg-100 in terms of change in HbA1c from baseline to Week 24 in insulin-naïve patients with T2DM and renal impairment who have glycemic levels above target with oral antidiabetic drugs (OADs) with or without glucagon-like peptide 1 receptor agonist (GLP-1 RA) • HbA1c: Change from baseline to Week 24 (Gla-300 vs IDeg-100) Secondary Objectives Secondary Endpoints Secondary Efficacy Objective Secondary Efficac"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-029",
+      "nct_id": "NCT05552859",
+      "split": "test",
+      "query": "In NCT05552859, how long is post-treatment safety follow-up?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "will consist of the following periods: • A screening period of up to 2 weeks, • A 24-week, open-label treatment period, including a titration period and a maintenance period. • A 7-day, post-treatment, safety follow-up period after the last dose of the study drug or after premature/permanent discontinuation from study drug treatment. This will be a phone contact, but could",
+      "reference_evidence": [
+        {
+          "source_sha256": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT05552859/Prot_000.pdf",
+          "physical_page": 18,
+          "quote": "will consist of the following periods: • A screening period of up to 2 weeks, • A 24-week, open-label treatment period, including a titration period and a maintenance period. • A 7-day, post-treatment, safety follow-up period after the last dose of the study drug or after premature/permanent discontinuation from study drug treatment. This will be a phone contact, but could"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-030",
+      "nct_id": "NCT05552859",
+      "split": "test",
+      "query": "In NCT05552859, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "d3d82b0ec22438bae0c2f0271943f6b08ba5be18bf2a5b34be472a3109007ec9",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT05552859/Prot_000.pdf",
+          "physical_page": 16,
+          "quote": "- strictly confidential Page 16 of 154 Patient Population: Key Inclusion Criteria Each patient must meet all of the following criteria to be enrolled in this trial: 1. Is an adult aged ≥18 years at screening. 2. Was diagnosed with T2DM of >1-year duration and had glycemic levels above target with OADs with or without GLP-1 RA (oral or injectable) at stable doses for ≥3 months before the screening period. 3. Has an HbA1c ≥7.5% and ≤10.5% at screening. 4. Has renal impairment, as defined by an eGFR of <60 mL/min/1.73m2 and ≥15 mL/min/"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-031",
+      "nct_id": "NCT03917576",
+      "split": "test",
+      "query": "In NCT03917576, what age range is specified for inclusion?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "subjects, all referred by a physician to the exercise programme of our research centre. All volunteers will read and signed an informed consent. The inclusion criteria will be; a) aged 18-60 y; b) previously screened by physician professional; c) diagnosed with normoglycaemic, prediabetes or T2D state; d) and living in Temuco city. The exclusion criteria will be; a) low maximal cardiorespiratory fitness (defined as VO2max ≤21 ml/kg-1/min-1) below the expected value for the subject's sex and age 11; b) not receiving pharmacologic hypot",
+      "reference_evidence": [
+        {
+          "source_sha256": "0dccbc2bac5e9e037c32a1c1129f277fc1f99e0f196fe19b05b7bda2b92acea6",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/76/NCT03917576/Prot_SAP_000.pdf",
+          "physical_page": 2,
+          "quote": "subjects, all referred by a physician to the exercise programme of our research centre. All volunteers will read and signed an informed consent. The inclusion criteria will be; a) aged 18-60 y; b) previously screened by physician professional; c) diagnosed with normoglycaemic, prediabetes or T2D state; d) and living in Temuco city. The exclusion criteria will be; a) low maximal cardiorespiratory fitness (defined as VO2max ≤21 ml/kg-1/min-1) below the expected value for the subject's sex and age 11; b) not receiving pharmacologic hypot"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-032",
+      "nct_id": "NCT03917576",
+      "split": "test",
+      "query": "In NCT03917576, what sample size and sampling approach are planned?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "lically compromised subjects as those at risk or with T2D diagnosed. Design: An experimental, and randomized control clinical study. Methods: This cross-sectional study will use a non-probabilistic sample of 75 adult subjects, characterized as healthy normoglycaemic and with disturbed glucose homeostasis subjects, all referred by a physician to the exercise programme of our research centre. All volunteers will read and signed an informed consent. The inclusion criteria will be; a) aged 18-60 y; b) previously screened by physician professional; c) diagnos",
+      "reference_evidence": [
+        {
+          "source_sha256": "0dccbc2bac5e9e037c32a1c1129f277fc1f99e0f196fe19b05b7bda2b92acea6",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/76/NCT03917576/Prot_SAP_000.pdf",
+          "physical_page": 2,
+          "quote": "lically compromised subjects as those at risk or with T2D diagnosed. Design: An experimental, and randomized control clinical study. Methods: This cross-sectional study will use a non-probabilistic sample of 75 adult subjects, characterized as healthy normoglycaemic and with disturbed glucose homeostasis subjects, all referred by a physician to the exercise programme of our research centre. All volunteers will read and signed an informed consent. The inclusion criteria will be; a) aged 18-60 y; b) previously screened by physician professional; c) diagnos"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-033",
+      "nct_id": "NCT03917576",
+      "split": "test",
+      "query": "In NCT03917576, which glycemic-status groups are eligible?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ntre. All volunteers will read and signed an informed consent. The inclusion criteria will be; a) aged 18-60 y; b) previously screened by physician professional; c) diagnosed with normoglycaemic, prediabetes or T2D state; d) and living in Temuco city. The exclusion criteria will be; a) low maximal cardiorespiratory fitness (defined as VO2max ≤21 ml/kg-1/min-1) below the expected value for the subject's sex and age 11; b) not receiving pharmacologic hypotensive treatment with β-blockers; and c) having no musculoskeletal limitations to perform exercise",
+      "reference_evidence": [
+        {
+          "source_sha256": "0dccbc2bac5e9e037c32a1c1129f277fc1f99e0f196fe19b05b7bda2b92acea6",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/76/NCT03917576/Prot_SAP_000.pdf",
+          "physical_page": 2,
+          "quote": "ntre. All volunteers will read and signed an informed consent. The inclusion criteria will be; a) aged 18-60 y; b) previously screened by physician professional; c) diagnosed with normoglycaemic, prediabetes or T2D state; d) and living in Temuco city. The exclusion criteria will be; a) low maximal cardiorespiratory fitness (defined as VO2max ≤21 ml/kg-1/min-1) below the expected value for the subject's sex and age 11; b) not receiving pharmacologic hypotensive treatment with β-blockers; and c) having no musculoskeletal limitations to perform exercise"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-034",
+      "nct_id": "NCT03917576",
+      "split": "test",
+      "query": "In NCT03917576, in what city must participants live?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "rmed consent. The inclusion criteria will be; a) aged 18-60 y; b) previously screened by physician professional; c) diagnosed with normoglycaemic, prediabetes or T2D state; d) and living in Temuco city. The exclusion criteria will be; a) low maximal cardiorespiratory fitness (defined as VO2max ≤21 ml/kg-1/min-1) below the expected value for the subject's sex and age 11; b) not receiving pharmacologic hypotensive treatment with β-blockers; and c) having no musculoskeletal limitations to perform exercise cycling. The study will be completed i",
+      "reference_evidence": [
+        {
+          "source_sha256": "0dccbc2bac5e9e037c32a1c1129f277fc1f99e0f196fe19b05b7bda2b92acea6",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/76/NCT03917576/Prot_SAP_000.pdf",
+          "physical_page": 2,
+          "quote": "rmed consent. The inclusion criteria will be; a) aged 18-60 y; b) previously screened by physician professional; c) diagnosed with normoglycaemic, prediabetes or T2D state; d) and living in Temuco city. The exclusion criteria will be; a) low maximal cardiorespiratory fitness (defined as VO2max ≤21 ml/kg-1/min-1) below the expected value for the subject's sex and age 11; b) not receiving pharmacologic hypotensive treatment with β-blockers; and c) having no musculoskeletal limitations to perform exercise cycling. The study will be completed i"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-035",
+      "nct_id": "NCT03917576",
+      "split": "test",
+      "query": "In NCT03917576, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "0dccbc2bac5e9e037c32a1c1129f277fc1f99e0f196fe19b05b7bda2b92acea6",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/76/NCT03917576/Prot_SAP_000.pdf",
+          "physical_page": 2,
+          "quote": "subjects, all referred by a physician to the exercise programme of our research centre. All volunteers will read and signed an informed consent. The inclusion criteria will be; a) aged 18-60 y; b) previously screened by physician professional; c) diagnosed with normoglycaemic, prediabetes or T2D state; d) and living in Temuco city. The exclusion criteria will be; a) low maximal cardiorespiratory fitness (defined as VO2max ≤21 ml/kg-1/min-1) below the expected value for the subject's sex and age 11; b) not receiving pharmacologic hypot"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-036",
+      "nct_id": "NCT03596450",
+      "split": "test",
+      "query": "In NCT03596450, what minimum age applies at informed consent?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "tudy: 1.) Informed consent obtained before any study-related activities. Study-related activities are any procedures that are carried out as part of the study. 2.) Male or female, age ≥ 18 years at the time of signing informed consent. 3.) Type 2 diabetes mellitus diagnosis. 4.) Treatment with metformin as antidiabetic monotherapy 5.) Current member of an affiliated commercial health plan. 6.) Recorded glycosylated hemoglobin A1c (HbAlc) value within the last 90 days prior to randomization. 7.) Further intensification with an additi",
+      "reference_evidence": [
+        {
+          "source_sha256": "de19b0d5d05ca3c3f3ff21e82ea0f1fafba78c9841b32783def5044c485d2bd6",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03596450/Prot_002.pdf",
+          "physical_page": 10,
+          "quote": "tudy: 1.) Informed consent obtained before any study-related activities. Study-related activities are any procedures that are carried out as part of the study. 2.) Male or female, age ≥ 18 years at the time of signing informed consent. 3.) Type 2 diabetes mellitus diagnosis. 4.) Treatment with metformin as antidiabetic monotherapy 5.) Current member of an affiliated commercial health plan. 6.) Recorded glycosylated hemoglobin A1c (HbAlc) value within the last 90 days prior to randomization. 7.) Further intensification with an additi"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-037",
+      "nct_id": "NCT03596450",
+      "split": "test",
+      "query": "In NCT03596450, what antidiabetic monotherapy is required at entry?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "s that are carried out as part of the study. 2.) Male or female, age ≥ 18 years at the time of signing informed consent. 3.) Type 2 diabetes mellitus diagnosis. 4.) Treatment with metformin as antidiabetic monotherapy 5.) Current member of an affiliated commercial health plan. 6.) Recorded glycosylated hemoglobin A1c (HbAlc) value within the last 90 days prior to randomization. 7.) Further intensification with an additional antidiabetic oral or injectable medication is indicated to achieve glycemic target at the discretion of the study physician according to ap",
+      "reference_evidence": [
+        {
+          "source_sha256": "de19b0d5d05ca3c3f3ff21e82ea0f1fafba78c9841b32783def5044c485d2bd6",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03596450/Prot_002.pdf",
+          "physical_page": 10,
+          "quote": "s that are carried out as part of the study. 2.) Male or female, age ≥ 18 years at the time of signing informed consent. 3.) Type 2 diabetes mellitus diagnosis. 4.) Treatment with metformin as antidiabetic monotherapy 5.) Current member of an affiliated commercial health plan. 6.) Recorded glycosylated hemoglobin A1c (HbAlc) value within the last 90 days prior to randomization. 7.) Further intensification with an additional antidiabetic oral or injectable medication is indicated to achieve glycemic target at the discretion of the study physician according to ap"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-038",
+      "nct_id": "NCT03596450",
+      "split": "test",
+      "query": "In NCT03596450, how is success defined for the primary binary endpoint?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "eline is defined as ≤ 4 weeks prior to the randomization visit (week 0). Primary completion date (PCD) is the date the last patient completes the year 1 dedicated study visit. The primary endpoint is binary, with success represented by an HbA1c <7.0% (53 mmol/mol) at year 1 (yes/no). Confirmatory secondary endpoints include:  Change in HbA1c (%-point) from baseline to year 1  HbA1c <7.0% (53 mmol/mol) at year 2 (yes/no)  Change in HbA1c (%-point) from baseline to year 2 CONFIDENTIAL",
+      "reference_evidence": [
+        {
+          "source_sha256": "de19b0d5d05ca3c3f3ff21e82ea0f1fafba78c9841b32783def5044c485d2bd6",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03596450/Prot_002.pdf",
+          "physical_page": 11,
+          "quote": "eline is defined as ≤ 4 weeks prior to the randomization visit (week 0). Primary completion date (PCD) is the date the last patient completes the year 1 dedicated study visit. The primary endpoint is binary, with success represented by an HbA1c <7.0% (53 mmol/mol) at year 1 (yes/no). Confirmatory secondary endpoints include:  Change in HbA1c (%-point) from baseline to year 1  HbA1c <7.0% (53 mmol/mol) at year 2 (yes/no)  Change in HbA1c (%-point) from baseline to year 2 CONFIDENTIAL"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-039",
+      "nct_id": "NCT03596450",
+      "split": "test",
+      "query": "In NCT03596450, how long are patients followed despite treatment changes?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "eatment. Study Duration: Planned patient time on study will be 2 years. Administrative claims data will also be captured during this time period. Patients will be followed for the full 2 year study period regardless of changes in or discontinuation of antidiabetic treatment, other than withdrawal of consent. Questionnaires: Diabetes treatment satisfaction, generic health-related quality of life (HRQoL), work productivity, and patient and clinician global assessments will be measured at the randomization, year 1, and year 2 dedicated study visits. S",
+      "reference_evidence": [
+        {
+          "source_sha256": "de19b0d5d05ca3c3f3ff21e82ea0f1fafba78c9841b32783def5044c485d2bd6",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03596450/Prot_002.pdf",
+          "physical_page": 11,
+          "quote": "eatment. Study Duration: Planned patient time on study will be 2 years. Administrative claims data will also be captured during this time period. Patients will be followed for the full 2 year study period regardless of changes in or discontinuation of antidiabetic treatment, other than withdrawal of consent. Questionnaires: Diabetes treatment satisfaction, generic health-related quality of life (HRQoL), work productivity, and patient and clinician global assessments will be measured at the randomization, year 1, and year 2 dedicated study visits. S"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-040",
+      "nct_id": "NCT03596450",
+      "split": "test",
+      "query": "In NCT03596450, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "de19b0d5d05ca3c3f3ff21e82ea0f1fafba78c9841b32783def5044c485d2bd6",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03596450/Prot_002.pdf",
+          "physical_page": 10,
+          "quote": "tudy: 1.) Informed consent obtained before any study-related activities. Study-related activities are any procedures that are carried out as part of the study. 2.) Male or female, age ≥ 18 years at the time of signing informed consent. 3.) Type 2 diabetes mellitus diagnosis. 4.) Treatment with metformin as antidiabetic monotherapy 5.) Current member of an affiliated commercial health plan. 6.) Recorded glycosylated hemoglobin A1c (HbAlc) value within the last 90 days prior to randomization. 7.) Further intensification with an additi"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-041",
+      "nct_id": "NCT03977727",
+      "split": "test",
+      "query": "In NCT03977727, what minimum age applies at informed consent?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "d activities. Trial-related activities are any procedures that are carried out as part of the trial, including activities to determine suitability for the trial 2. Male or female, age ≥18 years at the time of signing informed consent 3. Documented diagnoses of T1DM ≥1 year prior to the day of screening 4. Using the Medtronic pump Minimed 670G for CSII in a basal-bolus regimen with a rapid acting insulin analogue for at least 30 days prior to screening and willing to continue using their personal Medtronic Minimed 670G and CSII for",
+      "reference_evidence": [
+        {
+          "source_sha256": "37dd0273556e27c359b9aedd8e45d3687348a65db8a668a3c0f77ed25afa414d",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03977727/Prot_SAP_000.pdf",
+          "physical_page": 11,
+          "quote": "d activities. Trial-related activities are any procedures that are carried out as part of the trial, including activities to determine suitability for the trial 2. Male or female, age ≥18 years at the time of signing informed consent 3. Documented diagnoses of T1DM ≥1 year prior to the day of screening 4. Using the Medtronic pump Minimed 670G for CSII in a basal-bolus regimen with a rapid acting insulin analogue for at least 30 days prior to screening and willing to continue using their personal Medtronic Minimed 670G and CSII for"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-042",
+      "nct_id": "NCT03977727",
+      "split": "test",
+      "query": "In NCT03977727, how many subjects are planned for screening and randomization?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "11 of 40 5 Study population 5.1 Number of Subjects Number of Subjects planned to be screened: 45 Number of Subjects planned to be randomized: 40 5.2 Inclusion criteria For an eligible Subject, all inclusion criteria must be answered \"Yes\". 1. Informed consent obtained before any trial-related activities. Trial-related activities are any procedures that are carried out as part of the trial, including activities to determine suitability for",
+      "reference_evidence": [
+        {
+          "source_sha256": "37dd0273556e27c359b9aedd8e45d3687348a65db8a668a3c0f77ed25afa414d",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03977727/Prot_SAP_000.pdf",
+          "physical_page": 11,
+          "quote": "11 of 40 5 Study population 5.1 Number of Subjects Number of Subjects planned to be screened: 45 Number of Subjects planned to be randomized: 40 5.2 Inclusion criteria For an eligible Subject, all inclusion criteria must be answered \"Yes\". 1. Informed consent obtained before any trial-related activities. Trial-related activities are any procedures that are carried out as part of the trial, including activities to determine suitability for"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-043",
+      "nct_id": "NCT03977727",
+      "split": "test",
+      "query": "In NCT03977727, which insulin formulations are compared?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "8 of 40 4 Research Design Our hypothesis is that post prandial glucoses will be lower and time in range will be greater during the Fiasp® treatment period. Objectives Primary objective To compare Fiasp® in terms of glycemic control with a focus on post-prandial 1-hour plasma glucose level and system-based outcomes to NovoLog® insulin when used in the Medtronic mini Med 670G HCL system (operating in auto-mode) in patients with type 1 diabetes. Secondary objectives - Assessment of po",
+      "reference_evidence": [
+        {
+          "source_sha256": "37dd0273556e27c359b9aedd8e45d3687348a65db8a668a3c0f77ed25afa414d",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03977727/Prot_SAP_000.pdf",
+          "physical_page": 8,
+          "quote": "8 of 40 4 Research Design Our hypothesis is that post prandial glucoses will be lower and time in range will be greater during the Fiasp® treatment period. Objectives Primary objective To compare Fiasp® in terms of glycemic control with a focus on post-prandial 1-hour plasma glucose level and system-based outcomes to NovoLog® insulin when used in the Medtronic mini Med 670G HCL system (operating in auto-mode) in patients with type 1 diabetes. Secondary objectives - Assessment of po"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-044",
+      "nct_id": "NCT03977727",
+      "split": "test",
+      "query": "In NCT03977727, what prior pump use duration is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "umented diagnoses of T1DM ≥1 year prior to the day of screening 4. Using the Medtronic pump Minimed 670G for CSII in a basal-bolus regimen with a rapid acting insulin analogue for at least 30 days prior to screening and willing to continue using their personal Medtronic Minimed 670G and CSII for insulin treatment throughout the trial. 5. Ability and willingness to use the same insulin infusion sets throughout the trial 6. Using the same insulin for at least 30 days prior to screening 7. HbA1c < 8.5% as assessed by local laboratory at screening 8.",
+      "reference_evidence": [
+        {
+          "source_sha256": "37dd0273556e27c359b9aedd8e45d3687348a65db8a668a3c0f77ed25afa414d",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03977727/Prot_SAP_000.pdf",
+          "physical_page": 11,
+          "quote": "umented diagnoses of T1DM ≥1 year prior to the day of screening 4. Using the Medtronic pump Minimed 670G for CSII in a basal-bolus regimen with a rapid acting insulin analogue for at least 30 days prior to screening and willing to continue using their personal Medtronic Minimed 670G and CSII for insulin treatment throughout the trial. 5. Ability and willingness to use the same insulin infusion sets throughout the trial 6. Using the same insulin for at least 30 days prior to screening 7. HbA1c < 8.5% as assessed by local laboratory at screening 8."
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-045",
+      "nct_id": "NCT03977727",
+      "split": "test",
+      "query": "In NCT03977727, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "37dd0273556e27c359b9aedd8e45d3687348a65db8a668a3c0f77ed25afa414d",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT03977727/Prot_SAP_000.pdf",
+          "physical_page": 11,
+          "quote": "d activities. Trial-related activities are any procedures that are carried out as part of the trial, including activities to determine suitability for the trial 2. Male or female, age ≥18 years at the time of signing informed consent 3. Documented diagnoses of T1DM ≥1 year prior to the day of screening 4. Using the Medtronic pump Minimed 670G for CSII in a basal-bolus regimen with a rapid acting insulin analogue for at least 30 days prior to screening and willing to continue using their personal Medtronic Minimed 670G and CSII for"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-046",
+      "nct_id": "NCT07142681",
+      "split": "test",
+      "query": "In NCT07142681, what study design is specified?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "5 Code: IIBSP-DDM-2023-166 Version 4 Date: 27/06/2024 5. METHODS 5.1 Study Design This study will be a prospective, multicenter, observational study. The study will be conducted within the Pediatrics Department of the Hospital de la Santa Creu i de Sant Pau (HSCSP) (Barcelona) and the Hospital Universitari Arnau de Vilanova (HUAV) (Lleida). This study will be launched at the participating centers once a favorable opinion has been obtained from the Research Ethics Committee, and in accord",
+      "reference_evidence": [
+        {
+          "source_sha256": "9f95dcaefcc2457b4c3ed8b20eb517f64213bea4aec2ea06a9752ba581793552",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/81/NCT07142681/Prot_000.pdf",
+          "physical_page": 9,
+          "quote": "5 Code: IIBSP-DDM-2023-166 Version 4 Date: 27/06/2024 5. METHODS 5.1 Study Design This study will be a prospective, multicenter, observational study. The study will be conducted within the Pediatrics Department of the Hospital de la Santa Creu i de Sant Pau (HSCSP) (Barcelona) and the Hospital Universitari Arnau de Vilanova (HUAV) (Lleida). This study will be launched at the participating centers once a favorable opinion has been obtained from the Research Ethics Committee, and in accord"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-047",
+      "nct_id": "NCT07142681",
+      "split": "test",
+      "query": "In NCT07142681, are study interventions performed?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ars, from April 2024 to April 2026. 5.2.2 Observational Study Period Participation is for one year from enrollment. 5.3 Participant Follow-up Given this is an observational study, no interventions will be performed on the study participants. Only three visits are required—baseline, 6-month follow-up, and 12-month follow-up—to collect variables and complete the questionnaires. These visits will be conducted as closely as possible to the routine hospital check-ups of the patient with T1D. 5.4 Study Population The study population is the immediate family (paren",
+      "reference_evidence": [
+        {
+          "source_sha256": "9f95dcaefcc2457b4c3ed8b20eb517f64213bea4aec2ea06a9752ba581793552",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/81/NCT07142681/Prot_000.pdf",
+          "physical_page": 9,
+          "quote": "ars, from April 2024 to April 2026. 5.2.2 Observational Study Period Participation is for one year from enrollment. 5.3 Participant Follow-up Given this is an observational study, no interventions will be performed on the study participants. Only three visits are required—baseline, 6-month follow-up, and 12-month follow-up—to collect variables and complete the questionnaires. These visits will be conducted as closely as possible to the routine hospital check-ups of the patient with T1D. 5.4 Study Population The study population is the immediate family (paren"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-048",
+      "nct_id": "NCT07142681",
+      "split": "test",
+      "query": "In NCT07142681, what three-visit schedule is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "Period Participation is for one year from enrollment. 5.3 Participant Follow-up Given this is an observational study, no interventions will be performed on the study participants. Only three visits are required—baseline, 6-month follow-up, and 12-month follow-up—to collect variables and complete the questionnaires. These visits will be conducted as closely as possible to the routine hospital check-ups of the patient with T1D. 5.4 Study Population The study population is the immediate family (parents or guardians) who regularly live with the",
+      "reference_evidence": [
+        {
+          "source_sha256": "9f95dcaefcc2457b4c3ed8b20eb517f64213bea4aec2ea06a9752ba581793552",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/81/NCT07142681/Prot_000.pdf",
+          "physical_page": 9,
+          "quote": "Period Participation is for one year from enrollment. 5.3 Participant Follow-up Given this is an observational study, no interventions will be performed on the study participants. Only three visits are required—baseline, 6-month follow-up, and 12-month follow-up—to collect variables and complete the questionnaires. These visits will be conducted as closely as possible to the routine hospital check-ups of the patient with T1D. 5.4 Study Population The study population is the immediate family (parents or guardians) who regularly live with the"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-049",
+      "nct_id": "NCT07142681",
+      "split": "test",
+      "query": "In NCT07142681, which family members constitute the study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "e questionnaires. These visits will be conducted as closely as possible to the routine hospital check-ups of the patient with T1D. 5.4 Study Population The study population is the immediate family (parents or guardians) who regularly live with the person newly diagnosed with T1D. The questionnaire will be prioritized for the family member responsible for most of the food in the home. In the case of minors living in two separate family units, the unit in which they spend more than 60% of their time will be included, or both if the estimated",
+      "reference_evidence": [
+        {
+          "source_sha256": "9f95dcaefcc2457b4c3ed8b20eb517f64213bea4aec2ea06a9752ba581793552",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/81/NCT07142681/Prot_000.pdf",
+          "physical_page": 9,
+          "quote": "e questionnaires. These visits will be conducted as closely as possible to the routine hospital check-ups of the patient with T1D. 5.4 Study Population The study population is the immediate family (parents or guardians) who regularly live with the person newly diagnosed with T1D. The questionnaire will be prioritized for the family member responsible for most of the food in the home. In the case of minors living in two separate family units, the unit in which they spend more than 60% of their time will be included, or both if the estimated"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-050",
+      "nct_id": "NCT07142681",
+      "split": "test",
+      "query": "In NCT07142681, what randomized investigational-drug dose is assigned to participating family members?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "9f95dcaefcc2457b4c3ed8b20eb517f64213bea4aec2ea06a9752ba581793552",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/81/NCT07142681/Prot_000.pdf",
+          "physical_page": 9,
+          "quote": "5 Code: IIBSP-DDM-2023-166 Version 4 Date: 27/06/2024 5. METHODS 5.1 Study Design This study will be a prospective, multicenter, observational study. The study will be conducted within the Pediatrics Department of the Hospital de la Santa Creu i de Sant Pau (HSCSP) (Barcelona) and the Hospital Universitari Arnau de Vilanova (HUAV) (Lleida). This study will be launched at the participating centers once a favorable opinion has been obtained from the Research Ethics Committee, and in accord"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-051",
+      "nct_id": "NCT03457818",
+      "split": "test",
+      "query": "In NCT03457818, what DMAb regimen and planned allocation are described?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "s bone quality, this study was initiated. The study was a 12 month randomized (2:1 assignment) double-blind placebo controlled trial of T2D postmenopausal women assigned to either DMAb 60 mg SC at baseline and 6 months (n=44) or placebo (n=22); total study n=66. The statistical analysis plan was as follows: the primary outcome was the 1- year change in cortical porosity and the primary intent-to-treat analysis was a one-way ANCOVA with fixed effect of treatment (treated vs. placebo). The study assessments consisted of a Screening Visit,",
+      "reference_evidence": [
+        {
+          "source_sha256": "728a5f64d196c6f62718586d394ce2ba9d16e1e8acaef250a75436ea776fea97",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT03457818/Prot_SAP_001.pdf",
+          "physical_page": 2,
+          "quote": "s bone quality, this study was initiated. The study was a 12 month randomized (2:1 assignment) double-blind placebo controlled trial of T2D postmenopausal women assigned to either DMAb 60 mg SC at baseline and 6 months (n=44) or placebo (n=22); total study n=66. The statistical analysis plan was as follows: the primary outcome was the 1- year change in cortical porosity and the primary intent-to-treat analysis was a one-way ANCOVA with fixed effect of treatment (treated vs. placebo). The study assessments consisted of a Screening Visit,"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-052",
+      "nct_id": "NCT03457818",
+      "split": "test",
+      "query": "In NCT03457818, what is the primary outcome and time interval?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ial properties, denosumab (DMAb) is an attractive therapeutic agent in the skeletal disease of T2D. In postmenopausal women without T2D, DMAb decreases bone resorption and reduces cortical porosity at the extremities and at the hip. Yet clinical evidence is lacking for the anti-osteoporotic efficacy of DMAb in T2D patients. The hypothesis of this study was that DMAb will improve indices of bone strength in T2D. To determine whether DMAb treatment in T2D improves bone quality, this study was initiated. The study was a 12 month randomized (2:1",
+      "reference_evidence": [
+        {
+          "source_sha256": "728a5f64d196c6f62718586d394ce2ba9d16e1e8acaef250a75436ea776fea97",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT03457818/Prot_SAP_001.pdf",
+          "physical_page": 2,
+          "quote": "ial properties, denosumab (DMAb) is an attractive therapeutic agent in the skeletal disease of T2D. In postmenopausal women without T2D, DMAb decreases bone resorption and reduces cortical porosity at the extremities and at the hip. Yet clinical evidence is lacking for the anti-osteoporotic efficacy of DMAb in T2D patients. The hypothesis of this study was that DMAb will improve indices of bone strength in T2D. To determine whether DMAb treatment in T2D improves bone quality, this study was initiated. The study was a 12 month randomized (2:1"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-053",
+      "nct_id": "NCT03457818",
+      "split": "test",
+      "query": "In NCT03457818, what assessment visits were planned?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "hange in cortical porosity and the primary intent-to-treat analysis was a one-way ANCOVA with fixed effect of treatment (treated vs. placebo). The study assessments consisted of a Screening Visit, a Baseline Visit, and 3, 6 and 12 Month Visits. Screening occurred within 31 days of the Baseline Visit. Subjects who met the inclusion/exclusion criteria as specified in the protocol were randomized at the Baseline Visit. All participants were given calcium 800 mg/d and vitamin D 1000 IU/day as needed to achieve a total calcium daily intake (from diet and supplem",
+      "reference_evidence": [
+        {
+          "source_sha256": "728a5f64d196c6f62718586d394ce2ba9d16e1e8acaef250a75436ea776fea97",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT03457818/Prot_SAP_001.pdf",
+          "physical_page": 2,
+          "quote": "hange in cortical porosity and the primary intent-to-treat analysis was a one-way ANCOVA with fixed effect of treatment (treated vs. placebo). The study assessments consisted of a Screening Visit, a Baseline Visit, and 3, 6 and 12 Month Visits. Screening occurred within 31 days of the Baseline Visit. Subjects who met the inclusion/exclusion criteria as specified in the protocol were randomized at the Baseline Visit. All participants were given calcium 800 mg/d and vitamin D 1000 IU/day as needed to achieve a total calcium daily intake (from diet and supplem"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-054",
+      "nct_id": "NCT03457818",
+      "split": "test",
+      "query": "In NCT03457818, why and when was the study terminated, and how many subjects enrolled?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "rticipants were given calcium 800 mg/d and vitamin D 1000 IU/day as needed to achieve a total calcium daily intake (from diet and supplements) of at least 1200 mg/d. The study was terminated by Amgen Inc. on June 10, 2020 because of insufficient patient recruitment that was exacerbated by the COVID pandemic. Eight subjects had been enrolled. After unblinding, the subjects who received active drug (n=4) were transitioned to alendronate within 7 months after the last study drug injection.",
+      "reference_evidence": [
+        {
+          "source_sha256": "728a5f64d196c6f62718586d394ce2ba9d16e1e8acaef250a75436ea776fea97",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT03457818/Prot_SAP_001.pdf",
+          "physical_page": 2,
+          "quote": "rticipants were given calcium 800 mg/d and vitamin D 1000 IU/day as needed to achieve a total calcium daily intake (from diet and supplements) of at least 1200 mg/d. The study was terminated by Amgen Inc. on June 10, 2020 because of insufficient patient recruitment that was exacerbated by the COVID pandemic. Eight subjects had been enrolled. After unblinding, the subjects who received active drug (n=4) were transitioned to alendronate within 7 months after the last study drug injection."
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-055",
+      "nct_id": "NCT03457818",
+      "split": "test",
+      "query": "In NCT03457818, what completed between-group numerical 12-month cortical-porosity effect estimate was observed?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "728a5f64d196c6f62718586d394ce2ba9d16e1e8acaef250a75436ea776fea97",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT03457818/Prot_SAP_001.pdf",
+          "physical_page": 2,
+          "quote": "s bone quality, this study was initiated. The study was a 12 month randomized (2:1 assignment) double-blind placebo controlled trial of T2D postmenopausal women assigned to either DMAb 60 mg SC at baseline and 6 months (n=44) or placebo (n=22); total study n=66. The statistical analysis plan was as follows: the primary outcome was the 1- year change in cortical porosity and the primary intent-to-treat analysis was a one-way ANCOVA with fixed effect of treatment (treated vs. placebo). The study assessments consisted of a Screening Visit,"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-056",
+      "nct_id": "NCT05510531",
+      "split": "test",
+      "query": "In NCT05510531, which diabetes types, sex and incarceration setting are eligible?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "scribe the conditions under which participants may be removed from the study, i.e., noncompliance with study rules, study termination, etc. 1. Inclusion Criteria: All persons with Type 1 or 2 diabetes of male gender, any race or ethnicity who are incarcerated in selected Connecticut prisons as negotiated with CDOC (Osborn Correctional Institution, Somers, CT, and Cybulski Correctional Institution, Somers, CT) will be eligible to participate if he: • Has Type 1 or 2 diabetes • Is within 6-9 months of release from prison • Is able to speak and un",
+      "reference_evidence": [
+        {
+          "source_sha256": "85d5c304c8da3782fbd8e1104cd83c230c5cbe99d7915d0d1f97a2e7a207da09",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT05510531/Prot_SAP_ICF_000.pdf",
+          "physical_page": 29,
+          "quote": "scribe the conditions under which participants may be removed from the study, i.e., noncompliance with study rules, study termination, etc. 1. Inclusion Criteria: All persons with Type 1 or 2 diabetes of male gender, any race or ethnicity who are incarcerated in selected Connecticut prisons as negotiated with CDOC (Osborn Correctional Institution, Somers, CT, and Cybulski Correctional Institution, Somers, CT) will be eligible to participate if he: • Has Type 1 or 2 diabetes • Is within 6-9 months of release from prison • Is able to speak and un"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-057",
+      "nct_id": "NCT05510531",
+      "split": "test",
+      "query": "In NCT05510531, what anticipated prison-release interval is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "CDOC (Osborn Correctional Institution, Somers, CT, and Cybulski Correctional Institution, Somers, CT) will be eligible to participate if he: • Has Type 1 or 2 diabetes • Is within 6-9 months of release from prison • Is able to speak and understand English • Is age 18 or over. • Agrees to voluntarily participate • Has capacity to provide written consent. 2. Exclusion criteria • inmate patients who do not have diabetes • Inmates who do not speak and understand English. • Inmates who are in segregation or otherwise ineligible due to safe",
+      "reference_evidence": [
+        {
+          "source_sha256": "85d5c304c8da3782fbd8e1104cd83c230c5cbe99d7915d0d1f97a2e7a207da09",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT05510531/Prot_SAP_ICF_000.pdf",
+          "physical_page": 29,
+          "quote": "CDOC (Osborn Correctional Institution, Somers, CT, and Cybulski Correctional Institution, Somers, CT) will be eligible to participate if he: • Has Type 1 or 2 diabetes • Is within 6-9 months of release from prison • Is able to speak and understand English • Is age 18 or over. • Agrees to voluntarily participate • Has capacity to provide written consent. 2. Exclusion criteria • inmate patients who do not have diabetes • Inmates who do not speak and understand English. • Inmates who are in segregation or otherwise ineligible due to safe"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-058",
+      "nct_id": "NCT05510531",
+      "split": "test",
+      "query": "In NCT05510531, what minimum age is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "itution, Somers, CT) will be eligible to participate if he: • Has Type 1 or 2 diabetes • Is within 6-9 months of release from prison • Is able to speak and understand English • Is age 18 or over. • Agrees to voluntarily participate • Has capacity to provide written consent. 2. Exclusion criteria • inmate patients who do not have diabetes • Inmates who do not speak and understand English. • Inmates who are in segregation or otherwise ineligible due to safety and security policies. 3. Justification for exclusion: There is no one on the stud",
+      "reference_evidence": [
+        {
+          "source_sha256": "85d5c304c8da3782fbd8e1104cd83c230c5cbe99d7915d0d1f97a2e7a207da09",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT05510531/Prot_SAP_ICF_000.pdf",
+          "physical_page": 29,
+          "quote": "itution, Somers, CT) will be eligible to participate if he: • Has Type 1 or 2 diabetes • Is within 6-9 months of release from prison • Is able to speak and understand English • Is age 18 or over. • Agrees to voluntarily participate • Has capacity to provide written consent. 2. Exclusion criteria • inmate patients who do not have diabetes • Inmates who do not speak and understand English. • Inmates who are in segregation or otherwise ineligible due to safety and security policies. 3. Justification for exclusion: There is no one on the stud"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-059",
+      "nct_id": "NCT05510531",
+      "split": "test",
+      "query": "In NCT05510531, which intervention variants are being compared?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ty (TTC): Study Objective (2-3 sentence summary of study): _ A study is proposed to determine the feasibility and acceptability of a Diabetes Survival Skills intervention training with and without a support group for incarcerated persons transitioning to the community. Feasibility will include limited efficacy testing to examine the effect of the DSS+ intervention on diabetes knowledge, self-efficacy, outcome expectancies, and diabetes related distress. PI, Student Investigator, Correspondent Information: Principal Investigator (PI) Student Investigator (o",
+      "reference_evidence": [
+        {
+          "source_sha256": "85d5c304c8da3782fbd8e1104cd83c230c5cbe99d7915d0d1f97a2e7a207da09",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT05510531/Prot_SAP_ICF_000.pdf",
+          "physical_page": 3,
+          "quote": "ty (TTC): Study Objective (2-3 sentence summary of study): _ A study is proposed to determine the feasibility and acceptability of a Diabetes Survival Skills intervention training with and without a support group for incarcerated persons transitioning to the community. Feasibility will include limited efficacy testing to examine the effect of the DSS+ intervention on diabetes knowledge, self-efficacy, outcome expectancies, and diabetes related distress. PI, Student Investigator, Correspondent Information: Principal Investigator (PI) Student Investigator (o"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-060",
+      "nct_id": "NCT05510531",
+      "split": "test",
+      "query": "In NCT05510531, what observed post-release severe-hypoglycemia event count is reported for each randomized group?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "85d5c304c8da3782fbd8e1104cd83c230c5cbe99d7915d0d1f97a2e7a207da09",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT05510531/Prot_SAP_ICF_000.pdf",
+          "physical_page": 29,
+          "quote": "scribe the conditions under which participants may be removed from the study, i.e., noncompliance with study rules, study termination, etc. 1. Inclusion Criteria: All persons with Type 1 or 2 diabetes of male gender, any race or ethnicity who are incarcerated in selected Connecticut prisons as negotiated with CDOC (Osborn Correctional Institution, Somers, CT, and Cybulski Correctional Institution, Somers, CT) will be eligible to participate if he: • Has Type 1 or 2 diabetes • Is within 6-9 months of release from prison • Is able to speak and un"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-061",
+      "nct_id": "NCT04215523",
+      "split": "test",
+      "query": "In NCT04215523, which underlying randomized trial is being replicated?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ni n g li mit ati o ns i n h er e nt i n t h e h e alt hc ar e d at a b as es. 1. 1 Titl e D a p a glifl ozi n a n d C ar di o v asc ul ar O utc o m es i n Ty p e 2 Di a b et es ( D E CL A R E – TI MI 5 8 ) 1. 2 I nt e n d e d ai m(s) T h e pri m ar y o bj ecti v e will b e e v al u at e d i n 2 st e ps. T h e first st e p will d et er mi n e if d a p a glifl ozi n is n o ni nf e ri or t o pl ac e b o f or t h e i nci d e nc e of M A C E ass ess e d wit h a n o ni nf eri orit y m argi n of 1. 3. If n o ni nf eri orit y is st atistic all y c o nfir",
+      "reference_evidence": [
+        {
+          "source_sha256": "e4e666e188b2954d2e51b7204bb59c5b1300904369544e1a37cb3f4690f9cd87",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT04215523/Prot_SAP_001.pdf",
+          "physical_page": 2,
+          "quote": "ni n g li mit ati o ns i n h er e nt i n t h e h e alt hc ar e d at a b as es. 1. 1 Titl e D a p a glifl ozi n a n d C ar di o v asc ul ar O utc o m es i n Ty p e 2 Di a b et es ( D E CL A R E – TI MI 5 8 ) 1. 2 I nt e n d e d ai m(s) T h e pri m ar y o bj ecti v e will b e e v al u at e d i n 2 st e ps. T h e first st e p will d et er mi n e if d a p a glifl ozi n is n o ni nf e ri or t o pl ac e b o f or t h e i nci d e nc e of M A C E ass ess e d wit h a n o ni nf eri orit y m argi n of 1. 3. If n o ni nf eri orit y is st atistic all y c o nfir"
+        }
+      ],
+      "quality_flags": [
+        "Letter-spaced extraction; visual PDF verification required"
+      ],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-062",
+      "nct_id": "NCT04215523",
+      "split": "test",
+      "query": "In NCT04215523, which three claims databases are named?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "Eff ectiv e n ess r es e arc h wit h R e al W orl d D at a t o s u p p ort F D A’s r e g ul at or y d ecisi o n m a ki n g : Pr ot oc ol Te m pl at e 2 3. D at a S o urc e (s) U nit e d/ O pt u m, M ar k et Sc a n , M e dic ar e 4. St u d y D esi g n D i a gr a m T h e st u d y d esi g n di a gr a m vis u aliz e s k ey as p ects of t h e l o n git u di n al st u d y d esi g n f or ex p e dit e d r e vi e w.",
+      "reference_evidence": [
+        {
+          "source_sha256": "e4e666e188b2954d2e51b7204bb59c5b1300904369544e1a37cb3f4690f9cd87",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT04215523/Prot_SAP_001.pdf",
+          "physical_page": 3,
+          "quote": "Eff ectiv e n ess r es e arc h wit h R e al W orl d D at a t o s u p p ort F D A’s r e g ul at or y d ecisi o n m a ki n g : Pr ot oc ol Te m pl at e 2 3. D at a S o urc e (s) U nit e d/ O pt u m, M ar k et Sc a n , M e dic ar e 4. St u d y D esi g n D i a gr a m T h e st u d y d esi g n di a gr a m vis u aliz e s k ey as p ects of t h e l o n git u di n al st u d y d esi g n f or ex p e dit e d r e vi e w."
+        }
+      ],
+      "quality_flags": [
+        "Letter-spaced extraction; visual PDF verification required"
+      ],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-063",
+      "nct_id": "NCT04215523",
+      "split": "test",
+      "query": "In NCT04215523, what noninferiority margin is described for the underlying trial?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "u at e d i n 2 st e ps. T h e first st e p will d et er mi n e if d a p a glifl ozi n is n o ni nf e ri or t o pl ac e b o f or t h e i nci d e nc e of M A C E ass ess e d wit h a n o ni nf eri orit y m argi n of 1. 3. If n o ni nf eri orit y is st atistic all y c o nfir m e d, t h e s ec o n d st e p will b e t o d et er mi n e if d a p a glifl ozi n r e d uc es t h e i nci d e nc e of t h e c o -pri m ar y effic ac y e n d p oi nts. 1. 3 Pri m a r y e n d p oi nt s f or r e plic ati o n a n d R C T fi n di n g • M aj or A d v ers e C ar di o v asc ul ar Ev e",
+      "reference_evidence": [
+        {
+          "source_sha256": "e4e666e188b2954d2e51b7204bb59c5b1300904369544e1a37cb3f4690f9cd87",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT04215523/Prot_SAP_001.pdf",
+          "physical_page": 2,
+          "quote": "u at e d i n 2 st e ps. T h e first st e p will d et er mi n e if d a p a glifl ozi n is n o ni nf e ri or t o pl ac e b o f or t h e i nci d e nc e of M A C E ass ess e d wit h a n o ni nf eri orit y m argi n of 1. 3. If n o ni nf eri orit y is st atistic all y c o nfir m e d, t h e s ec o n d st e p will b e t o d et er mi n e if d a p a glifl ozi n r e d uc es t h e i nci d e nc e of t h e c o -pri m ar y effic ac y e n d p oi nts. 1. 3 Pri m a r y e n d p oi nt s f or r e plic ati o n a n d R C T fi n di n g • M aj or A d v ers e C ar di o v asc ul ar Ev e"
+        }
+      ],
+      "quality_flags": [
+        "Letter-spaced extraction; visual PDF verification required"
+      ],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-064",
+      "nct_id": "NCT04215523",
+      "split": "test",
+      "query": "In NCT04215523, what cardiovascular events make up the described MACE endpoint?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "y e n d p oi nts. 1. 3 Pri m a r y e n d p oi nt s f or r e plic ati o n a n d R C T fi n di n g • M aj or A d v ers e C ar di o v asc ul ar Ev e nts, I ncl u di n g C V D e at h, N o nf at al M y oc ar di al I nf arcti o n ( MI), a n d N o nf at al Str o k e • C ar di o v asc ul ar d e at h ( C V D) or h os pit aliz ati o n f or h e art f ail ur e ( H H F) 1. 4 R e q uir e d p o w er f or pri m ar y e n d p oi nt a n d n o ni nf eri orit y m argi n (if a p plic a bl e) A t ot al of 1, 3 9 0 s u bj ects wit h M A C E ev e nts will b e r",
+      "reference_evidence": [
+        {
+          "source_sha256": "e4e666e188b2954d2e51b7204bb59c5b1300904369544e1a37cb3f4690f9cd87",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT04215523/Prot_SAP_001.pdf",
+          "physical_page": 2,
+          "quote": "y e n d p oi nts. 1. 3 Pri m a r y e n d p oi nt s f or r e plic ati o n a n d R C T fi n di n g • M aj or A d v ers e C ar di o v asc ul ar Ev e nts, I ncl u di n g C V D e at h, N o nf at al M y oc ar di al I nf arcti o n ( MI), a n d N o nf at al Str o k e • C ar di o v asc ul ar d e at h ( C V D) or h os pit aliz ati o n f or h e art f ail ur e ( H H F) 1. 4 R e q uir e d p o w er f or pri m ar y e n d p oi nt a n d n o ni nf eri orit y m argi n (if a p plic a bl e) A t ot al of 1, 3 9 0 s u bj ects wit h M A C E ev e nts will b e r"
+        }
+      ],
+      "quality_flags": [
+        "Letter-spaced extraction; visual PDF verification required"
+      ],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-065",
+      "nct_id": "NCT04215523",
+      "split": "test",
+      "query": "In NCT04215523, what semaglutide dose is assigned as the intervention in the replicated DECLARE–TIMI 58 trial?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "e4e666e188b2954d2e51b7204bb59c5b1300904369544e1a37cb3f4690f9cd87",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT04215523/Prot_SAP_001.pdf",
+          "physical_page": 2,
+          "quote": "ni n g li mit ati o ns i n h er e nt i n t h e h e alt hc ar e d at a b as es. 1. 1 Titl e D a p a glifl ozi n a n d C ar di o v asc ul ar O utc o m es i n Ty p e 2 Di a b et es ( D E CL A R E – TI MI 5 8 ) 1. 2 I nt e n d e d ai m(s) T h e pri m ar y o bj ecti v e will b e e v al u at e d i n 2 st e ps. T h e first st e p will d et er mi n e if d a p a glifl ozi n is n o ni nf e ri or t o pl ac e b o f or t h e i nci d e nc e of M A C E ass ess e d wit h a n o ni nf eri orit y m argi n of 1. 3. If n o ni nf eri orit y is st atistic all y c o nfir"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": [
+        "Letter-spaced extraction; visual PDF verification required"
+      ]
+    },
+    {
+      "id": "v9-test-066",
+      "nct_id": "NCT07325838",
+      "split": "test",
+      "query": "In NCT07325838, what participant age interval is specified?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "t Van Regional Training and Research Hospital, Endocrinology and Metabolism Diseases Outpatient Clinic (Van, Türkiye). A total of 72 participants diagnosed with T2DM, aged between 18 and 45 years, who meet the eligibility criteria and provide informed consent, will be included. The planned study duration is 24 months, including preparation, recruitment, intervention, follow-up, data analysis, and reporting. The intervention period for each participant is 12 weeks. Participants Inclusion criteria include: (1) diagnosis of type 2 diabe",
+      "reference_evidence": [
+        {
+          "source_sha256": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/38/NCT07325838/Prot_000.pdf",
+          "physical_page": 2,
+          "quote": "t Van Regional Training and Research Hospital, Endocrinology and Metabolism Diseases Outpatient Clinic (Van, Türkiye). A total of 72 participants diagnosed with T2DM, aged between 18 and 45 years, who meet the eligibility criteria and provide informed consent, will be included. The planned study duration is 24 months, including preparation, recruitment, intervention, follow-up, data analysis, and reporting. The intervention period for each participant is 12 weeks. Participants Inclusion criteria include: (1) diagnosis of type 2 diabe"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-067",
+      "nct_id": "NCT07325838",
+      "split": "test",
+      "query": "In NCT07325838, what total participant count is planned?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ctive control group. The trial will be conducted at Van Regional Training and Research Hospital, Endocrinology and Metabolism Diseases Outpatient Clinic (Van, Türkiye). A total of 72 participants diagnosed with T2DM, aged between 18 and 45 years, who meet the eligibility criteria and provide informed consent, will be included. The planned study duration is 24 months, including preparation, recruitment, intervention, follow-up, data analysis, and reporting. The intervention period for each participant is 12 weeks. Participants Inclusion cri",
+      "reference_evidence": [
+        {
+          "source_sha256": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/38/NCT07325838/Prot_000.pdf",
+          "physical_page": 2,
+          "quote": "ctive control group. The trial will be conducted at Van Regional Training and Research Hospital, Endocrinology and Metabolism Diseases Outpatient Clinic (Van, Türkiye). A total of 72 participants diagnosed with T2DM, aged between 18 and 45 years, who meet the eligibility criteria and provide informed consent, will be included. The planned study duration is 24 months, including preparation, recruitment, intervention, follow-up, data analysis, and reporting. The intervention period for each participant is 12 weeks. Participants Inclusion cri"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-068",
+      "nct_id": "NCT07325838",
+      "split": "test",
+      "query": "In NCT07325838, how long is each participant intervention period?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "The planned study duration is 24 months, including preparation, recruitment, intervention, follow-up, data analysis, and reporting. The intervention period for each participant is 12 weeks. Participants Inclusion criteria include: (1) diagnosis of type 2 diabetes mellitus, (2) age 18–45 years, (3) ability to communicate in Turkish, (4) literacy, (5) access to the internet and ability to use a smartphone, tablet, or computer, (6) no severe physical or mental health condition that would prevent participation, and (7) willingness to pr",
+      "reference_evidence": [
+        {
+          "source_sha256": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/38/NCT07325838/Prot_000.pdf",
+          "physical_page": 2,
+          "quote": "The planned study duration is 24 months, including preparation, recruitment, intervention, follow-up, data analysis, and reporting. The intervention period for each participant is 12 weeks. Participants Inclusion criteria include: (1) diagnosis of type 2 diabetes mellitus, (2) age 18–45 years, (3) ability to communicate in Turkish, (4) literacy, (5) access to the internet and ability to use a smartphone, tablet, or computer, (6) no severe physical or mental health condition that would prevent participation, and (7) willingness to pr"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-069",
+      "nct_id": "NCT07325838",
+      "split": "test",
+      "query": "In NCT07325838, what digital-connectivity interruption can lead to withdrawal?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "riteria include: (1) participant request to withdraw at any time, (2) inability to complete follow-up assessments, (3) interruption of internet access or digital communication for more than two weeks, (4) failure to start the program within four weeks after enrollment or participation in less than 50% of the planned intervention, (5) initiation of GLP-1 receptor agonist therapy during the study period, and (6) any new health condition deemed by the investigator to make continued participation inappropriate. Randomization and Blinding After bas",
+      "reference_evidence": [
+        {
+          "source_sha256": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/38/NCT07325838/Prot_000.pdf",
+          "physical_page": 3,
+          "quote": "riteria include: (1) participant request to withdraw at any time, (2) inability to complete follow-up assessments, (3) interruption of internet access or digital communication for more than two weeks, (4) failure to start the program within four weeks after enrollment or participation in less than 50% of the planned intervention, (5) initiation of GLP-1 receptor agonist therapy during the study period, and (6) any new health condition deemed by the investigator to make continued participation inappropriate. Randomization and Blinding After bas"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-070",
+      "nct_id": "NCT07325838",
+      "split": "test",
+      "query": "In NCT07325838, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "fcab8f794c813bcf5f8918de1ba138e8e90b26f4a3b3f92799e0fb13744be9d8",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/38/NCT07325838/Prot_000.pdf",
+          "physical_page": 2,
+          "quote": "t Van Regional Training and Research Hospital, Endocrinology and Metabolism Diseases Outpatient Clinic (Van, Türkiye). A total of 72 participants diagnosed with T2DM, aged between 18 and 45 years, who meet the eligibility criteria and provide informed consent, will be included. The planned study duration is 24 months, including preparation, recruitment, intervention, follow-up, data analysis, and reporting. The intervention period for each participant is 12 weeks. Participants Inclusion criteria include: (1) diagnosis of type 2 diabe"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-071",
+      "nct_id": "NCT03738865",
+      "split": "test",
+      "query": "In NCT03738865, what screening age range is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "randomized subjects and a goal of 111 subjects who are evaluable for treatment both periods. Subjects: The study will include male and female subjects with T1D between the ages of 18 and 75 years, inclusive, at Screening. Inclusion Criteria: 1. Males and females diagnosed with T1D for at least 24 months. Women of childbearing potential require a negative urine pregnancy test and must use medically accepted contraception throughout the study and for 7 days after the last dose of study drug. Nursing mothers will be allowed to participa",
+      "reference_evidence": [
+        {
+          "source_sha256": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/65/NCT03738865/Prot_000.pdf",
+          "physical_page": 7,
+          "quote": "randomized subjects and a goal of 111 subjects who are evaluable for treatment both periods. Subjects: The study will include male and female subjects with T1D between the ages of 18 and 75 years, inclusive, at Screening. Inclusion Criteria: 1. Males and females diagnosed with T1D for at least 24 months. Women of childbearing potential require a negative urine pregnancy test and must use medically accepted contraception throughout the study and for 7 days after the last dose of study drug. Nursing mothers will be allowed to participa"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-072",
+      "nct_id": "NCT03738865",
+      "split": "test",
+      "query": "In NCT03738865, what minimum T1D diagnosis duration is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "study will include male and female subjects with T1D between the ages of 18 and 75 years, inclusive, at Screening. Inclusion Criteria: 1. Males and females diagnosed with T1D for at least 24 months. Women of childbearing potential require a negative urine pregnancy test and must use medically accepted contraception throughout the study and for 7 days after the last dose of study drug. Nursing mothers will be allowed to participate in the study. However, breast feeding during the inpatient study visits (Visits 2 and 3) and for 48 hours after",
+      "reference_evidence": [
+        {
+          "source_sha256": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/65/NCT03738865/Prot_000.pdf",
+          "physical_page": 7,
+          "quote": "study will include male and female subjects with T1D between the ages of 18 and 75 years, inclusive, at Screening. Inclusion Criteria: 1. Males and females diagnosed with T1D for at least 24 months. Women of childbearing potential require a negative urine pregnancy test and must use medically accepted contraception throughout the study and for 7 days after the last dose of study drug. Nursing mothers will be allowed to participate in the study. However, breast feeding during the inpatient study visits (Visits 2 and 3) and for 48 hours after"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-073",
+      "nct_id": "NCT03738865",
+      "split": "test",
+      "query": "In NCT03738865, what glucagon dose is compared between G-Pen and GlucaGen Hypokit?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "phase: Phase 3 Compounds: Xeris G-Pen (glucagon injection) Novo GlucaGen® Hypokit® (glucagon for injection) Objectives: The primary objective of this study is to demonstrate that G-Pen 1 mg (test) is not inferior to GlucaGen Hypokit (glucagon, Novo Nordisk) 1 mg (reference), in Type 1 diabetic (T1D) subjects in a state of insulin-induced hypoglycemia. The secondary objective of this study is to evaluate the safety and tolerability of G-Pen 1 mg versus GlucaGen Hypokit 1 mg in the study population. Endpoints: The study objectives will",
+      "reference_evidence": [
+        {
+          "source_sha256": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/65/NCT03738865/Prot_000.pdf",
+          "physical_page": 6,
+          "quote": "phase: Phase 3 Compounds: Xeris G-Pen (glucagon injection) Novo GlucaGen® Hypokit® (glucagon for injection) Objectives: The primary objective of this study is to demonstrate that G-Pen 1 mg (test) is not inferior to GlucaGen Hypokit (glucagon, Novo Nordisk) 1 mg (reference), in Type 1 diabetic (T1D) subjects in a state of insulin-induced hypoglycemia. The secondary objective of this study is to evaluate the safety and tolerability of G-Pen 1 mg versus GlucaGen Hypokit 1 mg in the study population. Endpoints: The study objectives will"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-074",
+      "nct_id": "NCT03738865",
+      "split": "test",
+      "query": "In NCT03738865, what plasma-glucose rescue thresholds and time limit define the primary outcome?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "itive plasma glucose response, defined as either a plasma glucose concentration > 70 mg/dL (> 3.88 mmol/L) or an increase in plasma glucose concentration > 20 mg/dL (>1.11 mmol/L) within 30 minutes of study drug injection. Secondary: For the secondary endpoints, groups will be compared based on each of the following: 1. Rate of achieving a plasma glucose concentration > 70 mg/dL (> 3.88 mmol/L) within 30 minutes from injection of study drug. 2. Rate of achieving an increase in plasma glucose concentration > 20 mg/dL (>1.11 mmol/L) within 30",
+      "reference_evidence": [
+        {
+          "source_sha256": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/65/NCT03738865/Prot_000.pdf",
+          "physical_page": 6,
+          "quote": "itive plasma glucose response, defined as either a plasma glucose concentration > 70 mg/dL (> 3.88 mmol/L) or an increase in plasma glucose concentration > 20 mg/dL (>1.11 mmol/L) within 30 minutes of study drug injection. Secondary: For the secondary endpoints, groups will be compared based on each of the following: 1. Rate of achieving a plasma glucose concentration > 70 mg/dL (> 3.88 mmol/L) within 30 minutes from injection of study drug. 2. Rate of achieving an increase in plasma glucose concentration > 20 mg/dL (>1.11 mmol/L) within 30"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-075",
+      "nct_id": "NCT03738865",
+      "split": "test",
+      "query": "In NCT03738865, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "d536c32d18e4039152472ff6967349cefbc3e955a8a30676aaefeeee0c335993",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/65/NCT03738865/Prot_000.pdf",
+          "physical_page": 7,
+          "quote": "randomized subjects and a goal of 111 subjects who are evaluable for treatment both periods. Subjects: The study will include male and female subjects with T1D between the ages of 18 and 75 years, inclusive, at Screening. Inclusion Criteria: 1. Males and females diagnosed with T1D for at least 24 months. Women of childbearing potential require a negative urine pregnancy test and must use medically accepted contraception throughout the study and for 7 days after the last dose of study drug. Nursing mothers will be allowed to participa"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-076",
+      "nct_id": "NCT02688218",
+      "split": "test",
+      "query": "In NCT02688218, what adult age range is specified?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ot study for data collection. STUDY POPULATION The study population will include healthy adults and adults with T1D who have been using an insulin pump for at least 6 months, ages 21 – 45 years of age. Older subjects are excluded due to higher risk of unrecognized coronary artery disease. Younger subjects are excluded as it is appropriate to assess safety first in the adult population and the current AP system has not been tested in the younger population. Use of an insulin pump is required so as to obtain accurate insulin dosing i",
+      "reference_evidence": [
+        {
+          "source_sha256": "33a9815facfb64c665b5ec1fa280d59cd9a435ba5b2382a02174416c96255fca",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT02688218/Prot_SAP_000.pdf",
+          "physical_page": 2,
+          "quote": "ot study for data collection. STUDY POPULATION The study population will include healthy adults and adults with T1D who have been using an insulin pump for at least 6 months, ages 21 – 45 years of age. Older subjects are excluded due to higher risk of unrecognized coronary artery disease. Younger subjects are excluded as it is appropriate to assess safety first in the adult population and the current AP system has not been tested in the younger population. Use of an insulin pump is required so as to obtain accurate insulin dosing i"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-077",
+      "nct_id": "NCT02688218",
+      "split": "test",
+      "query": "In NCT02688218, what minimum insulin-pump experience is required for adults with T1D?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "xercise. STUDY TYPE: Pilot study for data collection. STUDY POPULATION The study population will include healthy adults and adults with T1D who have been using an insulin pump for at least 6 months, ages 21 – 45 years of age. Older subjects are excluded due to higher risk of unrecognized coronary artery disease. Younger subjects are excluded as it is appropriate to assess safety first in the adult population and the current AP system has not been tested in the younger population. Use of an insulin pump is required so as to obtain accurate in",
+      "reference_evidence": [
+        {
+          "source_sha256": "33a9815facfb64c665b5ec1fa280d59cd9a435ba5b2382a02174416c96255fca",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT02688218/Prot_SAP_000.pdf",
+          "physical_page": 2,
+          "quote": "xercise. STUDY TYPE: Pilot study for data collection. STUDY POPULATION The study population will include healthy adults and adults with T1D who have been using an insulin pump for at least 6 months, ages 21 – 45 years of age. Older subjects are excluded due to higher risk of unrecognized coronary artery disease. Younger subjects are excluded as it is appropriate to assess safety first in the adult population and the current AP system has not been tested in the younger population. Use of an insulin pump is required so as to obtain accurate in"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-078",
+      "nct_id": "NCT02688218",
+      "split": "test",
+      "query": "In NCT02688218, which sensor measurements are the primary endpoints?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ising to further define changes in glucose level while performing home activities and formal exercise. HYPOTHESIS We hypothesize that an exercise detection algorithm that utilizes accelerometer and heart rate data along with patient parameters, such as age, sex, weight, height, sitting and resting heart rate, can accurately and reliably estimate energy expenditure. We also hypothesize that certain home exercises may be of sufficient intensity to trigger a fall in glucose levels, which would require dose adjustment during closed-loop treatment of T1D in orde",
+      "reference_evidence": [
+        {
+          "source_sha256": "33a9815facfb64c665b5ec1fa280d59cd9a435ba5b2382a02174416c96255fca",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT02688218/Prot_SAP_000.pdf",
+          "physical_page": 2,
+          "quote": "ising to further define changes in glucose level while performing home activities and formal exercise. HYPOTHESIS We hypothesize that an exercise detection algorithm that utilizes accelerometer and heart rate data along with patient parameters, such as age, sex, weight, height, sitting and resting heart rate, can accurately and reliably estimate energy expenditure. We also hypothesize that certain home exercises may be of sufficient intensity to trigger a fall in glucose levels, which would require dose adjustment during closed-loop treatment of T1D in orde"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-079",
+      "nct_id": "NCT02688218",
+      "split": "test",
+      "query": "In NCT02688218, what voluntary withdrawal right is specified?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "of a device and mobile software (Dexcom G4, Dexcom Share or Dexcom G5 Mobile) that does not have non-English versions available yet for users. Withdrawal Criteria The subject may withdraw at will at any time or at the discretion of the Investigator. A subject must be withdrawn if the following applies: 1. Hypoglycemia, in T1D subjects, during the treatment period posing a safety problem as judged by the investigator. 2. Hyperglycemia, in T1D subjects, during the treatment period posing a safety problem as judged by the investigator. 3. Pro",
+      "reference_evidence": [
+        {
+          "source_sha256": "33a9815facfb64c665b5ec1fa280d59cd9a435ba5b2382a02174416c96255fca",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT02688218/Prot_SAP_000.pdf",
+          "physical_page": 5,
+          "quote": "of a device and mobile software (Dexcom G4, Dexcom Share or Dexcom G5 Mobile) that does not have non-English versions available yet for users. Withdrawal Criteria The subject may withdraw at will at any time or at the discretion of the Investigator. A subject must be withdrawn if the following applies: 1. Hypoglycemia, in T1D subjects, during the treatment period posing a safety problem as judged by the investigator. 2. Hyperglycemia, in T1D subjects, during the treatment period posing a safety problem as judged by the investigator. 3. Pro"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-080",
+      "nct_id": "NCT02688218",
+      "split": "test",
+      "query": "In NCT02688218, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "33a9815facfb64c665b5ec1fa280d59cd9a435ba5b2382a02174416c96255fca",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/18/NCT02688218/Prot_SAP_000.pdf",
+          "physical_page": 2,
+          "quote": "ot study for data collection. STUDY POPULATION The study population will include healthy adults and adults with T1D who have been using an insulin pump for at least 6 months, ages 21 – 45 years of age. Older subjects are excluded due to higher risk of unrecognized coronary artery disease. Younger subjects are excluded as it is appropriate to assess safety first in the adult population and the current AP system has not been tested in the younger population. Use of an insulin pump is required so as to obtain accurate insulin dosing i"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-081",
+      "nct_id": "NCT04120974",
+      "split": "test",
+      "query": "In NCT04120974, what minimum age is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "bjects to be enrolled will have lipohypertrophy areas and 50% of the subjects will not. Inclusion criteria: 1. Type 1 or type 2 diabetes mellitus; 2. Patients (male and female) of 18 years of age and over; 3. At least 1 year of experience with insulin self-administration; 4. Use of insulin pen for insulin injections. 5. HbA1c > 7.5 % measured at study entry or maximally 30 days prior to screening. 6. BMI below 40 kg/m2 at study entry. 7. Daily self-control of blood glucose level; 8. Access to the internet for watching video lessons. 9. Onl",
+      "reference_evidence": [
+        {
+          "source_sha256": "10c7efe9a71b3bad24612870a1b59f4c379be4df8c924e26d4ab1cf26a2a348b",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT04120974/Prot_000.pdf",
+          "physical_page": 9,
+          "quote": "bjects to be enrolled will have lipohypertrophy areas and 50% of the subjects will not. Inclusion criteria: 1. Type 1 or type 2 diabetes mellitus; 2. Patients (male and female) of 18 years of age and over; 3. At least 1 year of experience with insulin self-administration; 4. Use of insulin pen for insulin injections. 5. HbA1c > 7.5 % measured at study entry or maximally 30 days prior to screening. 6. BMI below 40 kg/m2 at study entry. 7. Daily self-control of blood glucose level; 8. Access to the internet for watching video lessons. 9. Onl"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-082",
+      "nct_id": "NCT04120974",
+      "split": "test",
+      "query": "In NCT04120974, what HbA1c threshold and measurement window are required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "tus; 2. Patients (male and female) of 18 years of age and over; 3. At least 1 year of experience with insulin self-administration; 4. Use of insulin pen for insulin injections. 5. HbA1c > 7.5 % measured at study entry or maximally 30 days prior to screening. 6. BMI below 40 kg/m2 at study entry. 7. Daily self-control of blood glucose level; 8. Access to the internet for watching video lessons. 9. Only outpatients are eligible for the study. 10. Availability of signed informed consent of the patient for inclusion in the study. Exclusion",
+      "reference_evidence": [
+        {
+          "source_sha256": "10c7efe9a71b3bad24612870a1b59f4c379be4df8c924e26d4ab1cf26a2a348b",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT04120974/Prot_000.pdf",
+          "physical_page": 9,
+          "quote": "tus; 2. Patients (male and female) of 18 years of age and over; 3. At least 1 year of experience with insulin self-administration; 4. Use of insulin pen for insulin injections. 5. HbA1c > 7.5 % measured at study entry or maximally 30 days prior to screening. 6. BMI below 40 kg/m2 at study entry. 7. Daily self-control of blood glucose level; 8. Access to the internet for watching video lessons. 9. Only outpatients are eligible for the study. 10. Availability of signed informed consent of the patient for inclusion in the study. Exclusion"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-083",
+      "nct_id": "NCT04120974",
+      "split": "test",
+      "query": "In NCT04120974, at what follow-up interval is HbA1c reduction assessed?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "lin injection technique in conjunction with the use of disposable BD Micro-Fine Plus 32G (0.23mm/32G x 4 mm) pen needles on the reduction in glycated hemoglobin (HbA1c in %) after 6 months follow up in patients with Type 1 or Type 2 diabetes . Secondary objective • Evaluation of the effect of optimal insulin injection technique on the total daily dose of insulin and clinical parameters of glycemic control (hypoglycemia and severe hypoglycemia requiring third party assistance). • Evaluation of the effect of optimal insulin injection technique",
+      "reference_evidence": [
+        {
+          "source_sha256": "10c7efe9a71b3bad24612870a1b59f4c379be4df8c924e26d4ab1cf26a2a348b",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT04120974/Prot_000.pdf",
+          "physical_page": 13,
+          "quote": "lin injection technique in conjunction with the use of disposable BD Micro-Fine Plus 32G (0.23mm/32G x 4 mm) pen needles on the reduction in glycated hemoglobin (HbA1c in %) after 6 months follow up in patients with Type 1 or Type 2 diabetes . Secondary objective • Evaluation of the effect of optimal insulin injection technique on the total daily dose of insulin and clinical parameters of glycemic control (hypoglycemia and severe hypoglycemia requiring third party assistance). • Evaluation of the effect of optimal insulin injection technique"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-084",
+      "nct_id": "NCT04120974",
+      "split": "test",
+      "query": "In NCT04120974, what maximum patient count is planned?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "med Consent Form. 7.5. Stages of the clinical trial. The enrolment period of the trial will be approximately 1 month, The follow-up period for each patient is 6 months. A total of maximally 90 patients will be included in the trial, to allow for 73 evaluable subjects at 6 months follow up, which is due to the statistical calculation of the required number of patients (see section 10 of this protocol). The study design and calendar of events, including all the necessary visits, their order, appointment time and manipulations carried out",
+      "reference_evidence": [
+        {
+          "source_sha256": "10c7efe9a71b3bad24612870a1b59f4c379be4df8c924e26d4ab1cf26a2a348b",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT04120974/Prot_000.pdf",
+          "physical_page": 15,
+          "quote": "med Consent Form. 7.5. Stages of the clinical trial. The enrolment period of the trial will be approximately 1 month, The follow-up period for each patient is 6 months. A total of maximally 90 patients will be included in the trial, to allow for 73 evaluable subjects at 6 months follow up, which is due to the statistical calculation of the required number of patients (see section 10 of this protocol). The study design and calendar of events, including all the necessary visits, their order, appointment time and manipulations carried out"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-085",
+      "nct_id": "NCT04120974",
+      "split": "test",
+      "query": "In NCT04120974, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "10c7efe9a71b3bad24612870a1b59f4c379be4df8c924e26d4ab1cf26a2a348b",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/74/NCT04120974/Prot_000.pdf",
+          "physical_page": 9,
+          "quote": "bjects to be enrolled will have lipohypertrophy areas and 50% of the subjects will not. Inclusion criteria: 1. Type 1 or type 2 diabetes mellitus; 2. Patients (male and female) of 18 years of age and over; 3. At least 1 year of experience with insulin self-administration; 4. Use of insulin pen for insulin injections. 5. HbA1c > 7.5 % measured at study entry or maximally 30 days prior to screening. 6. BMI below 40 kg/m2 at study entry. 7. Daily self-control of blood glucose level; 8. Access to the internet for watching video lessons. 9. Onl"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-086",
+      "nct_id": "NCT02960659",
+      "split": "test",
+      "query": "In NCT02960659, what age range is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "l. Inclusion and Exclusion Criteria Inclusion Criteria Primary randomized protocol 1. Youth must self-identify as African-American and identify both parents as African-American 2. Age 12- 25 years 3. Pubertal or post-pubertal: Girls – Tanner stage IV-V breast; Boys – Testicular volume 11-25cc 4. Diagnosis of type 2 diabetes of ≤5 years duration, as per American Diabetes Association Criteria76 5. Hemoglobin A1C <9% at study initiation 6. Negative to mild ketonuria without acidosis (negative or 1+ ketones on urinalysis) 7. Negative test",
+      "reference_evidence": [
+        {
+          "source_sha256": "d08dc7044a1db01f3b2b4e6692f6dce941bd1fc8123ab8476242d91c34c51a88",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT02960659/Prot_SAP_000.pdf",
+          "physical_page": 17,
+          "quote": "l. Inclusion and Exclusion Criteria Inclusion Criteria Primary randomized protocol 1. Youth must self-identify as African-American and identify both parents as African-American 2. Age 12- 25 years 3. Pubertal or post-pubertal: Girls – Tanner stage IV-V breast; Boys – Testicular volume 11-25cc 4. Diagnosis of type 2 diabetes of ≤5 years duration, as per American Diabetes Association Criteria76 5. Hemoglobin A1C <9% at study initiation 6. Negative to mild ketonuria without acidosis (negative or 1+ ketones on urinalysis) 7. Negative test"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-087",
+      "nct_id": "NCT02960659",
+      "split": "test",
+      "query": "In NCT02960659, what HbA1c criterion applies at study initiation?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "bertal: Girls – Tanner stage IV-V breast; Boys – Testicular volume 11-25cc 4. Diagnosis of type 2 diabetes of ≤5 years duration, as per American Diabetes Association Criteria76 5. Hemoglobin A1C <9% at study initiation 6. Negative to mild ketonuria without acidosis (negative or 1+ ketones on urinalysis) 7. Negative test for diabetes-related autoantibodies (glutamic acid decarboxylase 65 and tyrosine phosphatase- related islet antigen 2 (IA-2)) 8. Willing and able to take daily medications and check blood glucose levels at least twice per day",
+      "reference_evidence": [
+        {
+          "source_sha256": "d08dc7044a1db01f3b2b4e6692f6dce941bd1fc8123ab8476242d91c34c51a88",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT02960659/Prot_SAP_000.pdf",
+          "physical_page": 17,
+          "quote": "bertal: Girls – Tanner stage IV-V breast; Boys – Testicular volume 11-25cc 4. Diagnosis of type 2 diabetes of ≤5 years duration, as per American Diabetes Association Criteria76 5. Hemoglobin A1C <9% at study initiation 6. Negative to mild ketonuria without acidosis (negative or 1+ ketones on urinalysis) 7. Negative test for diabetes-related autoantibodies (glutamic acid decarboxylase 65 and tyrosine phosphatase- related islet antigen 2 (IA-2)) 8. Willing and able to take daily medications and check blood glucose levels at least twice per day"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-088",
+      "nct_id": "NCT02960659",
+      "split": "test",
+      "query": "In NCT02960659, which two regimens are compared for lowering gluconeogenesis?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "hese 2 agents and explore how genetic and gut factors may influence this action. The primary objective of this pilot study is to compare the ability of two anti-diabetic regimens (metformin and liraglutide versus metformin alone) to lower gluconeogenesis (glucose produced by the liver) in African-American youth with type 2 diabetes. The secondary objectives are to evaluate the effect of these regimens on the following: (1) hepatic glucose production, and insulin sensitivity and (2) insulin and gut hormones concentrations (e.g. incretins). In addition, we will examine the",
+      "reference_evidence": [
+        {
+          "source_sha256": "d08dc7044a1db01f3b2b4e6692f6dce941bd1fc8123ab8476242d91c34c51a88",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT02960659/Prot_SAP_000.pdf",
+          "physical_page": 3,
+          "quote": "hese 2 agents and explore how genetic and gut factors may influence this action. The primary objective of this pilot study is to compare the ability of two anti-diabetic regimens (metformin and liraglutide versus metformin alone) to lower gluconeogenesis (glucose produced by the liver) in African-American youth with type 2 diabetes. The secondary objectives are to evaluate the effect of these regimens on the following: (1) hepatic glucose production, and insulin sensitivity and (2) insulin and gut hormones concentrations (e.g. incretins). In addition, we will examine the"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-089",
+      "nct_id": "NCT02960659",
+      "split": "test",
+      "query": "In NCT02960659, are study drugs supplied after completion or withdrawal?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "ator: Chung, Stephanie T. Last updated: October 5, 2021 Page 17 Post-Study Obligations There are no anticipated post-study obligations. The study drugs (metformin and liraglutide) will not be made available to participants through this study protocol either at the end of the study or if they are withdrawn from the study prior to completion. However, the patient’s clinically relevant data will be shared with their diabetes provider with the consent of the participant and the parent in order to help them decide whether they would like to continue the m",
+      "reference_evidence": [
+        {
+          "source_sha256": "d08dc7044a1db01f3b2b4e6692f6dce941bd1fc8123ab8476242d91c34c51a88",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT02960659/Prot_SAP_000.pdf",
+          "physical_page": 17,
+          "quote": "ator: Chung, Stephanie T. Last updated: October 5, 2021 Page 17 Post-Study Obligations There are no anticipated post-study obligations. The study drugs (metformin and liraglutide) will not be made available to participants through this study protocol either at the end of the study or if they are withdrawn from the study prior to completion. However, the patient’s clinically relevant data will be shared with their diabetes provider with the consent of the participant and the parent in order to help them decide whether they would like to continue the m"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-090",
+      "nct_id": "NCT02960659",
+      "split": "test",
+      "query": "In NCT02960659, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "d08dc7044a1db01f3b2b4e6692f6dce941bd1fc8123ab8476242d91c34c51a88",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/59/NCT02960659/Prot_SAP_000.pdf",
+          "physical_page": 17,
+          "quote": "l. Inclusion and Exclusion Criteria Inclusion Criteria Primary randomized protocol 1. Youth must self-identify as African-American and identify both parents as African-American 2. Age 12- 25 years 3. Pubertal or post-pubertal: Girls – Tanner stage IV-V breast; Boys – Testicular volume 11-25cc 4. Diagnosis of type 2 diabetes of ≤5 years duration, as per American Diabetes Association Criteria76 5. Hemoglobin A1C <9% at study initiation 6. Negative to mild ketonuria without acidosis (negative or 1+ ketones on urinalysis) 7. Negative test"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-091",
+      "nct_id": "NCT03495908",
+      "split": "test",
+      "query": "In NCT03495908, what minimum enrollment age is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "subjects per study arm). 5.2.2 Eligibility Criteria Inclusion Criteria: Subjects must meet all of the following inclusion criteria to be eligible for enrollment into the study: 1. Age ≥ 21 years at time of study enrollment 2. Diagnosed with T2D for at least 6 months prior to screening 3. Screening visit A1C ≥ 6.5% and ≤ 12.5% Note: One re-assessment during the screening period is allowed in case the A1c is within 0.2% of the inclusion criteria at the Screening Visit 4. Prescribed a stable (less than 20% change in the past 30 days) o",
+      "reference_evidence": [
+        {
+          "source_sha256": "bf68ca1799eb186be0ecc687498669f3bf6ab21a7c4464852c0b40aea9b2221c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/08/NCT03495908/Prot_SAP_000.pdf",
+          "physical_page": 11,
+          "quote": "subjects per study arm). 5.2.2 Eligibility Criteria Inclusion Criteria: Subjects must meet all of the following inclusion criteria to be eligible for enrollment into the study: 1. Age ≥ 21 years at time of study enrollment 2. Diagnosed with T2D for at least 6 months prior to screening 3. Screening visit A1C ≥ 6.5% and ≤ 12.5% Note: One re-assessment during the screening period is allowed in case the A1c is within 0.2% of the inclusion criteria at the Screening Visit 4. Prescribed a stable (less than 20% change in the past 30 days) o"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-092",
+      "nct_id": "NCT03495908",
+      "split": "test",
+      "query": "In NCT03495908, what minimum T2D diagnosis duration is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "a: Subjects must meet all of the following inclusion criteria to be eligible for enrollment into the study: 1. Age ≥ 21 years at time of study enrollment 2. Diagnosed with T2D for at least 6 months prior to screening 3. Screening visit A1C ≥ 6.5% and ≤ 12.5% Note: One re-assessment during the screening period is allowed in case the A1c is within 0.2% of the inclusion criteria at the Screening Visit 4. Prescribed a stable (less than 20% change in the past 30 days) of rapid acting U- 100 insulin delivered via V-Go insulin delivery device 5. Ab",
+      "reference_evidence": [
+        {
+          "source_sha256": "bf68ca1799eb186be0ecc687498669f3bf6ab21a7c4464852c0b40aea9b2221c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/08/NCT03495908/Prot_SAP_000.pdf",
+          "physical_page": 11,
+          "quote": "a: Subjects must meet all of the following inclusion criteria to be eligible for enrollment into the study: 1. Age ≥ 21 years at time of study enrollment 2. Diagnosed with T2D for at least 6 months prior to screening 3. Screening visit A1C ≥ 6.5% and ≤ 12.5% Note: One re-assessment during the screening period is allowed in case the A1c is within 0.2% of the inclusion criteria at the Screening Visit 4. Prescribed a stable (less than 20% change in the past 30 days) of rapid acting U- 100 insulin delivered via V-Go insulin delivery device 5. Ab"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-093",
+      "nct_id": "NCT03495908",
+      "split": "test",
+      "query": "In NCT03495908, what screening A1C interval is required?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "teria to be eligible for enrollment into the study: 1. Age ≥ 21 years at time of study enrollment 2. Diagnosed with T2D for at least 6 months prior to screening 3. Screening visit A1C ≥ 6.5% and ≤ 12.5% Note: One re-assessment during the screening period is allowed in case the A1c is within 0.2% of the inclusion criteria at the Screening Visit 4. Prescribed a stable (less than 20% change in the past 30 days) of rapid acting U- 100 insulin delivered via V-Go insulin delivery device 5. Ability to read and understand English 6. Willing t",
+      "reference_evidence": [
+        {
+          "source_sha256": "bf68ca1799eb186be0ecc687498669f3bf6ab21a7c4464852c0b40aea9b2221c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/08/NCT03495908/Prot_SAP_000.pdf",
+          "physical_page": 11,
+          "quote": "teria to be eligible for enrollment into the study: 1. Age ≥ 21 years at time of study enrollment 2. Diagnosed with T2D for at least 6 months prior to screening 3. Screening visit A1C ≥ 6.5% and ≤ 12.5% Note: One re-assessment during the screening period is allowed in case the A1c is within 0.2% of the inclusion criteria at the Screening Visit 4. Prescribed a stable (less than 20% change in the past 30 days) of rapid acting U- 100 insulin delivered via V-Go insulin delivery device 5. Ability to read and understand English 6. Willing t"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-094",
+      "nct_id": "NCT03495908",
+      "split": "test",
+      "query": "In NCT03495908, which V-Go insulin regimens are compared and at what time point?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "at bedtime) and insulin dosing 5.5 Study Endpoints 5.5.1 Primary Endpoints • To demonstrate that RHI delivered by V-Go is non-inferior to RAI delivered by V-Go as measured by A1C after 12 weeks of treatment.",
+      "reference_evidence": [
+        {
+          "source_sha256": "bf68ca1799eb186be0ecc687498669f3bf6ab21a7c4464852c0b40aea9b2221c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/08/NCT03495908/Prot_SAP_000.pdf",
+          "physical_page": 18,
+          "quote": "at bedtime) and insulin dosing 5.5 Study Endpoints 5.5.1 Primary Endpoints • To demonstrate that RHI delivered by V-Go is non-inferior to RAI delivered by V-Go as measured by A1C after 12 weeks of treatment."
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-095",
+      "nct_id": "NCT03495908",
+      "split": "test",
+      "query": "In NCT03495908, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "bf68ca1799eb186be0ecc687498669f3bf6ab21a7c4464852c0b40aea9b2221c",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/08/NCT03495908/Prot_SAP_000.pdf",
+          "physical_page": 11,
+          "quote": "subjects per study arm). 5.2.2 Eligibility Criteria Inclusion Criteria: Subjects must meet all of the following inclusion criteria to be eligible for enrollment into the study: 1. Age ≥ 21 years at time of study enrollment 2. Diagnosed with T2D for at least 6 months prior to screening 3. Screening visit A1C ≥ 6.5% and ≤ 12.5% Note: One re-assessment during the screening period is allowed in case the A1c is within 0.2% of the inclusion criteria at the Screening Visit 4. Prescribed a stable (less than 20% change in the past 30 days) o"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    },
+    {
+      "id": "v9-test-096",
+      "nct_id": "NCT02788903",
+      "split": "test",
+      "query": "In NCT02788903, what minimum age applies to the diabetes cohort?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "tes and pre-diabetes outcomes can inform future policies to improve overall care for patients. 3.0 Inclusion and Exclusion Criteria 3.1 Inclusion Criteria Patients with Diabetes  Ages 18 and older  Indication of Type 2 Diabetes as defined using a clinically validated algorithm: type 2 diabetes mellitus on the problem list, diabetes-specific medications, hemoglobin A1c (HbA1c) results > 7.0%, or one inpatient diagnosis code or two out-patient diagnosis codes for type 2 diabetes (ICD-9 codes 250.xx)  patients who have either: (1) had at lea",
+      "reference_evidence": [
+        {
+          "source_sha256": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT02788903/Prot_SAP_000.pdf",
+          "physical_page": 6,
+          "quote": "tes and pre-diabetes outcomes can inform future policies to improve overall care for patients. 3.0 Inclusion and Exclusion Criteria 3.1 Inclusion Criteria Patients with Diabetes  Ages 18 and older  Indication of Type 2 Diabetes as defined using a clinically validated algorithm: type 2 diabetes mellitus on the problem list, diabetes-specific medications, hemoglobin A1c (HbA1c) results > 7.0%, or one inpatient diagnosis code or two out-patient diagnosis codes for type 2 diabetes (ICD-9 codes 250.xx)  patients who have either: (1) had at lea"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-097",
+      "nct_id": "NCT02788903",
+      "split": "test",
+      "query": "In NCT02788903, what alternative criteria form the clinically validated T2D identification algorithm?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "verall care for patients. 3.0 Inclusion and Exclusion Criteria 3.1 Inclusion Criteria Patients with Diabetes  Ages 18 and older  Indication of Type 2 Diabetes as defined using a clinically validated algorithm: type 2 diabetes mellitus on the problem list, diabetes-specific medications, hemoglobin A1c (HbA1c) results > 7.0%, or one inpatient diagnosis code or two out-patient diagnosis codes for type 2 diabetes (ICD-9 codes 250.xx)  patients who have either: (1) had at least 2 outpatient primary care visits in one of the PaTH health systems in the past",
+      "reference_evidence": [
+        {
+          "source_sha256": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT02788903/Prot_SAP_000.pdf",
+          "physical_page": 6,
+          "quote": "verall care for patients. 3.0 Inclusion and Exclusion Criteria 3.1 Inclusion Criteria Patients with Diabetes  Ages 18 and older  Indication of Type 2 Diabetes as defined using a clinically validated algorithm: type 2 diabetes mellitus on the problem list, diabetes-specific medications, hemoglobin A1c (HbA1c) results > 7.0%, or one inpatient diagnosis code or two out-patient diagnosis codes for type 2 diabetes (ICD-9 codes 250.xx)  patients who have either: (1) had at least 2 outpatient primary care visits in one of the PaTH health systems in the past"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-098",
+      "nct_id": "NCT02788903",
+      "split": "test",
+      "query": "In NCT02788903, what outpatient-visit history or claims availability qualifies patients?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "oglobin A1c (HbA1c) results > 7.0%, or one inpatient diagnosis code or two out-patient diagnosis codes for type 2 diabetes (ICD-9 codes 250.xx)  patients who have either: (1) had at least 2 outpatient primary care visits in one of the PaTH health systems in the past 3 years (since January 1, 2012), or (2) for whom claims data are available Patients with Pre-Diabetes (At risk):  Ages 18 and older  BMI > 25 kg/m2  patients who have either: (1) had at least 2 outpatient primary care visits in one of the PaTH health systems in the past 3 years (since January 1, 201",
+      "reference_evidence": [
+        {
+          "source_sha256": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT02788903/Prot_SAP_000.pdf",
+          "physical_page": 6,
+          "quote": "oglobin A1c (HbA1c) results > 7.0%, or one inpatient diagnosis code or two out-patient diagnosis codes for type 2 diabetes (ICD-9 codes 250.xx)  patients who have either: (1) had at least 2 outpatient primary care visits in one of the PaTH health systems in the past 3 years (since January 1, 2012), or (2) for whom claims data are available Patients with Pre-Diabetes (At risk):  Ages 18 and older  BMI > 25 kg/m2  patients who have either: (1) had at least 2 outpatient primary care visits in one of the PaTH health systems in the past 3 years (since January 1, 201"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-099",
+      "nct_id": "NCT02788903",
+      "split": "test",
+      "query": "In NCT02788903, which institution is the central IRB of record?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "answerable_candidate",
+      "reference_answer_candidate": "duce duplication of effort, speed-up the initiation of important research, and save time and resources.43 To this end, the PaTH network has established a reliance agreement naming Johns Hopkins IRB as our central IRB of record. Under the reliance agreement, the other institutions agree to allow the Johns Hopkins IRB to review the study protocol, and to honor the approval of the protocol. To ensure that each PaTH institution would have input into the review process, we convened the PaTH Network Protocol Review Committee, or PNPRC. Two IRB mem",
+      "reference_evidence": [
+        {
+          "source_sha256": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT02788903/Prot_SAP_000.pdf",
+          "physical_page": 6,
+          "quote": "duce duplication of effort, speed-up the initiation of important research, and save time and resources.43 To this end, the PaTH network has established a reliance agreement naming Johns Hopkins IRB as our central IRB of record. Under the reliance agreement, the other institutions agree to allow the Johns Hopkins IRB to review the study protocol, and to honor the approval of the protocol. To ensure that each PaTH institution would have input into the review process, we convened the PaTH Network Protocol Review Committee, or PNPRC. Two IRB mem"
+        }
+      ],
+      "quality_flags": [],
+      "independent_review_required": true
+    },
+    {
+      "id": "v9-test-100",
+      "nct_id": "NCT02788903",
+      "split": "test",
+      "query": "In NCT02788903, what assigned study-drug dose is specified for a participant aged five years in the enrolled study population?",
+      "author_type": "AI-assisted",
+      "status": "UNREVIEWED",
+      "expected_answerable": null,
+      "proposed_answerability": "hard_negative_candidate",
+      "reference_answer_candidate": null,
+      "reference_evidence": [
+        {
+          "source_sha256": "5c9dcf0c7e324bc40c03cf432d4c4d8dbd95f587d3f10c4899e7fc069460da62",
+          "source_url": "https://cdn.clinicaltrials.gov/large-docs/03/NCT02788903/Prot_SAP_000.pdf",
+          "physical_page": 6,
+          "quote": "tes and pre-diabetes outcomes can inform future policies to improve overall care for patients. 3.0 Inclusion and Exclusion Criteria 3.1 Inclusion Criteria Patients with Diabetes  Ages 18 and older  Indication of Type 2 Diabetes as defined using a clinically validated algorithm: type 2 diabetes mellitus on the problem list, diabetes-specific medications, hemoglobin A1c (HbA1c) results > 7.0%, or one inpatient diagnosis code or two out-patient diagnosis codes for type 2 diabetes (ICD-9 codes 250.xx)  patients who have either: (1) had at lea"
+        }
+      ],
+      "proposal_rationale": "False-premise or out-of-scope challenge. Context anchor alone does not establish absence; an independent reviewer must check the entire protocol and decide answerability.",
+      "independent_review_required": true,
+      "quality_flags": []
+    }
+  ],
+  "notes": [
+    "Reference excerpts are authoring candidates, not reviewer labels.",
+    "Hard negatives are proposed only; no absence has been adjudicated.",
+    "Source-occurrence verification does not establish clinical correctness."
+  ]
+}

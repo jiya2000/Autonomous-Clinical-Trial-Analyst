@@ -112,7 +112,7 @@ def test_websocket_streams_before_model_completion(monkeypatch, evidence):
             return SimpleNamespace(content='{"supported":false,"reason":"Test abstention"}')
 
     monkeypatch.setattr(agents, 'get_llm', lambda: LLM())
-    with TestClient(app) as client:
+    with TestClient(app, client=("127.0.0.1",50000)) as client:
         assert client.get('/health').json()['agents'] == 3
         assert client.post('/analyze/batch', json={'queries': ['']}).status_code == 422
         with client.websocket_connect('/ws/chat/test') as socket:

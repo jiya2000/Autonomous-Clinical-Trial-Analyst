@@ -7,6 +7,7 @@ type Verification = {supported?: boolean; review_required?: boolean; reason?: st
 type Source = {citation: number; title?: string; nct_id?: string; section?: string; url?: string; physical_page?: number; excerpt?: string};
 type ChatEvent = {type: string; request_id?: string; event_id?: number; agent?: string; status?: string; content?: string; duration_ms?: number; sources?: Source[]; verification?: Verification};
 type Run = {request_id: string; run_token: string; query: string; status: string; cursor: number; result?: ChatEvent; review?: {decision: string; note: string}};
+let serverAccessKey = ''; // Memory only; run ownership capabilities are separate.
 const STORAGE = 'clinical-analyst-runs-v5';
 const active = (r: Run) => ['queued', 'running', 'interrupted'].includes(r.status);
 function restored(): Run[] {
@@ -16,7 +17,7 @@ function restored(): Run[] {
   } catch { return []; }
 }
 async function api(path: string, method: string, token?: string, body?: object) {
-  const response = await fetch(path, {method, headers: {'Content-Type': 'application/json', ...(token ? {Authorization: `Bearer ${token}`} : {})}, ...(body ? {body: JSON.stringify(body)} : {})});
+  const response = await fetch(path, {method, headers: {'Content-Type': 'application/json', ...(serverAccessKey ? {'X-Analyst-Key': serverAccessKey} : {}), ...(token ? {Authorization: `Bearer ${token}`} : {})}, ...(body ? {body: JSON.stringify(body)} : {})});
   const data = await response.json();
   if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : `Request failed (${response.status})`);
   return data;
@@ -119,6 +120,7 @@ const App: React.FC = () => {
       <h1>Autonomous Clinical Trial Analyst</h1>
       <p className="subtitle">Protocol evidence from retrieval, analysis and verification agents. Run history is saved on this browser.</p>
       <p role="status">{connected ? 'Connected' : 'Reconnecting…'} · {runs.filter(active).length} questions in progress</p>
+      <label className="access-key">Server access key (if required) <input type="password" autoComplete="off" onChange={e => {serverAccessKey = e.target.value;}} aria-label="Server access key"/></label>
       {error && <p role="alert">{error}</p>}
       <div className="chat-window" aria-live="polite">
         {runs.map(run => <React.Fragment key={run.request_id}>

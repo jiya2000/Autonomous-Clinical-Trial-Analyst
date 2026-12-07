@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-05T20:45:24Z",
+  "method": "npm audit --json after migration, followed by npm install --package-lock-only --ignore-scripts metadata synchronization (also reported zero vulnerabilities)",
+  "known_advisory_findings": 0,
+  "scope": "All frontend dependencies including development tooling",
+  "node_required": ">=22.15.0",
+  "webpack_dev_server": "6.1.0",
+  "webpack_cli": "6.0.1",
+  "limitations": [
+    "No container OS/image vulnerability scan performed.",
+    "Zero database matches does not establish absence of vulnerabilities."
+  ]
+}

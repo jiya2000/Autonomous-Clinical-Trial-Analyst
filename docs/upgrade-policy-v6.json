@@ -1,0 +1,55 @@
+{
+  "planning": "deep",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "audit-regressions",
+    "numeric-safety",
+    "model-coverage",
+    "deployment",
+    "admission-security",
+    "dependency-migration"
+  ],
+  "allowed_write_scope": [
+    "backend/app",
+    "backend/tests",
+    "backend/.env.example",
+    "backend/scripts",
+    "backend/evaluation/validate_v6.py",
+    "backend/evaluation/runtime_v6.py",
+    "frontend/package.json",
+    "frontend/package-lock.json",
+    "frontend/webpack.config.js",
+    "frontend/src",
+    "frontend/Dockerfile",
+    "frontend/nginx.conf",
+    "docker-compose.yml",
+    "IMPLEMENTATION.md",
+    "PROJECT_HANDOFF.md",
+    "README.md",
+    "docs/*v6*",
+    ".git/index (untrack backend/venv only)",
+    "data/*v6*",
+    ".handoff/source-before-v6.tar.gz",
+    "backend/evaluation/deployment_v6.py",
+    ".gitignore"
+  ],
+  "constraints": {
+    "cloud_upload_budget": 0,
+    "preserve_baseline_artifacts": true,
+    "no_paid_services": true,
+    "do_not_delete_local_venv": true,
+    "no_automatic_push": true
+  },
+  "acceptance": [
+    "Negated comparisons and unsupported compound units cannot bypass checks",
+    "Model numeric declarations derived without weakening original-source and semantic gates",
+    "Real development-question coverage reported honestly",
+    "Nginx run routes and explicit source paths validated",
+    "Remote creation requires configured key; owned token operations remain protected",
+    "Frontend advisory audit clean and proxy works after upgrade",
+    "Untrack legacy virtual environment without deleting local files",
+    "Full test/build/preservation checks and implementation record updated"
+  ]
+}

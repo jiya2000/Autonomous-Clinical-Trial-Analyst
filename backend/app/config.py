@@ -9,6 +9,9 @@ class Settings(BaseSettings):
     vllm_url: str = "http://localhost:11434/v1"
     llm_model: str = "tinyllama"
     llm_timeout: float = Field(default=120, gt=0)
+    api_access_key: SecretStr | None = None
+    original_pdf_root: Path = Path(__file__).resolve().parents[2] / "data/protocols"
+    source_manifest_path: Path = Path(__file__).resolve().parents[2] / "docs/source-corpus.json"
     evidence_verification: bool = False
     evidence_max_tokens: int = Field(default=1536, ge=256, le=4096)
     workflow_db_path: Path = Path(__file__).resolve().parents[2] / "data" / "workflow-runs-v5.sqlite3"

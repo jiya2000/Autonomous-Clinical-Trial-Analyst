@@ -10,10 +10,10 @@ from .config import settings
 
 def profile_fingerprint():
     fields=['llm_model','vllm_url','llm_max_tokens','llm_structured_analysis','evidence_verification','evidence_max_tokens',
-        'clinical_collection','qdrant_path','embedding_model','reranker_model','retrieval_candidates','retrieval_top_k',
+        'source_manifest_path','original_pdf_root','clinical_collection','qdrant_url','qdrant_path','embedding_model','reranker_model','retrieval_candidates','retrieval_top_k',
         'retrieval_strip_nct','retrieval_hybrid','retrieval_local_exact','retrieval_filter_noise']
-    values={name:getattr(settings,name) for name in fields}
-    values['workflow_version']='evidence-runs-v5'
+    values={name:str(getattr(settings,name)) for name in fields}
+    values['workflow_version']='evidence-runs-v6'
     return hashlib.sha256(json.dumps(values,sort_keys=True).encode()).hexdigest()
 
 

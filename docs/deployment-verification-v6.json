@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "image": "nginx:stable-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3",
+  "transport": "Actual nginx container with repository config/assets -> host FastAPI/native SQLite LangGraph fixture",
+  "checks": [
+    "assets",
+    "health",
+    "anonymous creation rejected",
+    "key-protected POST /runs",
+    "owned GET",
+    "resume",
+    "WebSocket upgrade/replay",
+    "non-overriding review",
+    "DELETE",
+    "post-deletion 404"
+  ],
+  "cloud_uploads": 0,
+  "llm_calls": 0,
+  "limitations": [
+    "Backend ran on host; not a full Compose image build/Qdrant/LLM container deployment.",
+    "Graph fixture tests routing; real model evidence is in runtime-evidence-v6.json."
+  ]
+}

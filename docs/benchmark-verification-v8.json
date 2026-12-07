@@ -1,0 +1,32 @@
+{
+  "engineering_status": "PASS",
+  "benchmark_status": "NOT_COMPLETE_NOT_FROZEN",
+  "backend_tests_passed": 163,
+  "new_benchmark_gate_tests": 8,
+  "source_quote_checks": 50,
+  "answerable_reference_candidates": 40,
+  "negative_candidates_pending_confirmation": 10,
+  "test_questions_pending_source_authoring": 100,
+  "actual_independent_reviews_received": 0,
+  "blank_review_freeze": "REFUSED_AS_EXPECTED",
+  "preservation": {
+    "files_checked": 112,
+    "unchanged": true,
+    "reserved_cloud_pages": 20,
+    "historical_cloud_documents": 4,
+    "cloud_upload_budget": 0
+  },
+  "verified_sources": {
+    "backend/evaluation/benchmark_v8.py": "4c4c627b80ca3900e6ba57c54ca97ee9ffa66ffab52d150786a373f47cabca4e",
+    "backend/tests/test_benchmark_v8.py": "c8cfc2da343e7b0e353c6c15e2d4ffab0f90fe070a070c52ecd7a642ae92e9b0"
+  },
+  "no_model_or_retrieval_ranking_calls": true,
+  "no_tuning": true,
+  "no_cloud_uploads": true,
+  "reviewer_forms_match_source_pack_hash": "8ff6af46faa9ad5685740811a917e5bf78c6bcdcb86968e4ab79ce2b04127c04",
+  "limitations": [
+    "Source quote occurrence is not semantic/clinical correctness or proof of absence.",
+    "Human independence is attested by supplied files, not authenticated by script.",
+    "No actual human reviews or benchmark freeze occurred."
+  ]
+}

@@ -13,7 +13,7 @@ from langchain_openai import ChatOpenAI
 from langgraph.config import get_stream_writer
 from langgraph.graph import END, START, StateGraph
 from .config import settings
-from .evidence import EvidenceClaim, check_claims
+from .evidence import check_claims, extract_claims
 from .citations import source_for, citation_ids
 from .retrieval import EMBED_DIM, embed_text, qdrant_search, retrieve
 
@@ -65,14 +65,6 @@ def analysis_response_format(source_count: int) -> dict:
         'schema': {'type': 'object', 'properties': {'answer': {'type': 'string'},
             'citations': {'type': 'array', 'items': {'type': 'integer', 'minimum': 1, 'maximum': source_count}}},
             'required': ['answer', 'citations'], 'additionalProperties': False}}}
-    if settings.evidence_verification:
-        schema = result['json_schema']['schema']
-        claim_schema = EvidenceClaim.model_json_schema()
-        definitions = claim_schema.pop('$defs', {})
-        claim_schema['properties']['citation']['maximum'] = source_count
-        schema['$defs'] = {**definitions, 'EvidenceClaim': claim_schema}
-        schema['properties']['claims'] = {'type':'array','items':{'$ref':'#/$defs/EvidenceClaim'},'minItems':1,'maxItems':12}
-        schema['required'].append('claims')
     return result
 
 
@@ -92,10 +84,7 @@ async def analysis_node(state: AgentState) -> dict:
                 "If evidence cannot answer the question, say 'Insufficient evidence'. Do not give medical advice. "
                 + ('Return only JSON with an answer string and a citations array of integer source numbers. '
                    'Put the concise answer in answer and integer source labels in citations, not page or section numbers. Use an empty array only when evidence is insufficient.' if structured else '')
-                + (' Also return claims, one for each factual statement. Each has field, population, context, statement, citation, physical_page, quote, quantities. '
-                   'Use an exact contiguous quote from the cited page. Each quantity has decimal-string value, operator (=,<,<=,>,>=), and unit. '
-                   'State inequalities and ranges explicitly (for example at least 18 years). Include every numeric quantity in both statement and answer. '
-                   'Keep claims concise and do not claim that a value is independently medically validated.' if settings.evidence_verification else ''))),
+                + (' Preserve the numeric wording and units from the cited evidence. Do not infer missing units. The application extracts and checks original-source evidence separately.' if settings.evidence_verification else ''))),
             HumanMessage(content=f"Question: {state['query']}\n\nEvidence:\n{context_for(state['retrieved_docs'])}"),
         ], **({'response_format': analysis_response_format(len(state['retrieved_docs']))} if structured else {}),
             **({'max_tokens': settings.evidence_max_tokens} if settings.evidence_verification else {}))
@@ -108,10 +97,14 @@ async def analysis_node(state: AgentState) -> dict:
                     and all(type(i) is int and 1 <= i <= len(state['retrieved_docs']) for i in parsed['citations']))
                 if not valid:
                     raise ValueError('Invalid structured analysis')
-                evidence_claims = parsed.get('claims', [])
                 draft = parsed['answer'].strip()
                 if parsed['citations']:
                     draft += ' ' + ' '.join(f'[{i}]' for i in dict.fromkeys(parsed['citations']))
+                if settings.evidence_verification:
+                    try:
+                        evidence_claims = await asyncio.to_thread(extract_claims,draft,state['retrieved_docs'],parsed['citations'])
+                    except (ValueError,OSError):
+                        evidence_claims = []
             except (ValueError, TypeError):
                 draft = 'Insufficient evidence: invalid structured analysis response.'
                 elapsed = (time.perf_counter() - started) * 1000

@@ -1,0 +1,26 @@
+{
+  "planning": "compact",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "user-requested-all-metrics",
+    "full-markdown-project-documentation"
+  ],
+  "allowed_write_scope": [
+    "backend/evaluation/metrics_v6.py",
+    "docs/metrics-inventory-v6.json",
+    "docs/metrics-inventory-v6.md",
+    "docs/metrics-policy-v6.json",
+    "PROJECT_DETAILS.md",
+    "IMPLEMENTATION.md",
+    "README.md",
+    "PROJECT_HANDOFF.md"
+  ],
+  "constraints": {
+    "cloud_upload_budget": 0,
+    "do_not_overwrite_existing_benchmarks": true,
+    "no_new_model_calls": true,
+    "no_automatic_push": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "questions": 50,
+  "quote_verified": 50,
+  "answerable_reference_candidates": 40,
+  "negative_candidates_pending_confirmation": 10,
+  "trial_counts": {
+    "development": 10
+  },
+  "scope": "PDF checksum, same-trial, page and literal quote validation. It does not prove semantic correctness or absence of an answer.",
+  "pack_sha256": "8ff6af46faa9ad5685740811a917e5bf78c6bcdcb86968e4ab79ce2b04127c04",
+  "independent_reviews_received": 0
+}

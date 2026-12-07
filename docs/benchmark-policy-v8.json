@@ -1,0 +1,37 @@
+{
+  "planning": "deep",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": [
+    "benchmark-before-tuning",
+    "original-source-verification",
+    "independent-human-review-gate"
+  ],
+  "allowed_write_scope": [
+    "backend/evaluation/benchmark_v8.py",
+    "backend/tests/test_benchmark_v8.py",
+    "data/benchmark-v8",
+    "docs/*v8*",
+    "IMPLEMENTATION.md",
+    "PROJECT_DETAILS.md",
+    "PROJECT_HANDOFF.md"
+  ],
+  "constraints": {
+    "no_tuning_until_source_and_independent_review_freeze": true,
+    "cloud_upload_budget": 0,
+    "no_retrieval_or_model_calls": true,
+    "do_not_fabricate_independent_reviews": true,
+    "preserve_previous_benchmarks": true,
+    "no_automatic_push": true
+  },
+  "experiment_order": [
+    "Benchmark source/reference authoring",
+    "Two independent human reviews and adjudication",
+    "Freeze benchmark",
+    "Reranker only",
+    "Development-only threshold",
+    "Separate versioned embeddings if plateau",
+    "Query/chunking later"
+  ]
+}

@@ -4,7 +4,15 @@ A three-agent clinical-document RAG application built with LangGraph, FastAPI,
 Qdrant, SentenceTransformers and optional LlamaParse PDF ingestion. React displays
 live workflow and agent lifecycle events over WebSockets.
 
+For the complete technical walkthrough and consolidated metrics, read [PROJECT_DETAILS.md](PROJECT_DETAILS.md) and the [metrics inventory](docs/metrics-inventory-v6.md).
+
 For the complete architecture, upgrade history, setup, evidence and remaining work, see the maintained [implementation record](IMPLEMENTATION.md).
+
+## Current v6 demo and audit repairs
+
+Use `sh backend/scripts/run_v6.sh serve` for the repaired evidence profile with the existing local Ollama/frontend commands. V6 fixes numeric negation and unit parsing, derives verified quotes in code, protects remote creation, repairs nginx/source paths, upgrades frontend dependencies and removes the tracked legacy environment. **146 tests pass**; the final local model check answered **4/4 development questions** with passing source checks, and actual nginx routing passed. These are scoped engineering checks, not 95% retrieval precision. Frontend tooling now requires **Node 22.15+**.
+
+See [setup, fixes and remaining limits](docs/engineering-results-v6.md). Remote/proxied creation requires a private `API_ACCESS_KEY`; enter it in the UI's server-access-key field. Direct localhost demos remain keyless unless configured. Prior v5 results below are historical.
 
 ## New opt-in v5 capabilities
 
@@ -80,7 +88,7 @@ all three dependent steps run in parallel for one question.
   ingestion overlaps parsing of independent PDFs while serializing local model
   inference and vector writes.
 
-## Local setup (Python 3.11+, Node 20+)
+## Local setup (Python 3.11+, Node 22.15+)
 
 ```bash
 python3.11 -m venv backend/.venv

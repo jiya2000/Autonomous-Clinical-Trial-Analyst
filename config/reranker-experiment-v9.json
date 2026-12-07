@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "experiment_id": "reranker-only-v9",
+  "status": "CODE_AND_CONFIG_ONLY_NOT_RUN",
+  "development_pack": "data/benchmark-v8/development-frozen.json",
+  "development_freeze_marker": "data/benchmark-v8/development-frozen.sha256",
+  "fixed": {
+    "embedding": {
+      "id": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "dimensions": 384
+    },
+    "index_path": "data/qdrant-v3",
+    "collection": "clinical_protocols_v2",
+    "index_files_sha256": {
+      "data/qdrant-v3/collection/clinical_protocols_v2/storage.sqlite": "0b14e631e9e5fee5710db01f21c0304daf091228d1a173a733efb7cfecd406ee"
+    },
+    "candidate_count": 60,
+    "fusion": {
+      "method": "rrf",
+      "constant": 60,
+      "dense_weight": 1,
+      "lexical_weight": 1
+    },
+    "strip_nct_from_semantic_query": true,
+    "noise_filter": "existing dot-leader filter",
+    "output_top_k": 5,
+    "score_threshold": null,
+    "pair_max_length": 512,
+    "batch_size": 8,
+    "device": "cpu",
+    "dtype": "float32",
+    "truncation": "longest_first",
+    "rounds": 3
+  },
+  "models": [
+    {
+      "id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "license": "Apache-2.0",
+      "architecture_max_sequence_length": 512,
+      "weights_format": "safetensors",
+      "approx_fp32_weight_gb": 0.091
+    },
+    {
+      "id": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "license": "Apache-2.0",
+      "architecture_max_sequence_length": 8192,
+      "weights_format": "safetensors",
+      "approx_fp32_weight_gb": 2.27
+    },
+    {
+      "id": "ncbi/MedCPT-Cross-Encoder",
+      "revision": "71caf65d4927987813984f54c284405a13fcca49",
+      "license": "public-domain (upstream model-card designation)",
+      "architecture_max_sequence_length": 512,
+      "weights_format": "pytorch_weights_only",
+      "approx_fp32_weight_gb": 0.438
+    }
+  ],
+  "offline_only": true,
+  "allow_remote_code": false,
+  "input_contract": "A separately saved, hash-bound candidate pool generated only after development freeze. No retrieval code in this harness.",
+  "memory_notice": "Weight-size estimates only, not measured process RAM/VRAM. Activations, tokenizer, framework, batch and length need extra capacity."
+}

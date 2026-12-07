@@ -1,0 +1,1265 @@
+{
+  "status": "DEVELOPMENT_SOURCE_PACKET_NOT_FROZEN",
+  "questions": [
+    {
+      "id": "v7-001",
+      "nct_id": "NCT02510664",
+      "split": "development",
+      "category": "eligibility",
+      "query": "Which age categories are listed under Section E2 Subjects in NCT02510664?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Adolescent (13-17 yrs), Adult (18-64 yrs), Child (3-12 yrs)",
+      "reference_evidence": [
+        {
+          "source_id": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+          "physical_page": 3,
+          "quote": "Adolescent (13-17 yrs), Adult (18-64 yrs), Child (3-12 yrs)"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/64/NCT02510664/Prot_SAP_000.pdf",
+      "source_id": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-002",
+      "nct_id": "NCT02510664",
+      "split": "development",
+      "category": "design",
+      "query": "Is the pilot in NCT02510664 single-arm or controlled?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "This pilot study is a single-arm design without a control group.",
+      "reference_evidence": [
+        {
+          "source_id": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+          "physical_page": 4,
+          "quote": "This pilot study is a single-arm design without a control group."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/64/NCT02510664/Prot_SAP_000.pdf",
+      "source_id": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-003",
+      "nct_id": "NCT02510664",
+      "split": "development",
+      "category": "endpoint",
+      "query": "What direction of HbA1c change is hypothesized over the four-month intervention in NCT02510664?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "HbA1c will decrease",
+      "reference_evidence": [
+        {
+          "source_id": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+          "physical_page": 3,
+          "quote": "HbA1c will decrease"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/64/NCT02510664/Prot_SAP_000.pdf",
+      "source_id": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-004",
+      "nct_id": "NCT02510664",
+      "split": "development",
+      "category": "safety",
+      "query": "What risk category is listed in Section E1 of NCT02510664?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Category 1: Research not involving greater than minimum risk.",
+      "reference_evidence": [
+        {
+          "source_id": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+          "physical_page": 3,
+          "quote": "Category 1: Research not involving greater than minimum risk."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/64/NCT02510664/Prot_SAP_000.pdf",
+      "source_id": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-005",
+      "nct_id": "NCT02510664",
+      "split": "development",
+      "category": "hard_negative_candidate",
+      "query": "What placebo dose is assigned to the randomized control arm in the NCT02510664 pilot?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": null,
+      "reference_answer": null,
+      "reference_evidence": [
+        {
+          "source_id": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+          "physical_page": 4,
+          "quote": "This pilot study is a single-arm design without a control group."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/64/NCT02510664/Prot_SAP_000.pdf",
+      "source_id": "dabb1610f243d81c2b4ccb918f11d6a7cfe01eca6ff5137d8b6d0095dc3ccdc1",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": false,
+      "negative_review_note": "Scope evidence only. Reviewer must confirm whether the requested arm/route/dose is actually unsupported across the complete protocol; do not infer absence from this excerpt."
+    },
+    {
+      "id": "v7-006",
+      "nct_id": "NCT05337306",
+      "split": "development",
+      "category": "eligibility",
+      "query": "What age range is required by the inclusion criteria in NCT05337306?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Males and females; Aged 18-85 years",
+      "reference_evidence": [
+        {
+          "source_id": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+          "physical_page": 21,
+          "quote": "Males and females; Aged 18-85 years"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT05337306/Prot_SAP_ICF_000.pdf",
+      "source_id": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-007",
+      "nct_id": "NCT05337306",
+      "split": "development",
+      "category": "intervention",
+      "query": "What is the study intervention in NCT05337306?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "The study intervention is the use of the GogyUp Reader app.",
+      "reference_evidence": [
+        {
+          "source_id": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+          "physical_page": 18,
+          "quote": "The study intervention is the use of the GogyUp Reader app."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT05337306/Prot_SAP_ICF_000.pdf",
+      "source_id": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-008",
+      "nct_id": "NCT05337306",
+      "split": "development",
+      "category": "endpoint",
+      "query": "What understanding-related hypothesis H1 is tested in NCT05337306?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "H1: GogyUp Reader app use with written patient education materials or self-care instructions will result in better health literacy in understanding health information compared with print patient education or care plan materials alone.",
+      "reference_evidence": [
+        {
+          "source_id": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+          "physical_page": 18,
+          "quote": "H1: GogyUp Reader app use with written patient education materials or self-care instructions will result in better health literacy in understanding health information compared with print patient education or care plan materials alone."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT05337306/Prot_SAP_ICF_000.pdf",
+      "source_id": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-009",
+      "nct_id": "NCT05337306",
+      "split": "development",
+      "category": "withdrawal",
+      "query": "When may participants voluntarily withdraw from NCT05337306?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Participants are free to withdraw from participation in the study at any time upon request.",
+      "reference_evidence": [
+        {
+          "source_id": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+          "physical_page": 25,
+          "quote": "Participants are free to withdraw from participation in the study at any time upon request."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT05337306/Prot_SAP_ICF_000.pdf",
+      "source_id": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-010",
+      "nct_id": "NCT05337306",
+      "split": "development",
+      "category": "hard_negative_candidate",
+      "query": "What milligram dose of the GogyUp Reader intervention is prescribed in NCT05337306?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": null,
+      "reference_answer": null,
+      "reference_evidence": [
+        {
+          "source_id": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+          "physical_page": 18,
+          "quote": "The study intervention is the use of the GogyUp Reader app."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/06/NCT05337306/Prot_SAP_ICF_000.pdf",
+      "source_id": "3acd5cc04c2d149bc3d813fd6ed2246e80a1f1ac0f2ef3fea80377e89b3ebeb0",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": false,
+      "negative_review_note": "Scope evidence only. Reviewer must confirm whether the requested arm/route/dose is actually unsupported across the complete protocol; do not infer absence from this excerpt."
+    },
+    {
+      "id": "v7-011",
+      "nct_id": "NCT04738591",
+      "split": "development",
+      "category": "eligibility",
+      "query": "What minimum adult age is listed in the DIABETEXT inclusion criteria in NCT04738591?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Adults aged 18 years and older.",
+      "reference_evidence": [
+        {
+          "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+          "physical_page": 3,
+          "quote": "Adults aged 18 years and older."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/91/NCT04738591/Prot_SAP_000.pdf",
+      "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-012",
+      "nct_id": "NCT04738591",
+      "split": "development",
+      "category": "intervention",
+      "query": "What do intervention participants receive in addition to usual care in NCT04738591?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Intervention participants will receive personalized SMS in addition to usual care.",
+      "reference_evidence": [
+        {
+          "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+          "physical_page": 4,
+          "quote": "Intervention participants will receive personalized SMS in addition to usual care."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/91/NCT04738591/Prot_SAP_000.pdf",
+      "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-013",
+      "nct_id": "NCT04738591",
+      "split": "development",
+      "category": "endpoint",
+      "query": "What is the primary outcome described for NCT04738591?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "The primary outcome is the change in HbA1c levels.",
+      "reference_evidence": [
+        {
+          "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+          "physical_page": 4,
+          "quote": "The primary outcome is the change in HbA1c levels."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/91/NCT04738591/Prot_SAP_000.pdf",
+      "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-014",
+      "nct_id": "NCT04738591",
+      "split": "development",
+      "category": "withdrawal",
+      "query": "What right to withdraw without explanation is described for NCT04738591?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "they may withdraw from the study at any time without providing explanations",
+      "reference_evidence": [
+        {
+          "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+          "physical_page": 5,
+          "quote": "they may withdraw from the study at any time without providing explanations"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/91/NCT04738591/Prot_SAP_000.pdf",
+      "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-015",
+      "nct_id": "NCT04738591",
+      "split": "development",
+      "category": "hard_negative_candidate",
+      "query": "What intervention dose is assigned to children aged 5-10 in the NCT04738591 study?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": null,
+      "reference_answer": null,
+      "reference_evidence": [
+        {
+          "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+          "physical_page": 3,
+          "quote": "Adults aged 18 years and older."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/91/NCT04738591/Prot_SAP_000.pdf",
+      "source_id": "3ebec093c23633f46776b52a2827c3687f33bc2e6ac008dc0789c796c7e3bfa7",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": false,
+      "negative_review_note": "Scope evidence only. Reviewer must confirm whether the requested arm/route/dose is actually unsupported across the complete protocol; do not infer absence from this excerpt."
+    },
+    {
+      "id": "v7-016",
+      "nct_id": "NCT04025762",
+      "split": "development",
+      "category": "eligibility",
+      "query": "What minimum age is listed in the key inclusion criteria of NCT04025762?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Age 60 years and above",
+      "reference_evidence": [
+        {
+          "source_id": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+          "physical_page": 16,
+          "quote": "Age 60 years and above"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/62/NCT04025762/Prot_000.pdf",
+      "source_id": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-017",
+      "nct_id": "NCT04025762",
+      "split": "development",
+      "category": "eligibility",
+      "query": "For how long must participants have used an insulin pump before NCT04025762?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "On insulin pump for at least 3 months",
+      "reference_evidence": [
+        {
+          "source_id": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+          "physical_page": 16,
+          "quote": "On insulin pump for at least 3 months"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/62/NCT04025762/Prot_000.pdf",
+      "source_id": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-018",
+      "nct_id": "NCT04025762",
+      "split": "development",
+      "category": "endpoint",
+      "query": "What glucose interval defines the primary time-in-target-range endpoint in NCT04025762?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Time spent in the target glucose range (3.9 to 10mmol/l) (70 to 180mg/dl)",
+      "reference_evidence": [
+        {
+          "source_id": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+          "physical_page": 16,
+          "quote": "Time spent in the target glucose range (3.9 to 10mmol/l) (70 to 180mg/dl)"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/62/NCT04025762/Prot_000.pdf",
+      "source_id": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-019",
+      "nct_id": "NCT04025762",
+      "split": "development",
+      "category": "enrollment",
+      "query": "How many adults are to be randomized and how many may be recruited to allow dropouts in NCT04025762?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "36 adults randomised. Up to 42 subjects will be recruited to allow for dropouts.",
+      "reference_evidence": [
+        {
+          "source_id": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+          "physical_page": 16,
+          "quote": "36 adults randomised. Up to 42 subjects will be recruited to allow for dropouts."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/62/NCT04025762/Prot_000.pdf",
+      "source_id": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-020",
+      "nct_id": "NCT04025762",
+      "split": "development",
+      "category": "hard_negative_candidate",
+      "query": "What dose is assigned to the pediatric arm for children aged 5-10 in NCT04025762?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": null,
+      "reference_answer": null,
+      "reference_evidence": [
+        {
+          "source_id": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+          "physical_page": 16,
+          "quote": "Age 60 years and above"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/62/NCT04025762/Prot_000.pdf",
+      "source_id": "148caa5b3958666b0cc4e82f522bd03efddefa1eee73eae1e800bb300c38366e",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": false,
+      "negative_review_note": "Scope evidence only. Reviewer must confirm whether the requested arm/route/dose is actually unsupported across the complete protocol; do not infer absence from this excerpt."
+    },
+    {
+      "id": "v7-021",
+      "nct_id": "NCT04193566",
+      "split": "development",
+      "category": "eligibility",
+      "query": "Is the age inclusion boundary in NCT04193566 strictly above 18 or inclusive of age 18?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Male or female patients > 18 years of age",
+      "reference_evidence": [
+        {
+          "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+          "physical_page": 11,
+          "quote": "Male or female patients > 18 years of age"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT04193566/Prot_SAP_000.pdf",
+      "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-022",
+      "nct_id": "NCT04193566",
+      "split": "development",
+      "category": "intervention",
+      "query": "What oral dapagliflozin dose schedule is specified for the acute intervention in NCT04193566?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Acute intervention study with oral dapagliflozin given in two doses each of 50 mg or matching placebo as intervention.",
+      "reference_evidence": [
+        {
+          "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+          "physical_page": 6,
+          "quote": "Acute intervention study with oral dapagliflozin given in two doses each of 50 mg or matching placebo as intervention."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT04193566/Prot_SAP_000.pdf",
+      "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-023",
+      "nct_id": "NCT04193566",
+      "split": "development",
+      "category": "endpoint",
+      "query": "What is the primary endpoint in NCT04193566?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Primary end-point: Renal cortical and medullary oxygenation (T2*).",
+      "reference_evidence": [
+        {
+          "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+          "physical_page": 6,
+          "quote": "Primary end-point: Renal cortical and medullary oxygenation (T2*)."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT04193566/Prot_SAP_000.pdf",
+      "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-024",
+      "nct_id": "NCT04193566",
+      "split": "development",
+      "category": "withdrawal",
+      "query": "What pregnancy-related withdrawal rule is specified in NCT04193566?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "In case of pregnancy (or desire for pregnancy), female subjects are withdrawn.",
+      "reference_evidence": [
+        {
+          "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+          "physical_page": 12,
+          "quote": "In case of pregnancy (or desire for pregnancy), female subjects are withdrawn."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT04193566/Prot_SAP_000.pdf",
+      "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-025",
+      "nct_id": "NCT04193566",
+      "split": "development",
+      "category": "hard_negative_candidate",
+      "query": "What intervention dose is specified for children aged 5-10 in NCT04193566?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": null,
+      "reference_answer": null,
+      "reference_evidence": [
+        {
+          "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+          "physical_page": 11,
+          "quote": "Male or female patients > 18 years of age"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/66/NCT04193566/Prot_SAP_000.pdf",
+      "source_id": "2d31a4520db45adafb92f3e02e8da97da348631775dc6feb20a7a78e7505f45a",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": false,
+      "negative_review_note": "Scope evidence only. Reviewer must confirm whether the requested arm/route/dose is actually unsupported across the complete protocol; do not infer absence from this excerpt."
+    },
+    {
+      "id": "v7-026",
+      "nct_id": "NCT06659679",
+      "split": "development",
+      "category": "data_sources",
+      "query": "Which three databases are used in the NCT06659679 emulation?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "The study will use three data sources: Optum Clinformatics, Merative Marketscan, and Medicare.",
+      "reference_evidence": [
+        {
+          "source_id": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+          "physical_page": 4,
+          "quote": "The study will use three data sources: Optum Clinformatics, Merative Marketscan, and Medicare."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/79/NCT06659679/Prot_SAP_002.pdf",
+      "source_id": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-027",
+      "nct_id": "NCT06659679",
+      "split": "development",
+      "category": "exposure",
+      "query": "Which exposure and comparator drugs are defined in NCT06659679?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Oral Semaglutide versus Sitagliptin (proxy for placebo).",
+      "reference_evidence": [
+        {
+          "source_id": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+          "physical_page": 10,
+          "quote": "Oral Semaglutide versus Sitagliptin (proxy for placebo)."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/79/NCT06659679/Prot_SAP_002.pdf",
+      "source_id": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-028",
+      "nct_id": "NCT06659679",
+      "split": "development",
+      "category": "endpoint",
+      "query": "Which components define modified MACE in the NCT06659679 database study?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "our modified MACE outcome was measured as inpatient myocardial infarction, inpatient stroke, and all-cause mortality.",
+      "reference_evidence": [
+        {
+          "source_id": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+          "physical_page": 10,
+          "quote": "our modified MACE outcome was measured as inpatient myocardial infarction, inpatient stroke, and all-cause mortality."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/79/NCT06659679/Prot_SAP_002.pdf",
+      "source_id": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-029",
+      "nct_id": "NCT06659679",
+      "split": "development",
+      "category": "exposure",
+      "query": "What dispensing grace period and end-of-supply extension are used in NCT06659679?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "we allow 30 days gap between the dispensing (grace period) and also add 30 days extension at the end of days\u2019 supply of the last dispensing (exposure risk window).",
+      "reference_evidence": [
+        {
+          "source_id": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+          "physical_page": 10,
+          "quote": "we allow 30 days gap between the dispensing (grace period) and also add 30 days extension at the end of days\u2019 supply of the last dispensing (exposure risk window)."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/79/NCT06659679/Prot_SAP_002.pdf",
+      "source_id": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-030",
+      "nct_id": "NCT06659679",
+      "split": "development",
+      "category": "hard_negative_candidate",
+      "query": "What intravenous semaglutide dose is assigned as the exposure in NCT06659679?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": null,
+      "reference_answer": null,
+      "reference_evidence": [
+        {
+          "source_id": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+          "physical_page": 10,
+          "quote": "Oral Semaglutide versus Sitagliptin (proxy for placebo)."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/79/NCT06659679/Prot_SAP_002.pdf",
+      "source_id": "f9a98822b571835d131b48b19d0dba0b317d24f2e1bac16e0f0ea8c61d6a435a",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": false,
+      "negative_review_note": "Scope evidence only. Reviewer must confirm whether the requested arm/route/dose is actually unsupported across the complete protocol; do not infer absence from this excerpt."
+    },
+    {
+      "id": "v7-031",
+      "nct_id": "NCT03118050",
+      "split": "development",
+      "category": "eligibility",
+      "query": "What age range is required for inclusion in NCT03118050?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Age 60-85 yr",
+      "reference_evidence": [
+        {
+          "source_id": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+          "physical_page": 6,
+          "quote": "Age 60-85 yr"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03118050/Prot_SAP_001.pdf",
+      "source_id": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-032",
+      "nct_id": "NCT03118050",
+      "split": "development",
+      "category": "intervention",
+      "query": "Which EAA amounts are tested after five days of bed rest in NCT03118050?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "in which we will test the effects of 7 or 21 g of EAA in older healthy and T2DM patients.",
+      "reference_evidence": [
+        {
+          "source_id": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+          "physical_page": 4,
+          "quote": "in which we will test the effects of 7 or 21 g of EAA in older healthy and T2DM patients."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03118050/Prot_SAP_001.pdf",
+      "source_id": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-033",
+      "nct_id": "NCT03118050",
+      "split": "development",
+      "category": "endpoint",
+      "query": "What are the primary outcome variables in NCT03118050?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Primary outcome variables will be measures of amino acid transport. All other variables will be treated as secondary outcomes.",
+      "reference_evidence": [
+        {
+          "source_id": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+          "physical_page": 10,
+          "quote": "Primary outcome variables will be measures of amino acid transport. All other variables will be treated as secondary outcomes."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03118050/Prot_SAP_001.pdf",
+      "source_id": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-034",
+      "nct_id": "NCT03118050",
+      "split": "development",
+      "category": "eligibility",
+      "query": "What minimum Mini Mental State Examination score is required in NCT03118050?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Score \u2265 26 on the 30-item Mini Mental State Examination",
+      "reference_evidence": [
+        {
+          "source_id": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+          "physical_page": 6,
+          "quote": "Score \u2265 26 on the 30-item Mini Mental State Examination"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03118050/Prot_SAP_001.pdf",
+      "source_id": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-035",
+      "nct_id": "NCT03118050",
+      "split": "development",
+      "category": "hard_negative_candidate",
+      "query": "What EAA intervention dose is assigned to children aged 5-10 in NCT03118050?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": null,
+      "reference_answer": null,
+      "reference_evidence": [
+        {
+          "source_id": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+          "physical_page": 6,
+          "quote": "Age 60-85 yr"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03118050/Prot_SAP_001.pdf",
+      "source_id": "d008d5100f2fef05be460b8447fe57a6edacbf36e8579bd89a4cbb1250279c17",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": false,
+      "negative_review_note": "Scope evidence only. Reviewer must confirm whether the requested arm/route/dose is actually unsupported across the complete protocol; do not infer absence from this excerpt."
+    },
+    {
+      "id": "v7-036",
+      "nct_id": "NCT05367024",
+      "split": "development",
+      "category": "eligibility",
+      "query": "What minimum age and HbA1c pre-diabetes interval are specified for NCT05367024?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "aged 18 and over who have pre-diabetes (HbA1c between 42 \u2013 47 mmol/mol)",
+      "reference_evidence": [
+        {
+          "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+          "physical_page": 6,
+          "quote": "aged 18 and over who have pre-diabetes (HbA1c between 42 \u2013 47 mmol/mol)"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/24/NCT05367024/Prot_SAP_000.pdf",
+      "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-037",
+      "nct_id": "NCT05367024",
+      "split": "development",
+      "category": "intervention",
+      "query": "How often are study soups consumed and how long is each intervention period in NCT05367024?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "The participants will eat 3 soups-a-week per 12-week intervention period",
+      "reference_evidence": [
+        {
+          "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+          "physical_page": 6,
+          "quote": "The participants will eat 3 soups-a-week per 12-week intervention period"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/24/NCT05367024/Prot_SAP_000.pdf",
+      "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-038",
+      "nct_id": "NCT05367024",
+      "split": "development",
+      "category": "endpoint",
+      "query": "What primary endpoint and blood-sampling method are specified for NCT05367024?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "The primary endpoint of the study will be to evaluate the effect of the incorporation of SMCSO-rich broccoli soups on glycated haemoglobin (HbA1c) measured using venous blood samples.",
+      "reference_evidence": [
+        {
+          "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+          "physical_page": 11,
+          "quote": "The primary endpoint of the study will be to evaluate the effect of the incorporation of SMCSO-rich broccoli soups on glycated haemoglobin (HbA1c) measured using venous blood samples."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/24/NCT05367024/Prot_SAP_000.pdf",
+      "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-039",
+      "nct_id": "NCT05367024",
+      "split": "development",
+      "category": "withdrawal",
+      "query": "What happens if a participant HbA1c rises to a diabetes level in NCT05367024?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "if the participants HbA1c increases to a diabetes level, they will be asked to withdraw from the study and their GP will be contacted.",
+      "reference_evidence": [
+        {
+          "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+          "physical_page": 21,
+          "quote": "if the participants HbA1c increases to a diabetes level, they will be asked to withdraw from the study and their GP will be contacted."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/24/NCT05367024/Prot_SAP_000.pdf",
+      "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-040",
+      "nct_id": "NCT05367024",
+      "split": "development",
+      "category": "hard_negative_candidate",
+      "query": "What study soup regimen is assigned to children aged 5-10 in NCT05367024?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": null,
+      "reference_answer": null,
+      "reference_evidence": [
+        {
+          "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+          "physical_page": 6,
+          "quote": "aged 18 and over who have pre-diabetes"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/24/NCT05367024/Prot_SAP_000.pdf",
+      "source_id": "a127f35f52518db101bdc7a76ce54939e4c536183d6ed0b3c330e3e191488a55",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": false,
+      "negative_review_note": "Scope evidence only. Reviewer must confirm whether the requested arm/route/dose is actually unsupported across the complete protocol; do not infer absence from this excerpt."
+    },
+    {
+      "id": "v7-041",
+      "nct_id": "NCT05925556",
+      "split": "development",
+      "category": "population",
+      "query": "Which diabetes type is named in the purpose of the Coping with Diabetes consent form in NCT05925556?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "The purpose of the study is to determine how support from spouses, family members, and friends can impact the health of people with type 1 diabetes.",
+      "reference_evidence": [
+        {
+          "source_id": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+          "physical_page": 16,
+          "quote": "The purpose of the study is to determine how support from spouses, family members, and friends can impact the health of people with type 1 diabetes."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT05925556/Prot_SAP_ICF_000.pdf",
+      "source_id": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-042",
+      "nct_id": "NCT05925556",
+      "split": "development",
+      "category": "procedure",
+      "query": "How long is the daily-survey period and when is the final visit in NCT05925556?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "two weeks in which you complete a brief survey at the end of the day for 14 days, and a final visit 6 weeks later.",
+      "reference_evidence": [
+        {
+          "source_id": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+          "physical_page": 16,
+          "quote": "two weeks in which you complete a brief survey at the end of the day for 14 days, and a final visit 6 weeks later."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT05925556/Prot_SAP_ICF_000.pdf",
+      "source_id": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-043",
+      "nct_id": "NCT05925556",
+      "split": "development",
+      "category": "compensation",
+      "query": "What maximum compensation is described for the participant with diabetes and their partner in NCT05925556?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "You can earn up to $250 in total for your participation in the study. We will pay your study partner up to $200",
+      "reference_evidence": [
+        {
+          "source_id": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+          "physical_page": 18,
+          "quote": "You can earn up to $250 in total for your participation in the study. We will pay your study partner up to $200"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT05925556/Prot_SAP_ICF_000.pdf",
+      "source_id": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-044",
+      "nct_id": "NCT05925556",
+      "split": "development",
+      "category": "withdrawal",
+      "query": "Can participants stop the partner discussion if it becomes uncomfortable in NCT05925556?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "If you or your partner become uncomfortable at any time during the discussion, you may stop the discussion.",
+      "reference_evidence": [
+        {
+          "source_id": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+          "physical_page": 17,
+          "quote": "If you or your partner become uncomfortable at any time during the discussion, you may stop the discussion."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT05925556/Prot_SAP_ICF_000.pdf",
+      "source_id": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-045",
+      "nct_id": "NCT05925556",
+      "split": "development",
+      "category": "hard_negative_candidate",
+      "query": "What intravenous drug dose is assigned as the experimental program in the NCT05925556 Coping with Diabetes study?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": null,
+      "reference_answer": null,
+      "reference_evidence": [
+        {
+          "source_id": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+          "physical_page": 16,
+          "quote": "We are testing a program that we think can improve the health and happiness of both partners."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT05925556/Prot_SAP_ICF_000.pdf",
+      "source_id": "cb373b67a394b757ef1a6c92cf02f8fc5a4b95cc740f5c57b3a602651f436167",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": false,
+      "negative_review_note": "Scope evidence only. Reviewer must confirm whether the requested arm/route/dose is actually unsupported across the complete protocol; do not infer absence from this excerpt."
+    },
+    {
+      "id": "v7-046",
+      "nct_id": "NCT03268005",
+      "split": "development",
+      "category": "eligibility",
+      "query": "What age boundary is required at informed-consent signing in NCT03268005?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "age \u2265 18 years at the time of signing informed consent.",
+      "reference_evidence": [
+        {
+          "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+          "physical_page": 11,
+          "quote": "age \u2265 18 years at the time of signing informed consent."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/05/NCT03268005/Prot_000.pdf",
+      "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-047",
+      "nct_id": "NCT03268005",
+      "split": "development",
+      "category": "intervention",
+      "query": "Which two blinded mealtime insulin dosing arms are compared in NCT03268005?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "The trial includes two blinded dosing arms - mealtime fast-acting insulin aspart and mealtime NovoRapid\u00ae.",
+      "reference_evidence": [
+        {
+          "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+          "physical_page": 11,
+          "quote": "The trial includes two blinded dosing arms - mealtime fast-acting insulin aspart and mealtime NovoRapid\u00ae."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/05/NCT03268005/Prot_000.pdf",
+      "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-048",
+      "nct_id": "NCT03268005",
+      "split": "development",
+      "category": "endpoint",
+      "query": "What primary HbA1c endpoint and assessment time are specified in NCT03268005?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "Change from baseline in HbA1c 16 weeks after randomisation",
+      "reference_evidence": [
+        {
+          "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+          "physical_page": 10,
+          "quote": "Change from baseline in HbA1c 16 weeks after randomisation"
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/05/NCT03268005/Prot_000.pdf",
+      "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-049",
+      "nct_id": "NCT03268005",
+      "split": "development",
+      "category": "enrollment",
+      "query": "How many subjects are planned for screening and randomization in NCT03268005?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": true,
+      "reference_answer": "A total of 1803 subjects with Type 2 diabetes mellitus are planned to be screened and 1072 are planned to be randomised.",
+      "reference_evidence": [
+        {
+          "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+          "physical_page": 11,
+          "quote": "A total of 1803 subjects with Type 2 diabetes mellitus are planned to be screened and 1072 are planned to be randomised."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/05/NCT03268005/Prot_000.pdf",
+      "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": true,
+      "negative_review_note": null
+    },
+    {
+      "id": "v7-050",
+      "nct_id": "NCT03268005",
+      "split": "development",
+      "category": "hard_negative_candidate",
+      "query": "What mealtime insulin dose is assigned to children aged 5-10 in NCT03268005?",
+      "status": "source_checked_pending_independent_review",
+      "expected_answerable": null,
+      "reference_answer": null,
+      "reference_evidence": [
+        {
+          "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+          "physical_page": 11,
+          "quote": "age \u2265 18 years at the time of signing informed consent."
+        }
+      ],
+      "independent_reviewer_ids": [],
+      "review_rationale": null,
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/05/NCT03268005/Prot_000.pdf",
+      "source_id": "62c95ef43917c277d11e88abdb70e05fa9463ef23f0526f9f7fc6fc60b8bf9f3",
+      "source_author_type": "AI-assisted",
+      "source_verification": "Exact quote/page checked against manifest-pinned original PDF; not independent human validation",
+      "proposed_expected_answerable": false,
+      "negative_review_note": "Scope evidence only. Reviewer must confirm whether the requested arm/route/dose is actually unsupported across the complete protocol; do not infer absence from this excerpt."
+    }
+  ],
+  "source_authorship": "AI-assisted source authoring with pinned-PDF quote checks. Not independent human review.",
+  "complete_benchmark_target": 150,
+  "development_questions": 50,
+  "test_questions_pending_source_authoring": 100,
+  "independent_reviews_received": 0,
+  "limitations": [
+    "40 answerable reference candidates;10 hard-negative candidates still need full-protocol absence/scope review.",
+    "NCT04738591 source states that it is an automatic translation; independent source-language checks may be needed.",
+    "No retrieval, model calls, tuning, scoring or freezing performed."
+  ]
+}

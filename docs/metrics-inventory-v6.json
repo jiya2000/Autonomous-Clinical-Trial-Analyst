@@ -1,0 +1,241 @@
+{
+  "status": "PASS",
+  "kind": "Inventory of recorded measurements plus derived statistics; no new retrieval/model benchmark",
+  "retrieval_fresh_v3": {
+    "metrics": {
+      "questions": 12,
+      "answerable_questions": 12,
+      "negative_controls": 0,
+      "mean_precision_at_k": 0.5666666666666667,
+      "hit_rate_at_1": 1,
+      "hit_rate_at_k": 1,
+      "mean_reciprocal_rank_at_k": 1.0,
+      "missing_trial_no_evidence_rate": null,
+      "mean_strict_precision_at_k": 0.48333333333333334
+    },
+    "latency_ms": {
+      "uncached_p50": 231.35002050548792,
+      "uncached_p95": 300.51949992775917,
+      "cold_cache_p50": 396.25349995912984,
+      "warm_cache_p50": 0.026750494726002216,
+      "warm_cache_p95": 0.031249946914613247
+    },
+    "k": 5,
+    "scope": "12 fresh questions, four known-NCT trials, AI-reviewed labels, historical v3 retrieval profile"
+  },
+  "derived_fresh_pool_metrics": {
+    "macro_means": {
+      "precision_at_5": 0.5666666666666667,
+      "pool_relative_recall_at_5": 1.0,
+      "pool_relative_f1_at_5": 0.701388888888889,
+      "pool_relative_ndcg_at_5": 0.9646627248615604
+    },
+    "per_query": [
+      {
+        "question_id": "fresh-v3-001",
+        "precision_at_5": 0.8,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.888888888888889,
+        "pool_relative_ndcg_at_5": 0.9935774939007994
+      },
+      {
+        "question_id": "fresh-v3-002",
+        "precision_at_5": 0.8,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.888888888888889,
+        "pool_relative_ndcg_at_5": 1.0
+      },
+      {
+        "question_id": "fresh-v3-003",
+        "precision_at_5": 0.6,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.7499999999999999,
+        "pool_relative_ndcg_at_5": 1.0
+      },
+      {
+        "question_id": "fresh-v3-004",
+        "precision_at_5": 0.4,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.5714285714285715,
+        "pool_relative_ndcg_at_5": 1.0
+      },
+      {
+        "question_id": "fresh-v3-005",
+        "precision_at_5": 0.4,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.5714285714285715,
+        "pool_relative_ndcg_at_5": 0.8772153153380493
+      },
+      {
+        "question_id": "fresh-v3-006",
+        "precision_at_5": 1.0,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 1.0,
+        "pool_relative_ndcg_at_5": 0.9130689212173096
+      },
+      {
+        "question_id": "fresh-v3-007",
+        "precision_at_5": 0.4,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.5714285714285715,
+        "pool_relative_ndcg_at_5": 1.0
+      },
+      {
+        "question_id": "fresh-v3-008",
+        "precision_at_5": 0.4,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.5714285714285715,
+        "pool_relative_ndcg_at_5": 1.0
+      },
+      {
+        "question_id": "fresh-v3-009",
+        "precision_at_5": 0.8,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.888888888888889,
+        "pool_relative_ndcg_at_5": 0.8723701787343784
+      },
+      {
+        "question_id": "fresh-v3-010",
+        "precision_at_5": 0.4,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.5714285714285715,
+        "pool_relative_ndcg_at_5": 1.0
+      },
+      {
+        "question_id": "fresh-v3-011",
+        "precision_at_5": 0.4,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.5714285714285715,
+        "pool_relative_ndcg_at_5": 1.0
+      },
+      {
+        "question_id": "fresh-v3-012",
+        "precision_at_5": 0.4,
+        "pool_relative_recall_at_5": 1.0,
+        "pool_relative_f1_at_5": 0.5714285714285715,
+        "pool_relative_ndcg_at_5": 0.9197207891481876
+      }
+    ],
+    "scope": "Computed now from frozen rankings/judgment pools, not new retrieval. Recall/F1/NDCG are relative to incomplete reviewed pools, not all relevant corpus passages. F1 is retrieval F1, not answer/classification F1.",
+    "formula": "P=found/5; R=found/all positively judged passages for that query; F1=2PR/(P+R); NDCG gain=2^grade-1, ideal ranking from the reviewed pool; macro-average per-question scores."
+  },
+  "historical_development_v3": {
+    "questions": 14,
+    "answerable_questions": 12,
+    "negative_controls": 2,
+    "mean_precision_at_k": 0.4166666666666667,
+    "hit_rate_at_1": 0.8333333333333334,
+    "hit_rate_at_k": 0.9166666666666666,
+    "mean_reciprocal_rank_at_k": 0.875,
+    "missing_trial_no_evidence_rate": 1,
+    "mean_strict_precision_at_k": 0.3666666666666667
+  },
+  "historical_heldout_v2": {
+    "questions": 14,
+    "answerable_questions": 12,
+    "negative_controls": 2,
+    "mean_precision_at_k": 0.6,
+    "hit_rate_at_1": 1,
+    "hit_rate_at_k": 1,
+    "mean_reciprocal_rank_at_k": 1.0,
+    "missing_trial_no_evidence_rate": 1,
+    "mean_strict_precision_at_k": 0.3666666666666667
+  },
+  "historical_original_v1": {
+    "questions": 28,
+    "answerable_questions": 24,
+    "negative_controls": 4,
+    "mean_precision_at_k": 0.4,
+    "hit_rate_at_1": 0.8333333333333334,
+    "hit_rate_at_k": 0.9166666666666666,
+    "mean_reciprocal_rank_at_k": 0.875,
+    "missing_trial_no_evidence_rate": 1,
+    "mean_strict_precision_at_k": 0.2916666666666667
+  },
+  "retrieval_improvement_v3": {
+    "scope": "Same 12 development questions, same original-PDF corpus and local machine; warmed models; result cache disabled. Baseline uses CPU dense20/original query; optimized uses MPS hybrid60/NCT-stripped and cached trial vectors.",
+    "baseline_uncached_p50_ms": 470.19427054328844,
+    "optimized_uncached_p50_ms": 278.93772948300466,
+    "latency_reduction_percent": 40.676067966395124
+  },
+  "workflow_v3": {
+    "batch_questions": 4,
+    "rounds": 3,
+    "concurrency": 4,
+    "sequential_median_seconds": 12.096551458002068,
+    "concurrent_median_seconds": 5.5718706250190735,
+    "speedup": 2.171003648879708,
+    "derived_sequential_questions_per_second": 0.33067275527968215,
+    "derived_concurrent_questions_per_second": 0.7178917582972967,
+    "scope": "Historical three-round, four-question local benchmark with primed retrieval cache. Derived batch throughput is not production capacity."
+  },
+  "v6_development_smoke": {
+    "questions": 4,
+    "verifier_supported": 4,
+    "literal_checks_passed": 4,
+    "abstained": 0,
+    "per_agent_observed_median_ms": {
+      "retrieval": 1116.5696255047806,
+      "analysis": 4494.841853505932,
+      "verification": 3349.7357915039174
+    },
+    "sum_of_agent_stage_times_median_ms": 9152.081082982477,
+    "sum_of_agent_stage_times_range_ms": [
+      8664.503665990196,
+      13183.316542068496
+    ],
+    "scope": "Four tuned-on development questions; uncontrolled cold/warm/load state. Stage sums exclude queue, delivery and checkpoint overhead; not end-to-end latency or independent accuracy."
+  },
+  "corpus": {
+    "distinct_documents_indexed": 150,
+    "physical_pdf_pages": 10775,
+    "chunks": 45925,
+    "ledger_reserved_pages": 20,
+    "cloud_documents": 4
+  },
+  "reliability": {
+    "backend_tests_passed": 146,
+    "protected_baseline_artifacts": 112,
+    "prior_reports_preserved": 72,
+    "nginx": [
+      "assets",
+      "health",
+      "anonymous creation rejected",
+      "key-protected POST /runs",
+      "owned GET",
+      "resume",
+      "WebSocket upgrade/replay",
+      "non-overriding review",
+      "DELETE",
+      "post-deletion 404"
+    ],
+    "frontend_known_advisories": 0
+  },
+  "unmeasured": [
+    "Independent answer accuracy",
+    "True corpus-wide recall and answer/classification F1",
+    "Independent hallucination/faithfulness rate",
+    "Clinical safety/clinician agreement",
+    "Hard-negative abstention precision/recall",
+    "Production end-to-end p50/p95/p99",
+    "Sustained throughput and load/error rates",
+    "CPU/GPU/RAM/token usage distributions",
+    "Actual cloud account balance or total billed cost",
+    "Broad prompt-injection resistance",
+    "Browser interaction and full backend/Qdrant Compose runtime"
+  ],
+  "source_sha256": {
+    "docs/fresh-retrieval-v3.json": "4cff39b4760222705e39491be50801a3248fadfb35d72a06335d79826a4b0d46",
+    "backend/evaluation/datasets/clinical-trial-passages-v3-fresh.json": "7734f0f992b6e7375cdb1b3059d0164c9f5c12cab64b95c02c1460b8ee38177d",
+    "docs/retrieval-latency-v3.json": "252caa2002f3a2bc0feb972833a1454e6774c6b9ac2d1b714153e25bd979f421",
+    "docs/workflow-benchmark-v3-structured.json": "f5237f3b330e46851c694f8a905bc9dfcce23a93d6155620d65c1728a57cd690",
+    "docs/runtime-evidence-v6.json": "f7b53dc1a94477937c0b2ab8fe10e195a131bac7a0f89e60ab653009066af357",
+    "docs/verification-v6.json": "f7ccbc442f4f33c45107922637f04d842efeb32fc5a6a9f80c493f6838efe83b",
+    "docs/pdf-ingestion-report-v3.json": "6b1761c362755c94d5cef9036bffc079259bf0c4e0203f38ad07d0f209ed233f",
+    "docs/retrieval-freeze-v3.json": "0e71f30b6b8d34f0e98352bd81a14fd2c887c9513a7ce02d48b553a9f6a9fc20",
+    "docs/heldout-retrieval-v2.json": "e045af682540d73bfebbcaf73de2142912027f4ce2d9b810b9f1d90c236101f8",
+    "docs/clinical-retrieval-benchmark.json": "1e2803f560872a6f1f2f3d1199b98ad6a1e99384d99fa9b39c6cd38c3ea42d98",
+    "docs/deployment-verification-v6.json": "665aaeaa1d864896724799b1b67816de80ae2695c4220b36bb3a9cb41f1e313a",
+    "docs/dependency-audit-v6.json": "8be6d87f11ad0e6e6289dd292e6fa363486ecbbebe1297a4c198066e36a37821"
+  }
+}

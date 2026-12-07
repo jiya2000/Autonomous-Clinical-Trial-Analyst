@@ -83,14 +83,19 @@ def test_fabricated_answer_number_fails(pinned):
 
 
 def test_conflict_is_scoped_and_requires_review(pinned):
-    originals,doc,claim,_=pinned
-    # Both excerpts really exist; differing declared definitions flag review conservatively.
-    other=deepcopy(claim);other['quote']='HbA1c must be at least 7%.';other['statement']='At least 7%.'
-    other['quantities']=[{'value':'7','operator':'>=','unit':'%'}]
-    result=check_claims(claim['statement'],[claim,other],[doc],originals)
+    _,doc,claim,_=pinned
+    other=deepcopy(claim)
+    claim['statement']=claim['quote']='At least 18 years.'
+    claim['quantities']=[{'value':'18','operator':'>=','unit':'year'}]
+    other['statement']=other['quote']='At least 21 years.'
+    other['quantities']=[{'value':'21','operator':'>=','unit':'year'}]
+    doc['payload']['content']=claim['quote']+' '+other['quote']
+    class Original:
+        def page_text(self,*_):return doc['payload']['content']
+    result=check_claims(claim['statement'],[claim,other],[doc],Original())
     assert not result['valid'] and result['conflicts']
     other['context']='different assessment'
-    assert check_claims(claim['statement'],[claim,other],[doc],originals)['valid']
+    assert check_claims(claim['statement'],[claim,other],[doc],Original())['valid']
 
 
 @pytest.mark.asyncio
@@ -101,12 +106,14 @@ async def test_failed_fidelity_bypasses_llm_approval(monkeypatch,pinned):
     monkeypatch.setattr(settings,'evidence_verification',True)
     monkeypatch.setattr(agents,'retrieve',lambda _: [doc])
     monkeypatch.setattr(agents,'check_claims',lambda a,c,d: check_claims(a,c,d,originals))
-    claim['quantities'][0]['operator']='>'
+    from app.evidence import extract_claims
+    monkeypatch.setattr(agents,'extract_claims',lambda a,d,c: extract_claims(a,d,c,originals))
+    claim['statement']='More than 18 years.'
     class LLM:
         calls=0
         async def ainvoke(self,*args,**kwargs):
             self.calls+=1
-            assert kwargs['response_format']['json_schema']['schema']['properties']['claims']
+            assert 'claims' not in kwargs['response_format']['json_schema']['schema']['properties']
             return SimpleNamespace(content=json.dumps({'answer':claim['statement'],'citations':[1],'claims':[claim]}))
     model=LLM();monkeypatch.setattr(agents,'get_llm',lambda:model)
     state=await agents.build_workflow().compile().ainvoke({'query':'Age?'})
@@ -134,6 +141,8 @@ async def test_valid_fidelity_still_requires_semantic_verifier(monkeypatch,pinne
     monkeypatch.setattr(settings,'evidence_verification',True)
     monkeypatch.setattr(agents,'retrieve',lambda _: [doc])
     monkeypatch.setattr(agents,'check_claims',lambda a,c,d: check_claims(a,c,d,originals))
+    from app.evidence import extract_claims
+    monkeypatch.setattr(agents,'extract_claims',lambda a,d,c: extract_claims(a,d,c,originals))
     class LLM:
         calls=0
         async def ainvoke(self,*args,**kwargs):
@@ -154,3 +163,113 @@ def test_evidence_flag_preserves_baseline_context(monkeypatch):
     assert 'claims' not in agents.analysis_response_format(1)['json_schema']['schema']['properties']
     monkeypatch.setattr(settings,'evidence_verification',True)
     assert 'Physical PDF pages: [7]' in agents.context_for([doc])
+
+@pytest.mark.parametrize('text,op',[
+    ('no more than 18 years','<='),('not more than 18 years','<='),
+    ('not greater than 18 years','<='),('no greater than 18 years','<='),
+    ('no less than 18 years','>='),('not less than 18 years','>='),
+    ('18 years and older','>='),('18 years or younger','<='),
+])
+def test_negation_and_post_unit_bounds(text,op):
+    assert quantities(text)==[(Decimal('18'),op,'year')]
+
+@pytest.mark.parametrize('text',['5 mg/kg/week','5 mg/kg/day/week','not at least 18 years'])
+def test_unknown_unit_suffix_or_ambiguous_negation_rejected(text):
+    from app.evidence import NumericSyntaxError
+    with pytest.raises(NumericSyntaxError):quantities(text)
+
+
+def test_opposite_bound_cannot_pass_literal_guard():
+    class Original:
+        def page_text(self,*_):return 'Eligible participants are no more than 18 years old.'
+    quote=Original().page_text()
+    claim={'field':'age','population':'participants','context':'inclusion','statement':'Participants are more than 18 years old.',
+        'citation':1,'physical_page':1,'quote':quote,'quantities':[{'value':'18','operator':'>','unit':'year'}]}
+    doc={'id':'fixture','payload':{'content':quote,'physical_page':1,'source_id':'fixture'}}
+    assert not check_claims(claim['statement'],[claim],[doc],Original())['valid']
+
+
+@pytest.mark.asyncio
+async def test_model_need_not_generate_numeric_declarations(monkeypatch,pinned):
+    from app import agents
+    from app.config import settings
+    originals,doc,claim,_=pinned
+    claim.pop('quantities')
+    monkeypatch.setattr(settings,'evidence_verification',True)
+    monkeypatch.setattr(agents,'retrieve',lambda _: [doc])
+    monkeypatch.setattr(agents,'check_claims',lambda a,c,d: check_claims(a,c,d,originals))
+    from app.evidence import extract_claims
+    monkeypatch.setattr(agents,'extract_claims',lambda a,d,c: extract_claims(a,d,c,originals))
+    class LLM:
+        calls=0
+        async def ainvoke(self,*args,**kwargs):
+            self.calls+=1
+            if self.calls==1:
+                schema=kwargs['response_format']['json_schema']['schema']
+                assert set(schema['properties'])=={'answer','citations'}
+            return SimpleNamespace(content=json.dumps({'answer':claim['statement'],'citations':[1],'claims':[claim]}) if self.calls==1 else '{"supported":true,"reason":"Supported."}')
+    model=LLM();monkeypatch.setattr(agents,'get_llm',lambda:model)
+    state=await agents.build_workflow().compile().ainvoke({'query':'Age?'})
+    assert state['verification']['supported'] and state['evidence_claims'][0]['quantities'][0]['operator']=='>='
+
+
+def test_product_identifiers_and_adjectival_count_units():
+    assert quantities('TWB-103 weekly up to 12 weekly applications')==[(Decimal('12'),'<=','application')]
+    assert quantities('grade-3 or above')==[(Decimal('3'),'>=','grade')]
+
+
+def test_complementary_bounds_and_units_are_not_conflicts(pinned):
+    originals,doc,claim,_=pinned
+    second=deepcopy(claim)
+    claim['quote']=claim['statement']='at least 18 years'
+    claim['quantities']=[{'value':'18','operator':'>=','unit':'year'}]
+    second['quote']=second['statement']='at most 75 years'
+    second['quantities']=[{'value':'75','operator':'<=','unit':'year'}]
+    assert check_claims(claim['statement'],[claim,second],[doc],originals)['valid']
+    second['quote']=second['statement']='HbA1c must be at least 7%.'
+    second['quantities']=[{'value':'7','operator':'>=','unit':'%'}]
+    assert check_claims(claim['statement'],[claim,second],[doc],originals)['valid']
+
+
+def test_extracted_quote_cannot_validate_invented_quantity(pinned):
+    from app.evidence import extract_claims
+    originals,doc,_,_=pinned
+    claims=extract_claims('At least 99 years. [1]',[doc],[1],originals)
+    assert not check_claims('At least 99 years. [1]',claims,[doc],originals)['valid']
+
+
+def test_extraction_requires_cited_original_span(pinned):
+    from app.evidence import extract_claims
+    originals,doc,claim,_=pinned
+    assert extract_claims(claim['statement'],[doc],[],originals)==[]
+    doc['payload']['content']='At least 99 years.'
+    assert extract_claims('At least 99 years.',[doc],[1],originals)==[]
+
+
+def test_extraction_rejects_opposite_operator(pinned):
+    from app.evidence import extract_claims
+    originals,doc,_,_=pinned
+    claims=extract_claims('More than 18 years. [1]',[doc],[1],originals)
+    assert not check_claims('More than 18 years. [1]',claims,[doc],originals)['valid']
+
+
+@pytest.mark.parametrize('text',['not exceeding 18 years','cannot exceed 18 years','≈18 years'])
+def test_other_unsupported_operators_fail_closed(text):
+    from app.evidence import NumericSyntaxError
+    with pytest.raises(NumericSyntaxError):quantities(text)
+
+@pytest.mark.parametrize('text,op',[('under 18 years','<'),('over 18 years','>'),('not older than 18 years','<='),('not younger than 18 years','>=')])
+def test_age_bound_synonyms(text,op):
+    assert quantities(text)==[(Decimal('18'),op,'year')]
+
+
+def test_extraction_can_isolate_bullets_from_long_joined_chunks():
+    from app.evidence import extract_claims
+    text=('Introductory text '*100)+' • Age 18-75 years • Other criteria.'
+    class Original:
+        def page_text(self,*_):return text
+    doc={'id':'fixture','payload':{'content':text,'source_id':'fixture','physical_page':1}}
+    answer='18-75 years [1]'
+    claims=extract_claims(answer,[doc],[1],Original())
+    assert claims and len(claims[0]['quote'])<100
+    assert check_claims(answer,claims,[doc],Original())['valid']

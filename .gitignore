@@ -28,3 +28,7 @@ backend/venv/
 
 # Local project checkpoint archives
 .handoff/
+
+# Generated local documents and rendering scratch files
+output/
+tmp/
